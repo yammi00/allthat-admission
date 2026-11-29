@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:11:00.702636+00:00",
+  "updated_at": "2026-11-29T15:05:51.620321+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-11-29T04:56:14.304511+00:00",
+          "published": "2026-11-29T14:51:25.939877+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -748,16 +748,6 @@
           "title": "EBS \"수능 수학, 어렵지 않았을 것…확통 선택 증가 등급컷 영향 제한적\"(종합) - 뉴스1",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcEZuWC01VWw1LThTX0pHcUdYTkRLS0xTY21BRVh2azVibEpCWE9KbFZIWGxoZ3JtV3owMGp3Q05NaWVGVVJwMlpqS1dMQ1VJV1ljQmVlamVhQQ?oc=5",
           "source": "뉴스1",
-          "published": "2026-11-19T08:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "3f474a24f257620335f0a61af1cebdd7",
-          "title": "[단독] [2027수능] ‘쉬워졌지만 변별력은 확보’ 입시기관 원점수 1등급컷.. 화95~96 언91 확89~91 미85~86 기87~91 -",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZ1V3dThmU2RNSVktVFJ3ZE9MbEhhSml0b2VUamZ5YjlCNzJDMTFRVThTd1FxYnVOZHVKN05yVTloQWlWaDZPWUUzRzAwdEZIc0V6WjF5b2FvRVJKeDF0bWVlRWFtX01jTFlMMA?oc=5",
-          "source": "베리타스알파",
           "published": "2026-11-19T08:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -1675,7 +1665,7 @@
           "title": "동남보건대 2027학년도 수시2차 수도권 전문대학 입학정보박람회 개최.. '26개 전문대 참가 1500여명 방문'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=639875",
           "source": "베리타스알파",
-          "published": "2026-11-29T04:58:37.676430+00:00",
+          "published": "2026-11-29T14:53:48.383194+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3853,7 +3843,7 @@
           "type": "official",
           "no_expire": true,
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e1aebdbb021f57d8358f6e18f8c5aa83",
@@ -5516,6 +5506,16 @@
           "is_new": false
         },
         {
+          "id": "f7de049d173d0cb37aa80f284954b886",
+          "title": "[2027대입] 수능 이후 일정 총정리.. 수시 등록부터 2월 추가모집까지 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEMXV0R0M2OGtiMkhZVzEwdHVIeUlYamp2c3Y5UHFVVnBZQldVcGVVWU9VbDJCZFllWmlpNlBGTFRpSHF4SWFPQi1aWUw0M2VQUDFxT2xjeFU4T2ZYX1BaU2RMZGxFSm9rM3c?oc=5",
+          "source": "한입신문",
+          "published": "2026-11-16T08:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
           "id": "2ef7111c6f4432c20e05efe20548561f",
           "title": "2027수능 ‘AI 커닝 쇼크'.. \"수험생은 평정심, 대책은 어른들 몫\" - 베리타스알파",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRZlIwUFVINnpHb01jM1dFOFRaSFltdTdlaXFWZGxqQm4ycFV0SUdYU3pYeDdtZklocGgtbzYtSHd2VlpwYUNGTXEwejVjS0ZaSFlxNUFIM2JVRTZSRlg4dHZwVWI1LVNmbEszUg?oc=5",
@@ -5803,9 +5803,9 @@
       "emoji": "🏫",
       "items": [
         {
-          "id": "5aefae28e444cd38214e6c963e8b895e",
+          "id": "612e9cb6a8754ead1f47c1dce84019f3",
           "title": "'내신 5등급제' 고2 성적 보니…특목고 A등급, 일반고 2배 - 머니투데이 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1OV9KaW1ldVowWHNidzhWdDZJczFCdjhyX3JQa0UtNTdNY3p2eHlYMVlOS3lGOTd2MTI5QzV0M0I0b3M1QW5nR2Zxb0JBSi12ZTNzZmNJWVNjdFA3NG1EbDREREVJMlZjMGfSAW9BVV95cUxNNHJxTGpRT21vR1hwbXFlWTZrOXF6blBVNWhTbkN5enptSGEyaVBqbDJUeWRUV2phdUFickFLRXZSN2p1cTRrTGMtd3ZDR2NJekZ3YTNRa3JZcmpBX20taTByZWpuRWxkaEkweFp6c1k?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00cnFMalFPbW9HWHBtcWVZNms5cXpuUFU1aFNuQ3l6em1IYTJpUGpsMlR5ZFRXamF1QWJyQUtFdlI3anVxNGtMYy13dkNHY0l6RndhM1FrcllyakFfbS1pMHJlam5FbGRoSTB4WnpzWdIBb0FVX3lxTE00cnFMalFPbW9HWHBtcWVZNms5cXpuUFU1aFNuQ3l6em1IYTJpUGpsMlR5ZFRXamF1QWJyQUtFdlI3anVxNGtMYy13dkNHY0l6RndhM1FrcllyakFfbS1pMHJlam5FbGRoSTB4WnpzWQ?oc=5",
           "source": "머니투데이",
           "published": "2026-11-29T04:05:59+00:00",
           "type": "news",
@@ -5820,7 +5820,7 @@
           "published": "2026-11-29T03:36:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "eaaa6cf13b3357fb2c8b95721d7fb942",
@@ -5830,7 +5830,7 @@
           "published": "2026-11-28T23:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "83dd50bac3d191e7f5a3b80b3b64f908",
