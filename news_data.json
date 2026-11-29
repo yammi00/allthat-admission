@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:05:51.620321+00:00",
+  "updated_at": "2026-11-29T22:39:03.669427+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-11-29T14:51:25.939877+00:00",
+          "published": "2026-11-29T22:24:19.580549+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1665,7 +1665,7 @@
           "title": "동남보건대 2027학년도 수시2차 수도권 전문대학 입학정보박람회 개최.. '26개 전문대 참가 1500여명 방문'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=639875",
           "source": "베리타스알파",
-          "published": "2026-11-29T14:53:48.383194+00:00",
+          "published": "2026-11-29T22:26:44.079048+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2937,6 +2937,16 @@
       "name": "정시",
       "emoji": "📊",
       "items": [
+        {
+          "id": "47e7cbb1469a26c97882d4f8dbeba3b7",
+          "title": "용인특례시, 2027학년도 정시 대비 진학 컨설팅…12월 7일부터 접수",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447897",
+          "source": "www.econonews.co.kr",
+          "published": "2026-11-29T21:16:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
         {
           "id": "2e0e09eaec9b6a89791c1e372c381efb",
           "title": "“수능점수 더 높은 우리 애가 왜?”…정시 당락 가르는 ‘환산점수’ ...",
@@ -5810,7 +5820,7 @@
           "published": "2026-11-29T04:05:59+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "0be6dc191d17b1e4b9e80c21277882f1",
