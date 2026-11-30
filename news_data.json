@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:39:03.669427+00:00",
+  "updated_at": "2026-11-30T05:48:29.548902+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,17 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-11-29T22:24:19.580549+00:00",
+          "published": "2026-11-30T05:33:49.509388+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "d807949654112be20234ed6eca8b84ae",
+          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-11-27T08:17:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -404,6 +414,16 @@
           "is_new": false
         },
         {
+          "id": "2deee882167825331a864aa661e530fd",
+          "title": "EBS, 2027 수능 연계분석 결과…영어 \"EBS 연계율 55.6%\" - MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aQ1BONGNtak5pVU9BcFhPMjI0SzAyenhYQnZhU0oxejIxNjVZbV8tY3NfbXFRMVZGM1lrNDZhT0Y3QkRuMXJnWjNRWDN1aG50VUR3czYtbkxvU1JHbWk0bWMxRQ?oc=5",
+          "source": "MHN스포츠",
+          "published": "2026-11-20T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "e7e0adaf95607311a2d6da16697b0162",
           "title": "2027 수능, 극단적 난도 피하고 모평 기조 안착…실질 변별력 확보",
           "link": "https://news.unn.net/news/articleView.html?idxno=601064",
@@ -459,16 +479,6 @@
           "link": "https://n.news.naver.com/mnews/article/469/0000966778?sid=102",
           "source": "www.hankookilbo.com",
           "published": "2026-11-20T05:35:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "2deee882167825331a864aa661e530fd",
-          "title": "EBS, 2027 수능 연계분석 결과…영어 \"EBS 연계율 55.6%\" - MHN스포츠",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aQ1BONGNtak5pVU9BcFhPMjI0SzAyenhYQnZhU0oxejIxNjVZbV8tY3NfbXFRMVZGM1lrNDZhT0Y3QkRuMXJnWjNRWDN1aG50VUR3czYtbkxvU1JHbWk0bWMxRQ?oc=5",
-          "source": "MHN스포츠",
-          "published": "2026-11-20T03:45:18+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -664,10 +674,10 @@
           "is_new": false
         },
         {
-          "id": "a7b6b2b6198b30d7a311443adc5dd505",
-          "title": "2027학년도 대학수학능력시험-EBS 연계 내역 심층 분석 공개 - press24(프레스24)",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UbF9RUk1ZUUpycGJjQ2plbzRXeTdyVWRGYm5UMXVMeHlaWDBCTDNpdi1YMUgzcjRDT1hDLXN0UF9FQXd6UmRsRDVtOEtxcWpFcjBYLXVRYXJ0bWJPRjl6bjgzeWFidGQ2TjVHWg?oc=5",
-          "source": "press24(프레스24)",
+          "id": "36e6db7b4abe1cb2f19e3d5fa2828fe1",
+          "title": "2027학년도 대학수학능력시험-EBS 연계 내역 심층 분석 공개 - 노동일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QWDZxSTh2b2h0NmVxeXBkNGtCTHlfZUZhNkdidUU0Ym1GWDZ4dFR3bkhOMnBkQm9Zb2JxaGRXbnpYcC0wQVQyR2VmU3BsSzA2TWZIdmVXNXlhYnNOOFI2N3lMTktlYjdBTS1VTDFR?oc=5",
+          "source": "노동일보",
           "published": "2026-11-19T12:44:00+00:00",
           "type": "news",
           "grade": "3",
@@ -734,30 +744,20 @@
           "is_new": false
         },
         {
-          "id": "d0b9003ef79cd31a0aad18b2877d0bd8",
-          "title": "[2027 수능] 영어는 작년보다 쉽게, 수학은 비슷…과목별 예상 등급컷 - 청년일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54SlpPNGw1cmQzWGR4VWRQSGZlOTlvQThUMTJQUEYwcnhZcjhTa1ZxeGU5bHhnMVNBYmU4SEpoc2F4aE5IdTFaRkUxUnZDd0tKbGFienlDbUg2a3BwSE8zWG9nM1dIZnc?oc=5",
-          "source": "청년일보",
+          "id": "d5967598960e84a5e04eb74b48ec6cf3",
+          "title": "[수능] 종로학원 \"수학, 작년보다 다소 어렵고 확통 체감 난도 높아\" - 남도일보",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RLVlqUERUQjZrLXVVYXFLc3c0Y09ER0xSR2pMdXZUdHIzRlRWRTVTaEZqTG50b1VzNEE0UVItR0tCZ2VCZDV2X3l1eGhSVnB6U2pTeUE2MDRpMnNIcVlkazZjQnFBTlpLRjN6ctIBcEFVX3lxTE9vZmp1TFBkYW1KU29FN1lLVEFZaVlFNG1weG5CVTVuTGVfYkd0dFVma1RQZHUxQ29QMTIzS2oyVkkxajQ1Z1lMZG5pdUpoekZXRmhYUG03UGdNYUJEWmw1T0tqaTFpbU9Jc0MxSmd5UkI?oc=5",
+          "source": "남도일보",
           "published": "2026-11-19T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "23e5c5ba549191a83e77c4105fde9b2b",
-          "title": "EBS \"수능 수학, 어렵지 않았을 것…확통 선택 증가 등급컷 영향 제한적\"(종합) - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcEZuWC01VWw1LThTX0pHcUdYTkRLS0xTY21BRVh2azVibEpCWE9KbFZIWGxoZ3JtV3owMGp3Q05NaWVGVVJwMlpqS1dMQ1VJV1ljQmVlamVhQQ?oc=5",
-          "source": "뉴스1",
-          "published": "2026-11-19T08:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "2221047ab7289f324a8c19bbef459f01",
-          "title": "[수능] EBS \"수학, 작년 수능과 비슷…입시업계 \"약간 어려울 수도\"(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmNGVkUkNKSkJ2N3NqQlVDdFZleS1JNXQ2bHJ5NUNZNWN5WU85Y0p0a2gzaTRGZW92WE84RzFuMU81LWhJaFowbTFWYVhZNzVzMVdWYnhLdnZ6OW_SAWBBVV95cUxOejRBUzhFN2hsb3pPQW5ma1NNcHVRTXo4cFh1TE5KYlNya0ZhcTFRcWJoQldJTVBtb2xoOXcxRHpVQ2tDdnpvRlY2Z191eEk4VWpMQzlLRWhjVDJuYUdNdlc?oc=5",
-          "source": "연합뉴스",
+          "id": "509c75d19645b9bfc6853a1245ba9ff3",
+          "title": "EBS, \"수능 수학, 작년 수능과 비슷…학교 수업으로 대비 가능\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQmEyM0FieG1TNUdzSmlNa3EwQjA5MGx1RlB3ZzhLWEhBalV5R1NwS29Rek1idUhFenhhc3U0QmoybmFELU1JbXd6N2pGbl80YTRoNDBkY1BCM2ktWkJPNW0zZDBtNlpSZVdkOVh5Vm1JN2xiT25lZFlQcWlGQzRYNUpVV2pGemc?oc=5",
+          "source": "조선일보",
           "published": "2026-11-19T08:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -768,6 +768,16 @@
           "title": "EBS \"수학, 작년 수능과 유사한 수준…연계율 50%\"[2027 수능] - 뉴시스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05bktJcmdsMlVOV2JXbk44eTFBTjVlcm13T1hHWUtsSFo4OGx1MERxWUR1Q0VuUU1xWUNQRkoyeWxqNDgtQ3NQUVBtZEFXa3FXLXdKTXY2TURBYUN3NzlYddIBeEFVX3lxTE9wakJzZVdZcHBGUERtSjlDVjRTbzVHUmFuYkFFOWt0em9laENUcnRUWEt2cVZQRkg4b1V2T3BNNFBNc1F6clEwc2xBMFlxMlI5eDg4czlua2F6WlJ1TVlqdUM2VnhVSWl5eEpYTlJndjRCV1FxNFJmNA?oc=5",
           "source": "뉴시스",
+          "published": "2026-11-19T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "23e5c5ba549191a83e77c4105fde9b2b",
+          "title": "EBS \"수능 수학, 어렵지 않았을 것…확통 선택 증가 등급컷 영향 제한적\"(종합) - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcEZuWC01VWw1LThTX0pHcUdYTkRLS0xTY21BRVh2azVibEpCWE9KbFZIWGxoZ3JtV3owMGp3Q05NaWVGVVJwMlpqS1dMQ1VJV1ljQmVlamVhQQ?oc=5",
+          "source": "뉴스1",
           "published": "2026-11-19T08:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -1660,6 +1670,26 @@
       "name": "수시",
       "emoji": "🎓",
       "items": [
+        {
+          "id": "131f81019fa6d791424ddac6f921bc09",
+          "title": "대입캘린더 (26/12/04~)",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639900",
+          "source": "www.veritas-a.com",
+          "published": "2026-11-30T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "45d3d21f3d5d5f8e38febf822ffcef46",
+          "title": "[재수 반수 대신 편입 107] 2027수능 가채점 이후 변수 '확대'.. 또 다른...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639813",
+          "source": "www.veritas-a.com",
+          "published": "2026-11-30T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
         {
           "id": "03d50a1216c3e674f2c829f2176d927f",
           "title": "동남보건대 2027학년도 수시2차 수도권 전문대학 입학정보박람회 개최.. '26개 전문대 참가 1500여명 방문'",
@@ -2938,6 +2968,26 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "5ceca0574c9159135fade5b6e795de4f",
+          "title": "수능 직후 갑갑한 가슴 뚫어줄 ‘초간편 합격췍’",
+          "link": "https://www.naeil.com/news/read/610604?ref=naver",
+          "source": "www.naeil.com",
+          "published": "2026-11-30T02:04:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d6691737ab91694efb7eef6bb9b55416",
+          "title": "[입시용어 따라잡기] 원점수와 표준점수",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639897",
+          "source": "www.veritas-a.com",
+          "published": "2026-11-30T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "47e7cbb1469a26c97882d4f8dbeba3b7",
           "title": "용인특례시, 2027학년도 정시 대비 진학 컨설팅…12월 7일부터 접수",
           "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447897",
@@ -2945,7 +2995,7 @@
           "published": "2026-11-29T21:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2e0e09eaec9b6a89791c1e372c381efb",
@@ -4505,6 +4555,66 @@
       "name": "입시 일정",
       "emoji": "📅",
       "items": [
+        {
+          "id": "9c427248839b876e3fa83f2c0cc21cdc",
+          "title": "수능 스마트기기 활용 부정행위 5명→6명... 교육부 &quot;부정행위 추가 확...",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611722?sid=102",
+          "source": "www.fnnews.com",
+          "published": "2026-11-30T05:41:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "ee2d9d4c8aa0d0bef49c3bad939ddd4d",
+          "title": "2027학년도 정시 지원 기초 가이드 배포｜진학사 활용법·합격선 분석·가나다군 지원전략 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2lnWVRWV3UxdjJHWGNTSC1SQmJLT0pIbjZhQ2pCaXIxWHJlQ2pieHRIaDFLa0tuNHMwNTdTWXlYQmdZZ2xLczk1Q1UyWDdBV1RibTNHYVVIYlNUREJGR1BtdGI2RDhZb0lFUi1lWEhmREVSQlZUcWNWaFBVZ2dKR3pSUFpXTV9ub3lj?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "2026-11-30T04:24:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "1ce066901bcd152f6efe08a9ad9eb224",
+          "title": "건국대 12월30일 정시 1:1 입학상담 'ASK:U' 개최.. '사전예약 300명 심층...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640028",
+          "source": "www.veritas-a.com",
+          "published": "2026-11-30T01:54:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "712bc4c0f4f2f29d16f544d84ad77dff",
+          "title": "한양사이버대, 2027학년도 1학기 신·편입생 모집…산업 연계 교육 경쟁...",
+          "link": "https://www.socialvalue.kr/news/view/1065577453738787",
+          "source": "www.socialvalue.kr",
+          "published": "2026-11-30T01:50:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "3c1293d25e980c600223103db93abf69",
+          "title": "수능·내신 미반영… 사이버한국외대, 신·편입생 4364명 모집",
+          "link": "https://n.news.naver.com/mnews/article/081/0003704379?sid=102",
+          "source": "www.seoul.co.kr",
+          "published": "2026-11-30T01:40:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "ec5fdcc69d3619a4e440c8848ed56554",
+          "title": "[재수 반수 대신 편입 107] 2027수능 가채점 이후 변수 '확대'.. 또 다른 해법 '편입학' 부각 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlZ3lvS1RqU0phMnRCWFJJOHktcUhCa3NzdjhwLVpHMlF4Q1BuWVpscDRXc1ktbFVxY2lxbW9DaXMyV0tqVTRnMnhRNVluekpkUWR2Wno2d1V5Q3BGQ0dobklkb0twLUZxX2ZnZg?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-11-30T00:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "3610f01833c3e49af57ef2f69f5f6ddc",
           "title": "“열차 백여대 지연”…대입 논술·면접 큰 차질 없어",
