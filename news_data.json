@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:15:26.272417+00:00",
+  "updated_at": "2026-12-05T19:59:04.813447+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-05T10:00:28.694387+00:00",
+          "published": "2026-12-05T19:44:08.093262+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -436,7 +436,7 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-05T10:03:00.447063+00:00",
+          "published": "2026-12-05T19:46:39.731873+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -449,7 +449,7 @@
           "published": "2026-12-05T06:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "00ce8d683016fb873bdb6a9e47966e7a",
@@ -592,9 +592,9 @@
           "is_new": false
         },
         {
-          "id": "bac46685e809029635772166b9348f23",
-          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
+          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
+          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -602,9 +602,9 @@
           "is_new": false
         },
         {
-          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
-          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
+          "id": "bac46685e809029635772166b9348f23",
+          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -1070,16 +1070,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "e998ccca7fc89d208195db6ce98a9dc4",
-          "title": "2027 논술 일정 돌입… 대학별 시험 날짜 총정리",
-          "link": "https://www.wikitree.co.kr/articles/1176608",
-          "source": "www.wikitree.co.kr",
-          "published": "2026-11-21T14:40:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1093,7 +1083,7 @@
           "title": "[2027정시특집] 한양대ERICA 836명(36.1%) ‘확대’.. '강화' 영어변별력 관건 부상",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=636765",
           "source": "베리타스알파",
-          "published": "2026-12-05T10:05:30.638223+00:00",
+          "published": "2026-12-05T19:49:09.118417+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2730,16 +2720,6 @@
           "link": "https://n.news.naver.com/mnews/article/003/0014337606?sid=102",
           "source": "www.newsis.com",
           "published": "2026-11-21T21:00:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "da3f8283bdb65a70ac725ad98d2e1c53",
-          "title": "수험생들 최교진 교육부장관 사퇴 촉구…수능 부정행위 대책 실효성 논...",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=629477",
-          "source": "www.cbci.co.kr",
-          "published": "2026-11-21T12:36:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
