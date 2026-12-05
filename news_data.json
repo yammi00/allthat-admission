@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:49:10.840194+00:00",
+  "updated_at": "2026-12-05T00:41:58.639900+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-04T16:34:24.910198+00:00",
+          "published": "2026-12-05T00:27:17.129670+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -476,10 +476,30 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-04T16:36:52.033987+00:00",
+          "published": "2026-12-05T00:29:45.009999+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "00ce8d683016fb873bdb6a9e47966e7a",
+          "title": "&quot;어느 대학이 유리할까&quot;…11일 이후 릴레이 정시 전략 설명회 예고",
+          "link": "https://n.news.naver.com/mnews/article/421/0009328349?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-04T23:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f1ec93089ccd5c5d9e47e9e0337a4b01",
+          "title": "[AI입시 A to Z] 수능 성적표 받으면 어디로?…12월 정시 설명회 한눈에",
+          "link": "https://www.newspim.com/news/view/20261204000587",
+          "source": "www.newspim.com",
+          "published": "2026-12-04T21:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "68a7dc68efbebc0704f359820ac66a66",
@@ -489,7 +509,7 @@
           "published": "2026-12-04T08:14:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e71f804594470cf472795507effc054a",
@@ -602,9 +622,9 @@
           "is_new": false
         },
         {
-          "id": "bac46685e809029635772166b9348f23",
-          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
+          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
+          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -612,9 +632,9 @@
           "is_new": false
         },
         {
-          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
-          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
+          "id": "bac46685e809029635772166b9348f23",
+          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -1143,7 +1163,17 @@
           "title": "[2027정시특집] 한양대ERICA 836명(36.1%) ‘확대’.. '강화' 영어변별력 관건 부상",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=636765",
           "source": "베리타스알파",
-          "published": "2026-12-04T16:39:22.166184+00:00",
+          "published": "2026-12-05T00:32:15.225463+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "4bdbd5247b5fe0442d298c45efac11be",
+          "title": "[2028정시] 한국외대 수능전형, 일반 1367명.. 국어와 수학 유리한 유형, 탐구 상위 1과목 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UazU4OTBYM000bnRVczFHbE5ZTUtEQW9yYmx2cWhsS3JBdncxS1VMbWtlZl9ST2FDNjdMM0hGRE5Vc2Z5Q0ZzdWt2bnI4NTkzUnM0dTI2bHVjYkpCdTR5ak5kRGJndDRVc1E?oc=5",
+          "source": "한입신문",
+          "published": "2026-12-04T06:29:40+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -2175,6 +2205,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "f1a2a5b71bb123d7847a98699a0b7aad",
+          "title": "“올해 취업 아직 포기하지 마세요”…유한킴벌리-한국콜마 등 인재 찾...",
+          "link": "https://n.news.naver.com/mnews/article/016/0002732880?sid=101",
+          "source": "biz.heraldcorp.com",
+          "published": "2026-12-04T23:31:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "cea67ad377dbc6ebb5708c3cfb2377e6",
           "title": "수능 최저학력기준 미충족 우려… 동국대듀이카, 수시 불합격 대비 학사...",
           "link": "https://www.newscj.com/news/articleView.html?idxno=3454843",
@@ -2182,17 +2222,17 @@
           "published": "2026-12-04T13:06:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "18b03c252c18586d17836001cc89ac90",
+          "id": "9359a45c0f82ecc31da872a922d112a0",
           "title": "숭실대, 22일 2027학년도 정시 지원전략 설명회 개최…맞춤 상담 제공 - 에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCa19RQl9EYzdjWEY2NHBacFJhY3ZFVF94aHpldml0N0xSMW1nNWhLeU5GVFo0ZklBc3BIclJJc3lhX1hMQlBqTkFyRjdDaUdBT1l0WjdSWFVyZzA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iS0J6TFFtVi12aXRDUC1xbl90ckRZcTZiblQxLTRaT0xacWtPSlA0VG5BNDc3aHUyeEp0b1hqQ0k4RTk0djB1MUQyRWp3QVNqd3ZFQ01Hdk5ZMlUySDM2U21HVQ?oc=5",
           "source": "에너지경제신문",
           "published": "2026-12-04T02:59:14+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "10c7e1b74f46d45de057b01ec946d225",
@@ -2780,16 +2820,6 @@
           "link": "https://www.cbci.co.kr/news/articleView.html?idxno=629477",
           "source": "www.cbci.co.kr",
           "published": "2026-11-21T12:36:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "24a240281825f7565ae927ae385ed86c",
-          "title": "[AI입시 A to Z] 전문대 수시 2차, 나에게 맞는 전공 고르려면",
-          "link": "https://www.newspim.com/news/view/20261120000522",
-          "source": "www.newspim.com",
-          "published": "2026-11-20T21:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
