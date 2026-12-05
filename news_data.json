@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:41:58.639900+00:00",
+  "updated_at": "2026-12-05T10:15:26.272417+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-05T00:27:17.129670+00:00",
+          "published": "2026-12-05T10:00:28.694387+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -423,46 +423,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "4bf361df9ca90d5f0cc9875b21acb52c",
-          "title": "2027 수능 끝, 강화된 감독 속 마친 '긴 하루'… 사진으로 돌아보는 한 ...",
-          "link": "https://n.news.naver.com/mnews/article/022/0004177003?sid=102",
-          "source": "www.segye.com",
-          "published": "2026-11-21T08:11:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "8d1113a3c406bfb8ba5329ed53d09b85",
-          "title": "수험생 43% “올해 수능, 약간 어려웠어”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004010954?sid=102",
-          "source": "www.chosun.com",
-          "published": "2026-11-21T04:48:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "7c9fed0d547fc8e51c8467a6528b18e4",
-          "title": "[심양섭의 정론직격]교육부 장관 물러나고 입시제도 패러다임을 바꿔라",
-          "link": "https://www.pennmike.com/news/articleView.html?idxno=132402",
-          "source": "www.pennmike.com",
-          "published": "2026-11-21T03:10:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "95428732f62d8ec372621ca938450719",
-          "title": "[2027 수능]국어 1등급컷 90~94점·수학 85~89점 예상",
-          "link": "http://www.metroseoul.co.kr/article/20261121500038",
-          "source": "www.metroseoul.co.kr",
-          "published": "2026-11-21T01:38:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -476,10 +436,20 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-05T00:29:45.009999+00:00",
+          "published": "2026-12-05T10:03:00.447063+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "8ae7336383a62cefdec6022f396a63e6",
+          "title": "윤겸서 윤입시전략연구소장이 말하는 2027 정시 필승 전략…“수학·탐...",
+          "link": "https://news.mtn.co.kr/article/2026120515142693030",
+          "source": "news.mtn.co.kr",
+          "published": "2026-12-05T06:16:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "00ce8d683016fb873bdb6a9e47966e7a",
@@ -489,7 +459,7 @@
           "published": "2026-12-04T23:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f1ec93089ccd5c5d9e47e9e0337a4b01",
@@ -499,7 +469,7 @@
           "published": "2026-12-04T21:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "68a7dc68efbebc0704f359820ac66a66",
@@ -622,9 +592,9 @@
           "is_new": false
         },
         {
-          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
-          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
+          "id": "bac46685e809029635772166b9348f23",
+          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -632,9 +602,9 @@
           "is_new": false
         },
         {
-          "id": "bac46685e809029635772166b9348f23",
-          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
+          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
+          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -1110,46 +1080,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "ae365500a49df7862f78621c923e8e42",
-          "title": "학폭 2호, 대학마다 다른 입시 문턱[원희영의 법으로 읽는 세상]",
-          "link": "https://n.news.naver.com/mnews/article/050/0000113580?sid=101",
-          "source": "magazine.hankyung.com",
-          "published": "2026-11-21T08:59:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "49616583c1b5b9cb4df85b3cd4c9b27f",
-          "title": "2027 수능 가채점 등급컷 총정리…국어·수학·탐구 예상 점수와 수시·...",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16282392",
-          "source": "www.topstarnews.net",
-          "published": "2026-11-21T07:52:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "f9e5394a0c23e20d75943b5175e06cf4",
-          "title": "“앞치마 입고 시험보라”... 대학 논술장도 초긴장",
-          "link": "https://n.news.naver.com/mnews/article/023/0004010953?sid=102",
-          "source": "www.chosun.com",
-          "published": "2026-11-21T03:53:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "0a15527c0a28e1a1b0a5a62e4109f662",
-          "title": "&quot;논술 봐야 하는데&quot;…주말 경부선 탈선에 수험생 '발 동동'",
-          "link": "https://n.news.naver.com/mnews/article/215/0001273466?sid=102",
-          "source": "www.wowtv.co.kr",
-          "published": "2026-11-21T01:36:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1163,7 +1093,7 @@
           "title": "[2027정시특집] 한양대ERICA 836명(36.1%) ‘확대’.. '강화' 영어변별력 관건 부상",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=636765",
           "source": "베리타스알파",
-          "published": "2026-12-05T00:32:15.225463+00:00",
+          "published": "2026-12-05T10:05:30.638223+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1176,7 +1106,7 @@
           "published": "2026-12-04T06:29:40+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "88ed9f20a4e5b4d04268748893548dcf",
@@ -2212,7 +2142,7 @@
           "published": "2026-12-04T23:31:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "cea67ad377dbc6ebb5708c3cfb2377e6",
@@ -2232,7 +2162,7 @@
           "published": "2026-12-04T02:59:14+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "10c7e1b74f46d45de057b01ec946d225",
@@ -2240,16 +2170,6 @@
           "link": "https://news.unn.net/news/articleView.html?idxno=601571",
           "source": "news.unn.net",
           "published": "2026-12-04T00:20:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "fe3df2b1c9fef801e7c255dacb73c816",
-          "title": "[단독] [2027정시] ‘무료로 받는 정시 컨설팅’.. 지자체/교육청 1대1 진학상담 ‘총정리’ - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dGhIckhNYUlRbzFLdEp4QWhXbWdHZi1Ed0hfQmtNN3labndVaFloODdlYjFLZmFLVmdfMUpYV1dfcTh3NHl6NHZWLWROYXBORi1tUDhMQmx4ZnJlU2JZUkJEckF3RTd4LXlMaA?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-03T08:27:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
