@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:59:04.813447+00:00",
+  "updated_at": "2026-12-06T01:38:05.100842+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-05T19:44:08.093262+00:00",
+          "published": "2026-12-06T01:23:19.440229+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -436,10 +436,20 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-05T19:46:39.731873+00:00",
+          "published": "2026-12-06T01:25:46.040335+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "5de5e75e2bbcdfe996f06ddba687a61d",
+          "title": "첫째 대학 보냈더니 또 바뀐 수능…둘째 입시 앞둔 엄마는 결국 포기했...",
+          "link": "https://n.news.naver.com/mnews/article/053/0000063622?sid=102",
+          "source": "weekly.chosun.com",
+          "published": "2026-12-05T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "8ae7336383a62cefdec6022f396a63e6",
@@ -1050,26 +1060,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "95958d25e0630dc2a083a2249e9fd207",
-          "title": "AI 커닝, 수능 포함 국가시험 개편 어떻게…시험대 선 정부",
-          "link": "https://n.news.naver.com/mnews/article/421/0009302972?sid=102",
-          "source": "www.news1.kr",
-          "published": "2026-11-21T21:29:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "c0f186b3815d0f642a0dadc8a064b17b",
-          "title": "흔들리는 수능에 커지는 '폐지' 목소리[평가 시험대②]",
-          "link": "https://n.news.naver.com/mnews/article/003/0014337619?sid=102",
-          "source": "www.newsis.com",
-          "published": "2026-11-21T21:02:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1083,7 +1073,7 @@
           "title": "[2027정시특집] 한양대ERICA 836명(36.1%) ‘확대’.. '강화' 영어변별력 관건 부상",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=636765",
           "source": "베리타스알파",
-          "published": "2026-12-05T19:49:09.118417+00:00",
+          "published": "2026-12-06T01:28:16.246454+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2660,66 +2650,6 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUVVYWkkwUVRUbWkyVUZId1ZfcjJWMXNlbzlhMjh3Q0ZZeFplNlFCeGUyTktHZ0RPWHpmSGdGb1VPSC1aN0pMa0s1eVVvNG1ST1dSRnpHQnpMWkps?oc=5",
           "source": "서플 뉴스",
           "published": "2026-11-22T01:40:04+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "9b42ca0b0d4a94a109856c0238f9b06b",
-          "title": "AI 커닝에 시험제도 손질론…수능은 서·논술형, 국가자격은 종목 정비",
-          "link": "https://www.ekn.kr/web/view.php?key=20261122021012961",
-          "source": "www.ekn.kr",
-          "published": "2026-11-22T01:24:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "62d630d508f19832d242b898866ccd87",
-          "title": "객관식 수능 손질하나...AI 커닝에 '서·논술형·자격고사' 거론",
-          "link": "https://n.news.naver.com/mnews/article/123/0002394552?sid=102",
-          "source": "www.joseilbo.com",
-          "published": "2026-11-22T00:39:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "0245a188a9d370e1a6c830fab7583a48",
-          "title": "AI 부정행위에 수능 신뢰 '뚝'…&quot;대입평가 틀 바꾸자&quot; 논의 본격화",
-          "link": "https://www.news2day.co.kr/article/20261122500002",
-          "source": "www.news2day.co.kr",
-          "published": "2026-11-22T00:08:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "1a15eb14c76bd12a4fc254fc78923624",
-          "title": "스마트안경 부정행위에 수능 개편론…서·논술형·자격고사 거론",
-          "link": "https://n.news.naver.com/mnews/article/014/0005607700?sid=102",
-          "source": "www.fnnews.com",
-          "published": "2026-11-21T23:58:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "8d72f0fed86e6c2a56123a41f47bd5fd",
-          "title": "AI 커닝에 흔들린 수능 공정성, 평가체계 개편론 부상",
-          "link": "https://www.newscj.com/news/articleView.html?idxno=3450990",
-          "source": "www.newscj.com",
-          "published": "2026-11-21T22:02:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "192ca758246eff9356516316e00dc73d",
-          "title": "수능 끝, 논술·면접 돌입…최저 충족·수시 납치 따져봐야",
-          "link": "https://n.news.naver.com/mnews/article/003/0014337606?sid=102",
-          "source": "www.newsis.com",
-          "published": "2026-11-21T21:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
