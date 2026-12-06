@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:58:32.189823+00:00",
+  "updated_at": "2026-12-06T18:40:27.819960+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-06T09:43:57.662664+00:00",
+          "published": "2026-12-06T18:25:36.928395+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -406,7 +406,7 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-06T09:46:24.856747+00:00",
+          "published": "2026-12-06T18:28:07.008904+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -419,17 +419,7 @@
           "published": "2026-12-06T05:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
-        },
-        {
-          "id": "af4df0a28e33a34c4a12d6ade21ca80e",
-          "title": "[2027 정시] 성균관대 국·수 90% vs 중앙대 출결 10%... 2027 특성화고 정시, 대학별 '반영 셈법' 갈렸다 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VjBhZWFuNlhTUGdaZlFDaTdGem95b21iTmNWN2ZlT05JWE5tNTREdEJIa19OcWk0X29VcEp1R0FYWXFBYkx2Uy0xTnJyY0lTekMxb2tkWTNHbmRCSkpNRl94b0lLQQ?oc=5",
-          "source": "교육을 비추다",
-          "published": "2026-12-06T04:55:19+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "be6595ef2e6f82d727edbcc9ace2ca8a",
@@ -439,7 +429,17 @@
           "published": "2026-12-06T04:14:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
+        },
+        {
+          "id": "af4df0a28e33a34c4a12d6ade21ca80e",
+          "title": "[2027 정시] 성균관대 국·수 90% vs 중앙대 출결 10%... 2027 특성화고 정시, 대학별 '반영 셈법' 갈렸다 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VjBhZWFuNlhTUGdaZlFDaTdGem95b21iTmNWN2ZlT05JWE5tNTREdEJIa19OcWk0X29VcEp1R0FYWXFBYkx2Uy0xTnJyY0lTekMxb2tkWTNHbmRCSkpNRl94b0lLQQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-05T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
         },
         {
           "id": "5de5e75e2bbcdfe996f06ddba687a61d",
@@ -602,6 +602,16 @@
           "is_new": false
         },
         {
+          "id": "e0a9d7044f159362914d0e79edc99b8e",
+          "title": "[단독][2027정시] 상위15개대 지난해 수시이월 '이공계 인기학과' 쏠림....",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640597",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-02T08:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "bac46685e809029635772166b9348f23",
           "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
@@ -615,16 +625,6 @@
           "id": "e5e69a7e43a3d67b22390e7fb32567ef",
           "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
-          "source": "www.veritas-a.com",
-          "published": "2026-12-02T08:12:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "e0a9d7044f159362914d0e79edc99b8e",
-          "title": "[단독][2027정시] 상위15개대 지난해 수시이월 '이공계 인기학과' 쏠림....",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640597",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -1043,7 +1043,7 @@
           "title": "[2027정시특집] 한양대ERICA 836명(36.1%) ‘확대’.. '강화' 영어변별력 관건 부상",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=636765",
           "source": "베리타스알파",
-          "published": "2026-12-06T09:48:51.577204+00:00",
+          "published": "2026-12-06T18:30:35.816084+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2065,6 +2065,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "f2565a56882b68b084aa4241d062180b",
+          "title": "경상국립대, 2027학년도 정시 915명 모집",
+          "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650991",
+          "source": "www.gnnews.co.kr",
+          "published": "2026-12-06T11:04:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "35ab57da0888ebcea90d0d34e5b66297",
+          "title": "[2027 정시] 수능 성적증명서 7일 오후 1시부터 4일간 발급 중단... 성적통지표 사이트와 헷갈리면 낭패 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KNlNVOEd1akdTOEFIOEdfdmdSRm5hTHNQZ2JGaXlGdWhpRjZ1Q1Zpa1F4R2swOWNJOXBPbzdBSndFSnRod1BxS2Q0ellreU5FQ3NhR0MwQWFGVjFXcDdUTzhxaVd4UQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-06T09:40:12+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "f1a2a5b71bb123d7847a98699a0b7aad",
           "title": "“올해 취업 아직 포기하지 마세요”…유한킴벌리-한국콜마 등 인재 찾...",
           "link": "https://n.news.naver.com/mnews/article/016/0002732880?sid=101",
@@ -2510,26 +2530,6 @@
           "link": "https://n.news.naver.com/mnews/article/008/0005444694?sid=102",
           "source": "www.mt.co.kr",
           "published": "2026-11-22T19:05:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "9f6554581dbd1425ee6ed3b6254569dd",
-          "title": "AI커닝 부실 대응으로 불신 키워…수능 전후 브링핑에서도 모습 안 보여",
-          "link": "https://n.news.naver.com/mnews/article/011/0004684878?sid=100",
-          "source": "www.sedaily.com",
-          "published": "2026-11-22T10:16:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "533bbf1176786d4b01d59c4d5e6e84f9",
-          "title": "합격예측 앱, 포털 환산점수 도구…손쉽게 대입 전략 세운다",
-          "link": "https://n.news.naver.com/mnews/article/658/0000161893?sid=101",
-          "source": "www.kookje.co.kr",
-          "published": "2026-11-22T10:01:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
