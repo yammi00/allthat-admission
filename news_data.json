@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:40:27.819960+00:00",
+  "updated_at": "2026-12-07T01:54:23.223438+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,17 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-06T18:25:36.928395+00:00",
+          "published": "2026-12-07T01:39:35.373666+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "d807949654112be20234ed6eca8b84ae",
+          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-04T08:06:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -110,16 +120,6 @@
           "link": "https://n.news.naver.com/mnews/article/081/0003704521?sid=101",
           "source": "www.seoul.co.kr",
           "published": "2026-11-30T06:08:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "d807949654112be20234ed6eca8b84ae",
-          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-11-27T08:17:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -373,26 +373,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "000acb3a94286b62e78d5aeec4f741cb",
-          "title": "[박원장의 대치동리포트] 2027학년도 대학수학능력시험 가채점 결과분석...",
-          "link": "https://edu.donga.com/news/articleView.html?idxno=113990",
-          "source": "edu.donga.com",
-          "published": "2026-11-23T00:58:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "504e7b597dbb1a1a75655ffbc6c4f2f7",
-          "title": "수능 1등급 커트라인 국어 90~95점, 수학은 84~90점",
-          "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2452499",
-          "source": "www.ccdailynews.com",
-          "published": "2026-11-23T00:56:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -406,7 +386,7 @@
           "title": "공학계열 학생부, 수리·실험·검증 과정에서 전공 역량 드러난다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54815",
           "source": "에듀진",
-          "published": "2026-12-06T18:28:07.008904+00:00",
+          "published": "2026-12-07T01:42:04.724991+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -602,16 +582,6 @@
           "is_new": false
         },
         {
-          "id": "e0a9d7044f159362914d0e79edc99b8e",
-          "title": "[단독][2027정시] 상위15개대 지난해 수시이월 '이공계 인기학과' 쏠림....",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640597",
-          "source": "www.veritas-a.com",
-          "published": "2026-12-02T08:12:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "bac46685e809029635772166b9348f23",
           "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
@@ -625,6 +595,16 @@
           "id": "e5e69a7e43a3d67b22390e7fb32567ef",
           "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-02T08:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "e0a9d7044f159362914d0e79edc99b8e",
+          "title": "[단독][2027정시] 상위15개대 지난해 수시이월 '이공계 인기학과' 쏠림....",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640597",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -1010,26 +990,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "6e63db3491c4aa54d0f53c4ba4cd0f10",
-          "title": "약대 합격선 줄줄이 상승…서울대 약대 290점 '최고치' 전망",
-          "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549526",
-          "source": "www.kpanews.co.kr",
-          "published": "2026-11-22T20:56:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "2f19588331bf7f57a62555efcb980747",
-          "title": "수능 '유통기한' 끝났다?... 서술·논술 위주로 바꿔도 갈 길은 '첩첩산...",
-          "link": "https://n.news.naver.com/mnews/article/469/0000967118?sid=102",
-          "source": "www.hankookilbo.com",
-          "published": "2026-11-22T19:32:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1219,21 +1179,21 @@
           "is_new": false
         },
         {
-          "id": "3e89c9187a8eefa9c9f0e9434d271c84",
-          "title": "대치동 윈터스쿨 상상미학, 예비 고2, 고3 미대·예체능 입시생 모집…...",
-          "link": "https://www.gosiweek.com/article/1065595238154975",
-          "source": "www.gosiweek.com",
-          "published": "2026-11-27T06:44:00+00:00",
+          "id": "049372d683747b509c85b72fd7be78ab",
+          "title": "[단독][2027정시] '수학강세/사탐런' 상위15개대 수능반영 유불리 ..'수학 잘봤다면 서강대 성대' - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VX1dZZzBXbVh0eEpDWkwtZjM4bkMxZXZ5c1VXZDNrTVpYR183ZUx3RF9EUThjUjAwLW9mSWNpMDRLbkNaWXBPbW9XZ1NSdGs5TTVUaEtENGZwTFFvMkJrQ1JsbS1iU2dDc3BLbg?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-11-27T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "049372d683747b509c85b72fd7be78ab",
-          "title": "[단독][2027정시] '수학강세/사탐런' 상위15개대 수능반영 유불리 ..'수학 잘봤다면 서강대 성대' - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VX1dZZzBXbVh0eEpDWkwtZjM4bkMxZXZ5c1VXZDNrTVpYR183ZUx3RF9EUThjUjAwLW9mSWNpMDRLbkNaWXBPbW9XZ1NSdGs5TTVUaEtENGZwTFFvMkJrQ1JsbS1iU2dDc3BLbg?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-11-27T05:24:00+00:00",
+          "id": "3e89c9187a8eefa9c9f0e9434d271c84",
+          "title": "대치동 윈터스쿨 상상미학, 예비 고2, 고3 미대·예체능 입시생 모집…...",
+          "link": "https://www.gosiweek.com/article/1065595238154975",
+          "source": "www.gosiweek.com",
+          "published": "2026-11-27T06:44:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1535,6 +1495,17 @@
       "name": "교육과정·정책",
       "emoji": "📋",
       "items": [
+        {
+          "id": "392da72285d680d49097c6a8b085d533",
+          "title": "경찰청장&middot;교육부장관 직무대행, 학교 찾아 안전망 점검",
+          "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792527",
+          "source": "정책브리핑(교육부)",
+          "published": "2026-12-07T00:00:00+00:00",
+          "type": "official",
+          "no_expire": true,
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "a9260677575c4a4263cb00b70c7d0793",
           "title": "2027학년도 대학수학능력시험 문제 및 정답 이의신청 심사 결과 보도자료",
@@ -2065,6 +2036,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "0b4c2a2f5c0eabf4229ec625af33e353",
+          "title": "2027학년도 수능 성적 11일 통지…정시 원서 접수는 내년 1월 - 한국IT산업뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzVzlYWWNYZk5uY3BDeWxldm9vaVRIM1NMengyOGZvWTJpbGFYalE4WDlOVzV1cjBsdG9MQ3dwa29mdjJfMkZXZ1ZONHA?oc=5",
+          "source": "한국IT산업뉴스",
+          "published": "2026-12-07T00:10:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "4a136537dbd49da339416c0de991bcd4",
+          "title": "건국대 2027 편입 경쟁률 30.18대1.. '일반편입 철학과 82.67대1 최고'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=641329",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-06T23:58:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "f2565a56882b68b084aa4241d062180b",
           "title": "경상국립대, 2027학년도 정시 915명 모집",
           "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650991",
@@ -2072,7 +2063,7 @@
           "published": "2026-12-06T11:04:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "35ab57da0888ebcea90d0d34e5b66297",
@@ -2080,6 +2071,16 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KNlNVOEd1akdTOEFIOEdfdmdSRm5hTHNQZ2JGaXlGdWhpRjZ1Q1Zpa1F4R2swOWNJOXBPbzdBSndFSnRod1BxS2Q0ellreU5FQ3NhR0MwQWFGVjFXcDdUTzhxaVd4UQ?oc=5",
           "source": "교육을 비추다",
           "published": "2026-12-06T09:40:12+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "08b341ea770726c328ab3506b354cecb",
+          "title": "[2027정시특집] 태재대 3월모집 80명.. '수능 대신 토론/면접 중심 선발' - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ub2w1SHZ0R1ZTb1IxaFRtdkRpUWI5MHVhNWVIa1dTalh3c1NTT3RZTDloWDhXM0lfd1lRVVYtSWdIeEpaTjRnOFhGMXBJMlhoVVNVOHZndktsNXIyMzc4c0NIdktXd3FiekhfUQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-06T05:03:01+00:00",
           "type": "news",
           "grade": "all",
           "is_new": true
@@ -2510,26 +2511,6 @@
           "link": "https://n.news.naver.com/mnews/article/014/0005608164?sid=102",
           "source": "www.fnnews.com",
           "published": "2026-11-23T02:15:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "e8825f695524a50efccdfa79adef868d",
-          "title": "성동구, ‘2027학년도 대입 정시 설명회’ 12월 14일 개최…선착순 500명...",
-          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065568954793309",
-          "source": "www.megaeconomy.co.kr",
-          "published": "2026-11-22T23:38:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "b3b1339c6f5c8eb6605c9f86f6581757",
-          "title": "이젠 '복장'부터 시험에 든다… AI커닝이 바꾼 논술시험장",
-          "link": "https://n.news.naver.com/mnews/article/008/0005444694?sid=102",
-          "source": "www.mt.co.kr",
-          "published": "2026-11-22T19:05:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
