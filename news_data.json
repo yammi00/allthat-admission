@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:55:25.470893+00:00",
+  "updated_at": "2026-12-09T00:43:25.910612+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-08T12:40:46.183415+00:00",
+          "published": "2026-12-09T00:28:26.894293+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -253,16 +253,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "ae5e40e2d5a5a2c038cd14a1fb599866",
-          "title": "NE능률, ‘2027학년도 수능 영어 분석 자료’ 3종 공개",
-          "link": "https://www.lawissue.co.kr/view.php?ud=202611242234353589f4ab64559d_12",
-          "source": "www.lawissue.co.kr",
-          "published": "2026-11-24T13:36:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -272,6 +262,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "52ab825649564457c98db8a34b590e80",
+          "title": "[거인의어깨 입시컨설팅] 2027학년도 정시 지원 전략…&quot;학과 중심 지원...",
+          "link": "https://www.newspim.com/news/view/20261203000400",
+          "source": "www.newspim.com",
+          "published": "2026-12-08T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1cc05d1f72355661c62ab351bf84f0d7",
+          "title": "[김경범의 K-교육 디자인]AI 활용 수능 부정행위, 대학입시의 ‘가까운...",
+          "link": "http://www.newstomato.com/ReadNews.aspx?no=1323366&inflow=N",
+          "source": "www.newstomato.com",
+          "published": "2026-12-08T21:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "4fd2f737e67ffe9492b63d5286e7b4aa",
           "title": "AI 시대에 철학과 인기…고대 수시 113대 1, 건대 편입 경쟁률 1위",
           "link": "https://n.news.naver.com/mnews/article/025/0003571054?sid=102",
@@ -279,7 +289,7 @@
           "published": "2026-12-08T11:51:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "60b4bd96098cc8df292589c215578f47",
@@ -289,7 +299,7 @@
           "published": "2026-12-08T10:52:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "19b1a332c738e058940a50eef2884804",
@@ -299,7 +309,7 @@
           "published": "2026-12-08T10:10:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "01a1f1bceabf18ce5fdf7fd29f52038d",
@@ -309,7 +319,7 @@
           "published": "2026-12-08T10:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "65ccced6e2220ce968ddd7d00b47468c",
@@ -319,7 +329,7 @@
           "published": "2026-12-08T08:49:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ca51b984ccc0f7c8117c5188d64b1cc2",
@@ -329,7 +339,7 @@
           "published": "2026-12-08T07:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1ac027f043cd1aab2d63c7113e191d17",
@@ -702,6 +712,16 @@
           "is_new": false
         },
         {
+          "id": "bcd13c5337ca83e5b16235c9935a5301",
+          "title": "[2028 대입] “수능으로 카이스트 못 간다”…2028 이공계 특성화대 정시 ‘사실상 퇴장’ - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdmR2d1lyOE9vQmo4WFlnMC1ta3FKZjRwMVdyOU9fR2htMGlRbzJzNjQyOE5rMVI1VUJaajFVczdCa0RGNXpzSlNiQWpDTUt6OUoxbF9mcFNlYldVb1Z1eTlwV0l5QQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-11-30T00:55:45+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "131f81019fa6d791424ddac6f921bc09",
           "title": "대입캘린더 (26/12/04~)",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=639900",
@@ -853,7 +873,37 @@
           "title": "2027학년도 이화여대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54849",
           "source": "에듀진",
-          "published": "2026-12-08T12:45:37.755783+00:00",
+          "published": "2026-12-09T00:33:23.738340+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "74dcf963b5f5abeeebd11a536e12f0e1",
+          "title": "주요 9개대 자연계열 정시 모의지원자 절반 넘게 '사탐 응시'",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776510",
+          "source": "www.gukjenews.com",
+          "published": "2026-12-09T00:24:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "37b8f4983a99c164f35316f50ddb74c6",
+          "title": "9개 대학 자연계열 정시 모의지원서 사탐 응시자 비중 '절반' 이상",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114332",
+          "source": "edu.donga.com",
+          "published": "2026-12-08T23:24:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ee1502e168a60d427d68a42f0ce983ab",
+          "title": "2027학년도 대입은 중구에 맡기세요",
+          "link": "https://n.news.naver.com/mnews/article/081/0003707142?sid=102",
+          "source": "www.seoul.co.kr",
+          "published": "2026-12-08T13:17:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -866,7 +916,7 @@
           "published": "2026-12-08T10:50:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "54af92d05b1e42024f890f67e972fe6c",
@@ -876,7 +926,7 @@
           "published": "2026-12-08T07:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5b5838d4bc3b5d66ca29455d2233b98f",
@@ -886,7 +936,7 @@
           "published": "2026-12-08T05:10:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a5d319686b084a052820a0f3e50b2b2a",
@@ -896,7 +946,7 @@
           "published": "2026-12-08T01:18:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b3dd1a2158004722d3d1189fed9b6373",
@@ -1267,16 +1317,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "6701b3f105bc793409732173dfbf308b",
-          "title": "수능 정답률로 미리 본 정시…수학 힘 세지고 '사탐런' 실익 줄 듯",
-          "link": "https://n.news.naver.com/mnews/article/421/0009308285?sid=102",
-          "source": "www.news1.kr",
-          "published": "2026-11-24T22:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1294,7 +1334,7 @@
           "type": "official",
           "no_expire": true,
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "392da72285d680d49097c6a8b085d533",
@@ -1817,6 +1857,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "9d4d18f7ba78097870fe343802a04641",
+          "title": "수능 성적표 발표일 어디서?...오전 9시·오후 2시 '이것' 먼저 챙기세요",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776517",
+          "source": "www.gukjenews.com",
+          "published": "2026-12-09T00:28:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "b17ed3ad879e4b25c8c5b6c793c2fe95",
           "title": "[단독] '변표 없는 상담' 2027정시박람회 실효성 논란.. '성적 통지 당일' 11일 개막 - 베리타스알파",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84elUwQjMyMlA3WGZPTXJYSWo2dmZLc00xVkJjY1F3dGhuVWwwZlNEandqdEVrbWJxcE9LSHlwUzh6VlVkREQwY3U1OVZpX0JtSnZBQlhFUmVjSEFETlhjQ0J3djgyVWNTVTlINw?oc=5",
@@ -1824,7 +1874,7 @@
           "published": "2026-12-08T06:17:07+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d80549ed3891716c77b81f2b27c61e80",
@@ -1834,7 +1884,7 @@
           "published": "2026-12-08T04:44:05+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "471e70e96f26992dac65f2ce912d966f",
@@ -1857,11 +1907,11 @@
           "is_new": false
         },
         {
-          "id": "0b4c2a2f5c0eabf4229ec625af33e353",
-          "title": "2027학년도 수능 성적 11일 통지…정시 원서 접수는 내년 1월 - 한국IT산업뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzVzlYWWNYZk5uY3BDeWxldm9vaVRIM1NMengyOGZvWTJpbGFYalE4WDlOVzV1cjBsdG9MQ3dwa29mdjJfMkZXZ1ZONHA?oc=5",
-          "source": "한국IT산업뉴스",
-          "published": "2026-12-07T00:10:00+00:00",
+          "id": "85d950b45ea9a1989a6de4f0ec9ad6ef",
+          "title": "2027학년도 수능 성적 11일 통지…정시 원서 접수는 내년 1월 - 한국공공정책신문",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrRDVFazFOUE5iRzY4anBBWG5XUXNEN1NsRkl5ZEx5NEVJSE4wTmoyUGx1VFFWVDBmUUJhTk9ncFZ6T0NH?oc=5",
+          "source": "한국공공정책신문",
+          "published": "2026-12-07T00:09:59+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
@@ -2215,16 +2265,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "51b61ad2a46a206e0dff6326f7c02dc6",
-          "title": "\"나에게 유리한 정시 지원 전략 금천구, 2027학년도 대입 설명회 개최 - 뉴스줌",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xeUJ4aEZuN3hFTkVHdGthRi13cV9mZlVWRHQyamJLTmtVZ1ptMFdLQS02SXhLcUVOaVJiMDVRLXFzTmZZ?oc=5",
-          "source": "뉴스줌",
-          "published": "2026-11-24T23:43:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -2241,7 +2281,7 @@
           "published": "2026-12-08T06:04:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "98289292fb9a1345e2df9047b205eccc",
