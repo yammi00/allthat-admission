@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:43:25.910612+00:00",
+  "updated_at": "2026-12-09T14:16:35.498028+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,10 +19,20 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-09T00:28:26.894293+00:00",
+          "published": "2026-12-09T14:01:18.344826+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "d70bcabeb2959d051ec0bca0cacb6fef",
+          "title": "[성신여대, 2027 정시 특집] 첨단분야 모집 대폭 확대, ‘융합AI반도체공...",
+          "link": "https://dhnews.co.kr/news/view/1065578571293046",
+          "source": "dhnews.co.kr",
+          "published": "2026-12-09T02:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "14f8f7c426f6b84e0be979275211dba8",
@@ -233,26 +243,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "7acbfd1b4f01c801aff0a313d08eea89",
-          "title": "[2027논술면접 최종체크] 이번 주말 한양대 논술 어떻게 나올까.. 논술1...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639184",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T07:14:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "d330c2dd951fb07449b4dca561cfec9c",
-          "title": "반포 수학학원 잠룡승천, 선착순 '무료 실력 점검 테스트·대치동식 1:1...",
-          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=399907",
-          "source": "www.fntoday.co.kr",
-          "published": "2026-11-25T01:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -262,6 +252,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "a8946991943cc6b3895d8887090296c3",
+          "title": "'서울대 출신' 장기하, 모교 방문해 밝힌 입학 비화...&quot;수능 400점 만점에...",
+          "link": "https://www.insight.co.kr/news/585502",
+          "source": "www.insight.co.kr",
+          "published": "2026-12-09T13:48:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1ad67f81617075935cea217991d8e786",
+          "title": "지방의대 정시 45%는 지역학생 선발…출신지역 따라 유불리 갈릴듯[교육...",
+          "link": "https://n.news.naver.com/mnews/article/020/0003768459?sid=102",
+          "source": "www.donga.com",
+          "published": "2026-12-09T02:35:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "52ab825649564457c98db8a34b590e80",
           "title": "[거인의어깨 입시컨설팅] 2027학년도 정시 지원 전략…&quot;학과 중심 지원...",
           "link": "https://www.newspim.com/news/view/20261203000400",
@@ -269,7 +279,7 @@
           "published": "2026-12-08T22:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1cc05d1f72355661c62ab351bf84f0d7",
@@ -279,7 +289,7 @@
           "published": "2026-12-08T21:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4fd2f737e67ffe9492b63d5286e7b4aa",
@@ -572,9 +582,9 @@
           "is_new": false
         },
         {
-          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
-          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
+          "id": "bac46685e809029635772166b9348f23",
+          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -582,9 +592,9 @@
           "is_new": false
         },
         {
-          "id": "bac46685e809029635772166b9348f23",
-          "title": "[단독][2027고입잣대] '최상위 대입실적의 비결'.. 민사고 하나고 한민고...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640676",
+          "id": "e5e69a7e43a3d67b22390e7fb32567ef",
+          "title": "[단독] 2027논술 수능이후 10개교 중 8개교 응시율 '상승'.. '난도 하락에...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640649",
           "source": "www.veritas-a.com",
           "published": "2026-12-02T08:12:00+00:00",
           "type": "news",
@@ -716,7 +726,7 @@
           "title": "[2028 대입] “수능으로 카이스트 못 간다”…2028 이공계 특성화대 정시 ‘사실상 퇴장’ - 교육을 비추다",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdmR2d1lyOE9vQmo4WFlnMC1ta3FKZjRwMVdyOU9fR2htMGlRbzJzNjQyOE5rMVI1VUJaajFVczdCa0RGNXpzSlNiQWpDTUt6OUoxbF9mcFNlYldVb1Z1eTlwV0l5QQ?oc=5",
           "source": "교육을 비추다",
-          "published": "2026-11-30T00:55:45+00:00",
+          "published": "2026-11-30T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -810,56 +820,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "cb82e4a867b411a30aeb7ecf4f8c3254",
-          "title": "&quot;의대 아니다&quot; 이번 수능에서 최상위 찍은 수험생들이 선택한 '학과'",
-          "link": "https://www.wikitree.co.kr/articles/1177795",
-          "source": "www.wikitree.co.kr",
-          "published": "2026-11-25T12:18:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "3e33ac0c4ceb33f3d6bc59acb374472a",
-          "title": "모평/학평 'AI 커닝 실험대' 되나.. 2028학년 '8모 성적 보고 수시 지원...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639308",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T10:52:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "fb9465902a436eccfb434a08fb09a8df",
-          "title": "디지털대성, 대입 개편에 '국어 콘텐츠' 및 신유형 강사 확보 주력",
-          "link": "https://n.news.naver.com/mnews/article/008/0005446450?sid=101",
-          "source": "www.mt.co.kr",
-          "published": "2026-11-25T08:54:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "d95a52bba7884681e4fe4720b5075b9f",
-          "title": "[2027 입시] 내신 1.0등급대, 의대 지원 집중도 낮아져…반도체 계약학과...",
-          "link": "https://www.cfnews.kr/news/article.html?no=113718",
-          "source": "www.cfnews.kr",
-          "published": "2026-11-25T07:22:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "86c900705bcaec9243e9e1d2af9234b5",
-          "title": "2027정시박람회 수능 성적 통지일 맞춰 '내달 11일 개막'.. '안갯속 대입...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639126",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T03:34:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -869,14 +829,44 @@
       "emoji": "📊",
       "items": [
         {
-          "id": "05159cc660df2827100c6b98606b5d4a",
-          "title": "2027학년도 이화여대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54849",
+          "id": "df1f87d778b8f3837b56220ea4b5fba4",
+          "title": "같은 수능 점수인데 왜 붙고 떨어질까…정시 합격을 바꾸는 대학별 계산법",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54857",
           "source": "에듀진",
-          "published": "2026-12-09T00:33:23.738340+00:00",
+          "published": "2026-12-09T14:06:27.257354+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
+        },
+        {
+          "id": "195e3ffc7777dcbb708fc1a6d6e779ca",
+          "title": "[단독][2027정시] 덕성여대 약대 과탐 가산점 사태 점입가경.. '가처분 신...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=641959",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-09T08:04:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f9544cb047a129eb7c4ba87ddd39abf4",
+          "title": "2027학년도 수능 성적표 12월 11일 통지…정시 지원 전 점검할 핵심 전략",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114321",
+          "source": "edu.donga.com",
+          "published": "2026-12-09T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "a66f0146afb8085480d3028759136bf8",
+          "title": "수능 성적표 발표일…배부일 언제?",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612090181",
+          "source": "www.bntnews.co.kr",
+          "published": "2026-12-09T01:20:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "74dcf963b5f5abeeebd11a536e12f0e1",
@@ -886,7 +876,7 @@
           "published": "2026-12-09T00:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "37b8f4983a99c164f35316f50ddb74c6",
@@ -896,7 +886,7 @@
           "published": "2026-12-08T23:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ee1502e168a60d427d68a42f0ce983ab",
@@ -906,7 +896,7 @@
           "published": "2026-12-08T13:17:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "dc2b0fa414d567ac0f0e8b1779d1bef5",
@@ -964,6 +954,16 @@
           "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133748",
           "source": "www.dailysmart.co.kr",
           "published": "2026-12-07T07:26:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "02314a48e8717e69e9dd6f2fb43bc9fc",
+          "title": "[2027 정시] 같은 성균관대 삼성 계약학과인데 '수학·탐구 70% vs 탐구 1과목 25%'… 2027 정시 가·나·다군 3색 계산법 - 교",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SekY1TWw5ODVCS2xWZVRRbTJVVGd1NTh4UzllM1d2c3J5aGN1THpybzg0bDkxSTdtU2htVUlGQV9fb00tLVNjc3ZLYjVfOGN5bUNvb2lLX1VPZ0xGNV9aNzNLZm5BUQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-07T02:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1257,66 +1257,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "31de6f235a59aab620a83b946aa2c716",
-          "title": "[단독] 2027후기고 30일 부일고 필두 '입시 개막'.. 대입실적부터 선택과...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639279",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T10:52:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "a7adbd6b7832d24e06371539fd8e765b",
-          "title": "[똑똑한교육] EBS, 교원그룹, 웅진씽크빅, YBM, 입시야, 비상교육",
-          "link": "https://www.ekn.kr/web/view.php?key=20261125020354626",
-          "source": "www.ekn.kr",
-          "published": "2026-11-25T07:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "1fb8e2b7f86872a65b0227614deddbdc",
-          "title": "금천구,12월 17일 오후 7시 금천구청 12층 대강당에서 '2027학년도 대입...",
-          "link": "https://www.cnbizm.com/news/articleView.html?idxno=322653",
-          "source": "www.cnbizm.com",
-          "published": "2026-11-25T06:06:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "4338216e9e8b30c6bae40d695d9f2f43",
-          "title": "대교협, 수능 성적표 나오는 날 정시박람회 개최…전국 125개 대학 참가",
-          "link": "https://www.newspim.com/news/view/20261125000099",
-          "source": "www.newspim.com",
-          "published": "2026-11-25T03:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "b47ea780f191f685801efeca52ed8bd7",
-          "title": "[김형일의 입시컨설팅] (255) 가채점 이후 지원 방향 설정법",
-          "link": "https://www.smartbizn.com/news/articleView.html?idxno=160522",
-          "source": "www.smartbizn.com",
-          "published": "2026-11-25T01:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "6644c5ac3453c0306b427d7e038b003d",
-          "title": "현행 수능 마지막 해 N수생 23년 만에 최다.. &quot;재수 대신 편입&quot; 고민 커...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639088",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T00:40:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1325,6 +1265,17 @@
       "name": "교육과정·정책",
       "emoji": "📋",
       "items": [
+        {
+          "id": "4128801a1cb2ff2ebb3fad08af0e4831",
+          "title": "2027학년도 대학수학능력시험 성적 통지 및 성적증명서 발급 안내",
+          "link": "https://www.suneung.re.kr/boardCnts/view.do?boardID=1500229&boardSeq=5101370&lev=0&m=0301&s=suneung",
+          "source": "한국교육과정평가원",
+          "published": "2026-12-09T00:00:00+00:00",
+          "type": "official",
+          "no_expire": true,
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "c6aa454fe2aa452add5459aa60db3725",
           "title": "2027학년도 대학수학능력시험 답안 내역 확인 안내",
@@ -1840,11 +1791,11 @@
           "is_new": false
         },
         {
-          "id": "f21f21f1e9cdbee90aa1efd29a3d48e6",
-          "title": "[2027논술면접 최종체크] 이번 주말 이화여대 논술 어떻게 나올까.. 모의...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639317",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-25T08:22:00+00:00",
+          "id": "5338588702fee0a160889fe13f7c58af",
+          "title": "수능만큼이나 막막한 '논술·면접'…준비는 어떻게?",
+          "link": "https://n.news.naver.com/mnews/article/003/0014345737?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-11-25T21:01:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
@@ -1857,6 +1808,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "edc869349f32a5503ecd0aee63c5cbdf",
+          "title": "[서울예대, 2027 정시 특집] 발리 공동창작부터 AI 예술까지, 서울예대가...",
+          "link": "https://dhnews.co.kr/news/view/1065580048058919",
+          "source": "dhnews.co.kr",
+          "published": "2026-12-09T02:34:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "90d4a7fabf4321bd8e6e6e218a45cecf",
+          "title": "윈드폴리 ‘입시캐스트’, 2027학년도 정시 합격예측 계산 11만회 넘어 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hSFpybWhfZTBPeWZ4aXB3UGtKNmU0R2xzN2dVd0pPOGxSLWNkMnk0cmxmZjNPYmRIbnhSbjFLQ0JXUjdBT2pkOHo3US1seHVtcHlIYmVB?oc=5",
+          "source": "지디넷코리아",
+          "published": "2026-12-09T02:01:02+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "9d4d18f7ba78097870fe343802a04641",
           "title": "수능 성적표 발표일 어디서?...오전 9시·오후 2시 '이것' 먼저 챙기세요",
           "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776517",
@@ -1864,7 +1835,7 @@
           "published": "2026-12-09T00:28:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b17ed3ad879e4b25c8c5b6c793c2fe95",
@@ -2255,16 +2226,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "7591498f8ef53d58e96b6e28afbb4bd3",
-          "title": "2027정시박람회 수능 성적 통지일 맞춰 ‘내달 11일 개막’.. ‘안갯속 대입’ 수요 확대 전망 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ERXUwa3Q5cWlhVzZncHY4YmtvaDNyTTRZMVNhOF9WTThmUjFaY090V01LS1VHVGNXWW8tUFZXa0tTNFdrY2dUeEFGdWtkaVZRUUxlNkZBZkkybE4xTmhxU25SZ1dVb0JFOWhtNA?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-11-25T03:32:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -2273,6 +2234,16 @@
       "name": "고교입시",
       "emoji": "🏫",
       "items": [
+        {
+          "id": "81640d81293da3371e82c3d7e0424d3e",
+          "title": "내신 5등급제 성적표 읽는 법...이투스 &quot;원점수·평균·수강자 수까지 봐...",
+          "link": "https://www.newspim.com/news/view/20261209000352",
+          "source": "www.newspim.com",
+          "published": "2026-12-09T01:23:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "ca2f6c57451a4a13fd092d7e38ba6bbc",
           "title": "아이스크림에듀, 12일 동탄 '2027 고교 입시 전략 설명회'서 맞춤형 고교...",
@@ -2409,16 +2380,6 @@
           "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241025",
           "source": "www.cctoday.co.kr",
           "published": "2026-11-26T08:20:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "fce799f45700efd572073dcdfdb8b815",
-          "title": "내신 5등급제 첫 대입, 우리 아이 2등급은 예전 몇 등급일까?",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54529",
-          "source": "에듀진",
-          "published": "2026-11-25T04:55:44.448571+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
