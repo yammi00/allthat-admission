@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:16:00.507029+00:00",
+  "updated_at": "2026-12-11T01:11:16.218109+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,10 +19,80 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-10T06:01:21.577336+00:00",
+          "published": "2026-12-11T00:56:22.586003+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "624006160c79ec426cfc406b36ea311f",
+          "title": "수능 성적표 받아든 수험생…표준점수·백분위·등급 활용법은?",
+          "link": "https://n.news.naver.com/mnews/article/003/0014377343?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-11T00:42:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "961942ed1c27a82d57326d5ef845f430",
+          "title": "[2027학년도 수능] 쉬워진 영어에 정시 변별력 약화…'국·수 만점 감소...",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261211083508767192e75d13a3_30",
+          "source": "www.beyondpost.co.kr",
+          "published": "2026-12-11T00:14:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "2bd69b253f53f5bcc17292239353d7e2",
+          "title": "2027학년도 수능 성적표 배부일, 조회·발급 시간 총정리",
+          "link": "https://www.wikitree.co.kr/articles/1181659",
+          "source": "www.wikitree.co.kr",
+          "published": "2026-12-10T21:46:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "54b870fc29b0819f29f9794c2e6b3788",
+          "title": "[2027 수능] 2027학년도 수능 영어·국어 쉬워져… 수학 변별력 유지",
+          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329607",
+          "source": "www.pointdaily.co.kr",
+          "published": "2026-12-10T11:36:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "68c4ee9f16637762531889111804068b",
+          "title": "올해 수능 국어·영어 쉬웠다… 수학 영향력 커져",
+          "link": "https://www.idomin.com/news/articleView.html?idxno=2021995",
+          "source": "www.idomin.com",
+          "published": "2026-12-10T08:06:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "73d3272f6758e89aa967aa607cd859cb",
+          "title": "2027 수능 등급컷 확정…올해 수능 만점자는 몇 명?",
+          "link": "https://www.wikitree.co.kr/articles/1182135",
+          "source": "www.wikitree.co.kr",
+          "published": "2026-12-10T06:34:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "44340dabcf2cacef8b55cee5769563fb",
+          "title": "2027 수능 성적표, 내일(11일)부터 배부 시작... 등급컷은?",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198794",
+          "source": "www.ggilbo.com",
+          "published": "2026-12-10T06:06:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "ed2bd12a56449919d79f97053b966e44",
@@ -32,7 +102,7 @@
           "published": "2026-12-10T06:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "42d8d1a3215491b00ecb3dbf1132030c",
@@ -42,7 +112,7 @@
           "published": "2026-12-10T06:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f9d0c636326c333f9374b3988c2cfbb9",
@@ -52,13 +122,13 @@
           "published": "2026-12-10T05:52:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "f3a50ea40923c0749e2562cf2753c4a7",
-          "title": "올해 수능 만점자 4명…평가원 &quot;출제 의도에 부합하는 결과&quot;",
-          "link": "https://n.news.naver.com/mnews/article/654/0000216315?sid=102",
-          "source": "www.kado.net",
+          "id": "b7f5424327c3117828689f57301a6e04",
+          "title": "[종합] 2027 수능 만점자 4명…평가원 &quot;변별도·난이도 출제 의도에 부합...",
+          "link": "https://www.newspim.com/news/view/20261210000901",
+          "source": "www.newspim.com",
           "published": "2026-12-10T05:45:00+00:00",
           "type": "news",
           "grade": "3",
@@ -72,7 +142,7 @@
           "published": "2026-12-10T05:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2ff226d6a90473091e30ac02b8f5c7b9",
@@ -82,7 +152,7 @@
           "published": "2026-12-10T05:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d70bcabeb2959d051ec0bca0cacb6fef",
@@ -233,46 +303,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "4a1cf4ceff7c798b32edbf2874b990ad",
-          "title": "'정시의 비밀' 수능 8점 낮아도 합격권 뒤집힌다",
-          "link": "https://n.news.naver.com/mnews/article/014/0005610667?sid=102",
-          "source": "www.fnnews.com",
-          "published": "2026-11-27T00:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "730419674002705c7dd86d4adfaef2eb",
-          "title": "[단독][2027정시] '수학강세/사탐런' 상위15개대 수능반영 유불리 ..'수학...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639441",
-          "source": "www.veritas-a.com",
-          "published": "2026-11-26T09:18:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "1622bc3b4e23415371075b787f06e6bb",
-          "title": "NE능률, 수능 영어 출제 원리 분석…교사 대상 온라인 세미나 개최",
-          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599520515923",
-          "source": "www.megaeconomy.co.kr",
-          "published": "2026-11-26T07:54:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "d8a0902f7ea2473a676d8fd052b69ba8",
-          "title": "잇올 랩, '2027학년도 수능 분석 및 실채점 라이브' 진행",
-          "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56860",
-          "source": "www.enetnews.co.kr",
-          "published": "2026-11-26T07:42:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -286,7 +316,87 @@
           "title": "서울대형 학생부는 왜 강할까…대학을 넘어 통하는 5가지 역량",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54854",
           "source": "에듀진",
-          "published": "2026-12-10T06:03:45.483616+00:00",
+          "published": "2026-12-11T00:58:48.093941+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "4e5139d15c2e71e508aa49b23b2d3620",
+          "title": "[단독] [2027수능] 의약계열 수시 수능최저 ‘비상’.. ‘사탐런’에 과탐 1등급 6336명 증발",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=642120",
+          "source": "베리타스알파",
+          "published": "2026-12-11T00:58:43.931897+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "2aaf1165a26e1de89baa02c0b9151340",
+          "title": "[단독][2027수능 실채점배치표] '의대 합격선' 서울대 413점 '톱' 가톨릭...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=642441",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-11T00:56:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "2c81ea03f6e5622c24b0fea22f551a93",
+          "title": "2027학년도 수능 성적 통지 앞두고 깊어지는 재수 고민…동국대듀이카,...",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=330974",
+          "source": "www.thepublic.kr",
+          "published": "2026-12-11T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d10834188035c32ef3f589ba0e72da85",
+          "title": "[2027 수능] 점수 같아도 합격은 다르다…대학별 환산점수부터 따져라",
+          "link": "https://www.idaegu.com/news/articleView.html?idxno=667651",
+          "source": "www.idaegu.com",
+          "published": "2026-12-10T07:50:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "94c53064ad0a06f481fde448068ed70d",
+          "title": "[2027수능] 사탐런 성패 가를 대학별 변표 '촉각'.. 생윤+사문 만점에도...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=642173",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-10T07:22:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "12a7cd358766e50a4ed6e299b72534c2",
+          "title": "[윤한울의 입시 큐레이팅] 사탐런이 사라진 2028 탐구, 버리는 과목이 지...",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114377",
+          "source": "edu.donga.com",
+          "published": "2026-12-10T07:14:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6d7e9152f0b450e7bb6aaafe3768e916",
+          "title": "만점 받아도 불리해진 '사탐런'…수학·탐구 정시 셈법은",
+          "link": "https://n.news.naver.com/mnews/article/421/0009338453?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-10T07:13:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6f5b7f72deb94e3b0a36481921b775c9",
+          "title": "[한양대] 첨단학과 증원·나군 최초합격 전원 장학금…정시 1,467명 선발",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213631",
+          "source": "www.kyosu.net",
+          "published": "2026-12-10T06:12:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -299,7 +409,7 @@
           "published": "2026-12-10T06:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "561d04e3f1c09cb5960f7f301c316499",
@@ -309,7 +419,7 @@
           "published": "2026-12-10T05:01:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "fa5bcabcbc374870d41a683fe287c5fb",
@@ -319,7 +429,7 @@
           "published": "2026-12-10T05:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5e1caafdc042159814f4859d886b9ab0",
@@ -329,7 +439,7 @@
           "published": "2026-12-10T00:50:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a8946991943cc6b3895d8887090296c3",
@@ -860,36 +970,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "255a762d58cc63e9c11758cc3ff21f81",
-          "title": "[단독][2027정시] 학생부 실질 영향력 얼마나 될까.. '서울대 지균/고대 교과우수 '학생부 약하면 불리'",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639612",
-          "source": "베리타스알파",
-          "published": "2026-11-26T20:49:09.870107+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "657adac2a1726e9d352341755f9acd84",
-          "title": "[2028수시] 11개교 논술전형 3555명.. 연세대 수능최저 신설, 중앙대 재학생 논술 ‘수능 이전’ - 한입신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvS2NqQkhxRkg5dXZURloybkZYYkhEWEE0U1BmX0xtSC1vR0hBRGR0eG45M0tmVHh0emRuS3lmSFkyTmlsV0VtMlhScDFCX1ZLdTVRWGhtUGJ0N082b1RJRXU4dE1IRGxra0E?oc=5",
-          "source": "한입신문",
-          "published": "2026-11-26T09:07:55+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "88d3c3f6c016e28bbeb0732cb2a0630c",
-          "title": "공석 된 교육부 수장…수능 수습부터 대입 개편까지 과제 산적",
-          "link": "http://www.metroseoul.co.kr/article/20261126500499",
-          "source": "www.metroseoul.co.kr",
-          "published": "2026-11-26T06:58:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -903,27 +983,87 @@
           "title": "자연계열 정시 모의지원(9개 대학), 사탐 1과목 이상 응시자 절반 넘어",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54851",
           "source": "에듀진",
-          "published": "2026-12-10T06:06:22.329866+00:00",
+          "published": "2026-12-11T01:01:25.564771+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "df1f87d778b8f3837b56220ea4b5fba4",
           "title": "같은 수능 점수인데 왜 붙고 떨어질까…정시 합격을 바꾸는 대학별 계산법",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54857",
           "source": "에듀진",
-          "published": "2026-12-10T06:06:21.371910+00:00",
+          "published": "2026-12-11T01:01:24.344602+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "b6c3b0931e9353cca1a5ac5b2f56d466",
-          "title": "2027학년도 한국항공대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54861",
-          "source": "에듀진",
-          "published": "2026-12-10T06:06:16.475612+00:00",
+          "id": "6d6a1afc8ff00a99e0c319448a6f0719",
+          "title": "[2027전공돋보기] 서강대 인공지능학과 정시 정원내 나군 10명 모집.. 이론과 실무 갖춘 'AI 전문인력 양성'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=642327",
+          "source": "베리타스알파",
+          "published": "2026-12-11T01:01:15.719192+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "9e5b4ace8024971ef23f4eda7db34283",
+          "title": "2027학년도 정시 지원 전략은?… 12월 19일 수능 실채점 설명회 개최",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114376",
+          "source": "edu.donga.com",
+          "published": "2026-12-11T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "77b8d10d523c7d48e371100b733ab17d",
+          "title": "수능 성적표 배부일…조회 방법·발급 시간",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612110091",
+          "source": "www.bntnews.co.kr",
+          "published": "2026-12-10T23:32:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "34d31569e21a15aa3d0edfe3beeb7e5e",
+          "title": "수능 성적표 받고 '정시 전쟁' 시작…입시업계·교육청 설명회 잇따라",
+          "link": "https://n.news.naver.com/mnews/article/421/0009339308?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-10T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "570e8db15320f229c41f3b30ff5a90be",
+          "title": "오늘 수능 성적표 받는 수험생들…다음 달 4일부터 정시 원서접수",
+          "link": "https://n.news.naver.com/mnews/article/421/0009339257?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-10T21:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "9395f95087f2281c8abab11a08eb95ff",
+          "title": "사탐 과목 간 표준점수차 작년 2배… 또 다른 변수로 [2027 수능 성적 발...",
+          "link": "https://n.news.naver.com/mnews/article/022/0004182185?sid=102",
+          "source": "www.segye.com",
+          "published": "2026-12-10T09:56:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "3e083126bf03ead9af288ca43ec26111",
+          "title": "만점 받아도 불리해진 '사탐런'…수학·탐구 정시 셈법은 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTU1g2VGp3QjYyaVhXak1RYWFxX1BzVm8yZ1E1TlkxTUpEbDc0TXVVd1lhWjVibUUyU0M5ZUFvR3BsR1Jzd0VLdFpHWVVCU1hIRGl2VkQwMVBlUQ?oc=5",
+          "source": "뉴스1",
+          "published": "2026-12-10T07:13:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -936,7 +1076,7 @@
           "published": "2026-12-10T06:06:15.337772+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4d762326c5c9364dea9b0e36dd2dd188",
@@ -946,7 +1086,7 @@
           "published": "2026-12-10T05:58:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "856061b29e67e8a7d3f85fe4d1db0f8d",
@@ -956,7 +1096,7 @@
           "published": "2026-12-10T05:35:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "24271caa6112bbbd445e1858f280caa2",
@@ -966,7 +1106,7 @@
           "published": "2026-12-10T05:28:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4df60ccc380a4ab739f6fa5dbd1d542d",
@@ -976,7 +1116,7 @@
           "published": "2026-12-10T05:08:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "29872f81fa4fef69133efc6aa5ed681d",
@@ -986,7 +1126,7 @@
           "published": "2026-12-10T05:01:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "283335dcff9e4825b0a7b81a67a382f2",
@@ -996,7 +1136,7 @@
           "published": "2026-12-10T05:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c0fc829b13f8ee3fbd4eab77e170a705",
@@ -1006,7 +1146,7 @@
           "published": "2026-12-10T05:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "195e3ffc7777dcbb708fc1a6d6e779ca",
@@ -1347,46 +1487,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "6b65ce0a22c7ef3b102b12eed2253ad9",
-          "title": "같은 수능 점수, 다른 결과?… 정시 지원 전 확인할 세 가지",
-          "link": "https://edu.donga.com/news/articleView.html?idxno=114104",
-          "source": "edu.donga.com",
-          "published": "2026-11-27T00:44:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "fdc26ebfa5f33a4294def554c086ce98",
-          "title": "&quot;수능 표준점수 높아도 정시서 불리할 수 있어&quot;… 이투스에듀, 지원 전...",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024171",
-          "source": "www.m-i.kr",
-          "published": "2026-11-27T00:36:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "47150f7d630e6a2121d71958070aa950",
-          "title": "수능 표준점수 8점 낮아도 정시 환산점수는 앞섰다",
-          "link": "https://www.etoday.co.kr/news/view/2653723",
-          "source": "www.etoday.co.kr",
-          "published": "2026-11-26T23:26:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "10f399a6c56376e4fc2a6b8ccb8c31fa",
-          "title": "양천구, 내달 22일 정시 합격 전략 알려준다",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024124",
-          "source": "www.m-i.kr",
-          "published": "2026-11-26T22:36:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1396,6 +1496,17 @@
       "emoji": "📋",
       "items": [
         {
+          "id": "f85ba364eab3a9d493c707820ba8da6e",
+          "title": "2027학년도 대학수학능력시험 교육과정 근거",
+          "link": "https://www.suneung.re.kr/boardCnts/view.do?boardID=1500229&boardSeq=5101393&lev=0&m=0301&s=suneung",
+          "source": "한국교육과정평가원",
+          "published": "2026-12-11T00:00:00+00:00",
+          "type": "official",
+          "no_expire": true,
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "cf67b44971746972ef2c351847aeff0a",
           "title": "(한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과",
           "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793174",
@@ -1404,7 +1515,7 @@
           "type": "official",
           "no_expire": true,
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4128801a1cb2ff2ebb3fad08af0e4831",
@@ -1919,6 +2030,36 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "c2517d0bb4114362dd6015db733aa3a7",
+          "title": "오늘(11일) 수능 성적표 배부, 다음 달 4일부터 정시 원서접수",
+          "link": "https://www.insight.co.kr/news/585708",
+          "source": "www.insight.co.kr",
+          "published": "2026-12-10T22:34:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "160d133e9d5035a96f2c8a5523c0e667",
+          "title": "오늘 수능 성적표…내 점수로 어디 갈까",
+          "link": "http://www.gjdream.com/news/articleView.html?idxno=675049",
+          "source": "www.gjdream.com",
+          "published": "2026-12-10T15:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "e26cfd870329b529c3b23374afe547b9",
+          "title": "수능 난도 평이…수학 변별력은 커져",
+          "link": "http://news.ebs.co.kr/ebsnews/allView/60799140/N",
+          "source": "news.ebs.co.kr",
+          "published": "2026-12-10T10:20:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "bc478f4468cc1c62454b57558490ed2c",
           "title": "[서울시립대] 자유전공학부 확대·다군 폐지…정시 887명 모집",
           "link": "https://www.kyosu.net/news/articleView.html?idxno=213598",
@@ -1926,7 +2067,7 @@
           "published": "2026-12-10T06:10:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3e1093f2a655268ccc3bf11c0aeb26fa",
@@ -1936,7 +2077,7 @@
           "published": "2026-12-10T05:34:22+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "21fa49e557a505e66ff00de07930bdb7",
@@ -1946,7 +2087,7 @@
           "published": "2026-12-10T04:26:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3429f82dc841c06398de43cce88d0e14",
@@ -1956,7 +2097,7 @@
           "published": "2026-12-10T04:20:07+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6a9fe9f0ce393cda8d35f6c26176e8ab",
@@ -1966,7 +2107,7 @@
           "published": "2026-12-10T01:56:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "68c9a84928d312a226e4466547317e3a",
@@ -1976,7 +2117,7 @@
           "published": "2026-12-10T01:38:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "02530ee62badd64666cab3279efcf760",
@@ -1986,7 +2127,7 @@
           "published": "2026-12-10T00:34:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "edc869349f32a5503ecd0aee63c5cbdf",
@@ -2357,36 +2498,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "8c4c00d9e92d0fde0e3485261956b45d",
-          "title": "2027학년도 대입, 12월 7일~12월 18일 수능 전후 논술·면접과 합격자 발표 일정 : 네이버 블로그 - Naver Blog",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDIxS2xieG9MaG5uREhWeFhZUlQtUjNwM0RaSk1jNExPUlBoc3JFU2MxUnRxdkpsVGZIUEdQallDblI3bVZBa2MwVkcyZTB2OGpoUTR4dm01Z01CQXQxZGpCVUVjbERoczZDMGtvLUtQYURnYkRzS1dDdk1xQ3FGaWhxRVdQQlNCMjJHOS1kdw?oc=5",
-          "source": "Naver Blog",
-          "published": "2026-11-27T00:22:40+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "712e0b5da0e9ccd0c6df677ac13dd3a6",
-          "title": "두원공대 수시 2차 14.8대 1, 전년 대비 50% 상승… 취업·교육 경쟁력 ...",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241296",
-          "source": "www.job-post.co.kr",
-          "published": "2026-11-26T06:44:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "ed689d7501d3ca8147d39e5f445d91f9",
-          "title": "중앙대 미래교육원, 학점은행제 과정 개편...사진·AI·정보보안 전공 확...",
-          "link": "https://n.news.naver.com/mnews/article/215/0001274071?sid=102",
-          "source": "www.wowtv.co.kr",
-          "published": "2026-11-26T06:15:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -2403,7 +2514,7 @@
           "published": "2026-12-10T06:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "81640d81293da3371e82c3d7e0424d3e",
@@ -2516,21 +2627,11 @@
           "is_new": false
         },
         {
-          "id": "ae19610477927250e79189e0f7fa42a0",
-          "title": "고교 줄세우기 부활 우려…2028 대입 첫 적용 고2 내신, 특목·자사고 A등급 일반고의 2배 - 아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0waUVqOUR3QTczdjFBZkQ5RG12amJZUTE3R2tMTWF4WmtDbG1nMDhjMWdKMEFXUk80VFE0WEFSRnRVaXV4YVJvQWNyZTJrTzNhU3BHVHhKRVFKZ9IBWEFVX3lxTE5ORHVsRjZ6QWwxeVZRdUU3NVYzV093Z2U3czM1TGZFbUZ6UnhRTE1sdGVjM2o3TTdpRTBZeV9XamV3eVlfcVZvc1dkeTZMeFk3Wk83anE3RlU?oc=5",
-          "source": "아주경제",
-          "published": "2026-11-29T03:35:10+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
           "id": "eaaa6cf13b3357fb2c8b95721d7fb942",
           "title": "내신 5등급제 첫 대입…특목·자사고 A등급 비율, 일반고의 2배 - 뉴시스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByYkpZQTNybkZ6bldwMWVEMVJRLVN0cWtFTm9rSGhiSWRaMVdxQmh6TmVZMlF1VVV6cVBVOHZMM051Ql83eVBiWDhaN1VLVTh0Z3FBSjJIT0ktQUVnNFBCM9IBeEFVX3lxTE84TmNYenU2Z3JNdjlJcVJER21VdDhZMXgyS2hqU1NJVEpkSlE4REVJTU9fSDc3bFE1bGNjUnVPOTdyZUZESDYxUHMzZ1N4TjR1SVVNTUJqdTFxZGVWN0gyV0dZUWVtcGYtbnpHZV9YREdBS0I3a1JmTg?oc=5",
           "source": "뉴시스",
-          "published": "2026-11-28T23:00:00+00:00",
+          "published": "2026-11-29T08:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
@@ -2541,16 +2642,6 @@
           "link": "https://www.etoday.co.kr/news/view/2654121",
           "source": "www.etoday.co.kr",
           "published": "2026-11-27T09:14:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "382b26c37c65f3fb7a0aded1ba85ca74",
-          "title": "충청권 과학고·영재학교 경쟁률 상승…최상위권 중학생 지원 늘어",
-          "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241025",
-          "source": "www.cctoday.co.kr",
-          "published": "2026-11-26T08:20:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
