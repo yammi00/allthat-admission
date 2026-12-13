@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:14:35.168583+00:00",
+  "updated_at": "2026-12-13T01:57:42.439343+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,7 +19,17 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-12T09:01:27.543324+00:00",
+          "published": "2026-12-13T01:42:54.315867+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "9e55657073ada1fba761f53c76a2548f",
+          "title": "[단독][2027 9월모평] \"6모보다 국수 어렵고 영어 쉬워\".. 작년 수능 대비 ‘국어 쉽고 수학 비슷’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYlBzcE9yZ2JFaC1pQkpOZmpaTGFxbUJNOExBeTVaTzJpWVpwZXpRRFRjTzgtb1FPUkNIbi1GMl9IdWlRZjdjWjZ3V1RmdzVZYWhNamZycHYxN1FNR00yeHM2azh4QlBhUVBpNg?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-11T10:39:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -356,10 +366,20 @@
           "title": "서울대형 학생부는 왜 강할까…대학을 넘어 통하는 5가지 역량",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54854",
           "source": "에듀진",
-          "published": "2026-12-12T09:04:00.463327+00:00",
+          "published": "2026-12-13T01:45:22.942586+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "d1542c03c54fb039764da1084babffb3",
+          "title": "수능 성적 나왔다…성적 분포별 정시 지원 전략은",
+          "link": "https://n.news.naver.com/mnews/article/421/0009341680?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-12T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "562faa686d96f1780247ce1b0527b074",
@@ -369,7 +389,7 @@
           "published": "2026-12-12T08:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8aa1948c655d96c367de413e5352088a",
@@ -1070,16 +1090,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "0e64f1523136b89d86740fa08ccf246b",
-          "title": "08년생은 무슨 죄…수능 개편론에 예비 수험생들 '불안'",
-          "link": "https://n.news.naver.com/mnews/article/629/0000556482?sid=102",
-          "source": "news.tf.co.kr",
-          "published": "2026-11-28T15:01:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -1093,27 +1103,27 @@
           "title": "2027학년도 동국대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54872",
           "source": "에듀진",
-          "published": "2026-12-12T09:06:31.578518+00:00",
+          "published": "2026-12-13T01:47:55.115018+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6a4ca8c6b85dcb38288342f2d8f20b45",
           "title": "2027 정시 전망…영어 약화·사탐런 확대로 달라지는 지원 전략",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54881",
           "source": "에듀진",
-          "published": "2026-12-12T09:06:28.974399+00:00",
+          "published": "2026-12-13T01:47:51.486084+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "21e64cb5d579f926f8b99f7750e0f7f7",
           "title": "[2027정시박람회] 한국기술교육대 '지난해 정시 입학생 전원 장학금이요?’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642805",
           "source": "베리타스알파",
-          "published": "2026-12-12T09:06:27.601424+00:00",
+          "published": "2026-12-13T01:47:50.312155+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1123,7 +1133,17 @@
           "title": "[2027전공돋보기] 서강대 자유전공학부 정시 정원내 다군 110명 모집.. 인문학/SCIENCE/AI 기반 '제약 없는 전공 선택’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642319",
           "source": "베리타스알파",
-          "published": "2026-12-12T09:06:27.601391+00:00",
+          "published": "2026-12-13T01:47:50.312116+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "e75bd064b0322f1145d5f54d8ca65528",
+          "title": "기관별 엇갈린 정시 합격선…반도체 학과는 최대 7점 차",
+          "link": "https://n.news.naver.com/mnews/article/003/0014379827?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-12T23:01:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -1136,7 +1156,7 @@
           "published": "2026-12-11T21:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b2062ec131ff916146eebce46d259047",
@@ -1677,16 +1697,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "2e0e09eaec9b6a89791c1e372c381efb",
-          "title": "“수능점수 더 높은 우리 애가 왜?”…정시 당락 가르는 ‘환산점수’ ...",
-          "link": "https://n.news.naver.com/mnews/article/009/0005770292?sid=102",
-          "source": "www.mk.co.kr",
-          "published": "2026-11-28T09:58:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -2210,6 +2220,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "191c3402bc0a309cba17da751509b787",
+          "title": "국교위 '10년 계획'에 수능 서·논술형 담길까…현 초6 적용 땐 2029년 2월...",
+          "link": "https://www.newspim.com/news/view/20261211000940",
+          "source": "www.newspim.com",
+          "published": "2026-12-12T21:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "a570871954e619883b89bc6ed49b5219",
+          "title": "2027 정시 대학입학정보박람회 13일 마지막 날…코엑스 입장 마감 오후...",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=851479",
+          "source": "www.jemin.com",
+          "published": "2026-12-12T14:30:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "859d7fee36a070f4b8ecb009152067c4",
           "title": "2027 정시 지원전략 시동…입시업체·교육청 설명회 본격화 - https://www.2news.co.kr/",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tc0xvMExtdUg4Z2hOT0k3WFg3a0VLeHh0VnBqRDdSWUpOcDNYcWR5NW5PcFdVQnFzVWN1cko5LTlBamVOQjdhWUFxemtzV2p4cUZOc3U2Vk0wdUVMa00wQ19YNW1TdXpU?oc=5",
@@ -2217,7 +2247,7 @@
           "published": "2026-12-12T01:38:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3fbe68bc300d1839b16abcbbd5605f35",
@@ -2227,7 +2257,7 @@
           "published": "2026-12-11T23:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "bc6b59df4a411b57b429e26807f026f6",
@@ -2237,7 +2267,7 @@
           "published": "2026-12-11T21:00:09+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "defaca6eb7245d9f7a32a4f7cecf77cd",
@@ -2718,16 +2748,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "3610f01833c3e49af57ef2f69f5f6ddc",
-          "title": "“열차 백여대 지연”…대입 논술·면접 큰 차질 없어",
-          "link": "https://n.news.naver.com/mnews/article/056/0012303177?sid=101",
-          "source": "news.kbs.co.kr",
-          "published": "2026-11-28T12:10:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -2741,10 +2761,20 @@
           "title": "[2027전국자사고경쟁률] 김천 1대1 ‘하락’.. 전국 일반 1.32대1",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642822",
           "source": "베리타스알파",
-          "published": "2026-12-12T09:12:12.036753+00:00",
+          "published": "2026-12-13T01:55:20.701778+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
+        },
+        {
+          "id": "95dd5fa94c1d625fc2ad2f57323c95b3",
+          "title": "내신 5등급제 2년 차, 학원관리프로그램도 '학생별 관리'로…스킵나비,...",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244568",
+          "source": "www.job-post.co.kr",
+          "published": "2026-12-13T00:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
         },
         {
           "id": "ea9952006957fdf8e3dd46c8a1ab1178",
