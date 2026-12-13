@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:57:42.439343+00:00",
+  "updated_at": "2026-12-13T15:34:18.567840+00:00",
   "available_archives": [
     "2026-11",
     "2026-07",
@@ -19,15 +19,25 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-13T01:42:54.315867+00:00",
+          "published": "2026-12-13T15:19:26.457868+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "9e55657073ada1fba761f53c76a2548f",
-          "title": "[단독][2027 9월모평] \"6모보다 국수 어렵고 영어 쉬워\".. 작년 수능 대비 ‘국어 쉽고 수학 비슷’ - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYlBzcE9yZ2JFaC1pQkpOZmpaTGFxbUJNOExBeTVaTzJpWVpwZXpRRFRjTzgtb1FPUkNIbi1GMl9IdWlRZjdjWjZ3V1RmdzVZYWhNamZycHYxN1FNR00yeHM2azh4QlBhUVBpNg?oc=5",
+          "id": "2bf2a51b8207a39dfa4385b4781450e0",
+          "title": "학원가, 주요 대학 정시 합격선 분석 발표…지난해보다 5~10점 하락 전망",
+          "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456315",
+          "source": "www.ccdailynews.com",
+          "published": "2026-12-13T10:46:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "e05a156296eaf9dddef588accd60fbd7",
+          "title": "[단독][2027 6월모평] 평이했던 시험.. 작년 수능 대비 ‘국어 쉬워지고 수학 비슷, 영어 변별력 유지’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UWg2ZUFwT2dHTGk2UTVQUzAyc3RyeHB2SW5aTnFQM2NjMzhfSjNqWFo5Q0Y3c0hvTFVXSklUUUhCSkJJTEd6Ykw5Tng0bUh2OElHYmg2NlhfdVV1UzRjQl9wODlCazIxbTk5Sw?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-11T10:39:00+00:00",
           "type": "news",
@@ -366,10 +376,40 @@
           "title": "서울대형 학생부는 왜 강할까…대학을 넘어 통하는 5가지 역량",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54854",
           "source": "에듀진",
-          "published": "2026-12-13T01:45:22.942586+00:00",
+          "published": "2026-12-13T15:21:55.272222+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "17b17e49c46c55912145a482c50019c2",
+          "title": "웃음과 탄식 엇갈린 수능 성적표",
+          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117251",
+          "source": "www.ccdn.co.kr",
+          "published": "2026-12-13T07:58:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "c879c5ff6a963b854dcb617660ba2fe9",
+          "title": "2027학년도 정시, 충청권 의약학계열 지원선 윤곽",
+          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117254",
+          "source": "www.ccdn.co.kr",
+          "published": "2026-12-13T07:58:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5e50e8f4be03517e3ce15ed0085b586e",
+          "title": "‘현행 대입 마지막 해’ 2027 정시 합격선 최대 11점 하락… ‘안정 지...",
+          "link": "https://www.kbmaeil.com/article/20261213500432",
+          "source": "www.kbmaeil.com",
+          "published": "2026-12-13T07:44:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "d1542c03c54fb039764da1084babffb3",
@@ -379,7 +419,7 @@
           "published": "2026-12-12T22:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "562faa686d96f1780247ce1b0527b074",
@@ -422,16 +462,6 @@
           "is_new": false
         },
         {
-          "id": "3a4ab4e3c52435bed175181d34b7dbc9",
-          "title": "수도권 의대 합격선 표준점수 9점 하락… “물수능에 재수 행렬”",
-          "link": "https://n.news.naver.com/mnews/article/021/0002839391?sid=102",
-          "source": "www.munhwa.com",
-          "published": "2026-12-11T02:57:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "6d701b780cdde2b227ebbf50daf05e2b",
           "title": "국민대, '제약공학과' 신설…제약·바이오 실무 전문가 양성 초점",
           "link": "https://www.medipana.com/news/articleView.html?idxno=423949",
@@ -442,21 +472,21 @@
           "is_new": false
         },
         {
-          "id": "b8662714d50a78d706095638f1ea9e18",
-          "title": "더종로 “상위권 정시 합격선 작년보다 5~7점 하락 전망…안정 지원 추...",
-          "link": "https://n.news.naver.com/mnews/article/081/0003708119?sid=102",
-          "source": "www.seoul.co.kr",
-          "published": "2026-12-11T02:35:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "4192ea435331cb9730635269411e62ab",
           "title": "'고개 푹, 한숨, 미소' 수능 성적표 받는 날…&quot;모두 고생했어&quot;[현장]",
           "link": "https://n.news.naver.com/mnews/article/003/0014377809?sid=102",
           "source": "www.newsis.com",
           "published": "2026-12-11T02:15:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "27e44e986201b6227f19d71cba0c3b87",
+          "title": "의대 정시 합격선 최대 11점 하락 전망…반도체 열풍 변수",
+          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018686",
+          "source": "www.bosa.co.kr",
+          "published": "2026-12-11T01:34:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1103,17 +1133,7 @@
           "title": "2027학년도 동국대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54872",
           "source": "에듀진",
-          "published": "2026-12-13T01:47:55.115018+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "6a4ca8c6b85dcb38288342f2d8f20b45",
-          "title": "2027 정시 전망…영어 약화·사탐런 확대로 달라지는 지원 전략",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54881",
-          "source": "에듀진",
-          "published": "2026-12-13T01:47:51.486084+00:00",
+          "published": "2026-12-13T15:24:26.902152+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1123,7 +1143,7 @@
           "title": "[2027정시박람회] 한국기술교육대 '지난해 정시 입학생 전원 장학금이요?’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642805",
           "source": "베리타스알파",
-          "published": "2026-12-13T01:47:50.312155+00:00",
+          "published": "2026-12-13T15:24:22.525453+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1133,10 +1153,20 @@
           "title": "[2027전공돋보기] 서강대 자유전공학부 정시 정원내 다군 110명 모집.. 인문학/SCIENCE/AI 기반 '제약 없는 전공 선택’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642319",
           "source": "베리타스알파",
-          "published": "2026-12-13T01:47:50.312116+00:00",
+          "published": "2026-12-13T15:24:22.525423+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "d5886f29ca43f166d22aa4bede87fef4",
+          "title": "[2027 수능]정시 합격선 5~10점 하락 전망…서연고 인문 385점·자연 387점",
+          "link": "https://www.metroseoul.co.kr/article/20261213500149",
+          "source": "www.metroseoul.co.kr",
+          "published": "2026-12-13T03:54:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "e75bd064b0322f1145d5f54d8ca65528",
@@ -1146,7 +1176,7 @@
           "published": "2026-12-12T23:01:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f5b024626e3b4a9a8ff6ae893b31d430",
@@ -2220,6 +2250,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "93c3a000827f45ad27cc453a8387661a",
+          "title": "2027학년도 수능 성적표 교부 시작…정시 지원 전략 수립 본격화 - 충청매일",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95N0trMmFQeFY2dzl2NnN1TTRoUGRHSmZCcm1qTkF5Yl9QOEJtTmlzQzBlMTVTVEdvbTBhWjdfdkJDRUszNFpWOVJ3R1pGYm1SMUZsaXBTZ0Z2QVQtS0tvdHdDZTVZS2hMY2c?oc=5",
+          "source": "충청매일",
+          "published": "2026-12-13T06:10:06+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "191c3402bc0a309cba17da751509b787",
           "title": "국교위 '10년 계획'에 수능 서·논술형 담길까…현 초6 적용 땐 2029년 2월...",
           "link": "https://www.newspim.com/news/view/20261211000940",
@@ -2227,7 +2267,7 @@
           "published": "2026-12-12T21:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a570871954e619883b89bc6ed49b5219",
@@ -2237,7 +2277,7 @@
           "published": "2026-12-12T14:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "859d7fee36a070f4b8ecb009152067c4",
@@ -2761,7 +2801,7 @@
           "title": "[2027전국자사고경쟁률] 김천 1대1 ‘하락’.. 전국 일반 1.32대1",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642822",
           "source": "베리타스알파",
-          "published": "2026-12-13T01:55:20.701778+00:00",
+          "published": "2026-12-13T15:31:57.958311+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
@@ -2774,7 +2814,7 @@
           "published": "2026-12-13T00:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ea9952006957fdf8e3dd46c8a1ab1178",
@@ -2902,16 +2942,6 @@
           "link": "http://www.metroseoul.co.kr/article/20261130500504",
           "source": "www.metroseoul.co.kr",
           "published": "2026-11-30T06:48:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "eaaa6cf13b3357fb2c8b95721d7fb942",
-          "title": "내신 5등급제 첫 대입…특목·자사고 A등급 비율, 일반고의 2배 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByYkpZQTNybkZ6bldwMWVEMVJRLVN0cWtFTm9rSGhiSWRaMVdxQmh6TmVZMlF1VVV6cVBVOHZMM051Ql83eVBiWDhaN1VLVTh0Z3FBSjJIT0ktQUVnNFBCM9IBeEFVX3lxTE84TmNYenU2Z3JNdjlJcVJER21VdDhZMXgyS2hqU1NJVEpkSlE4REVJTU9fSDc3bFE1bGNjUnVPOTdyZUZESDYxUHMzZ1N4TjR1SVVNTUJqdTFxZGVWN0gyV0dZUWVtcGYtbnpHZV9YREdBS0I3a1JmTg?oc=5",
-          "source": "뉴시스",
-          "published": "2026-11-29T08:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
