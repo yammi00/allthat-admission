@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:16:43.035413+00:00",
+  "updated_at": "2026-12-16T09:54:52.858777+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,40 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-15T21:01:58.244566+00:00",
+          "published": "2026-12-16T09:40:20.432358+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "fde64206f85af1058890ed1eb4722905",
+          "title": "[단독] AI 3인방 2027수능 등급컷 적중률 어땠을까..클로드, 입시기관 '최...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643525",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-16T07:04:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5da0fadaa5692e6ea3d26ed9155f25ae",
+          "title": "이투스에듀, 2028학년도 대입 대비 ‘재수 정규 시즌ZERO’ 재원생 모집",
+          "link": "http://www.segyebiz.com/newsView/20261216505707?OutUrl=naver",
+          "source": "www.segyebiz.com",
+          "published": "2026-12-16T06:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "7c8ae987504eb63c16abd64977c24679",
+          "title": "2027학년도 정시 의대 모의지원 건수 25.1% 급증",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783562",
+          "source": "www.gukjenews.com",
+          "published": "2026-12-16T01:38:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "316d6bdacefcd33c8c82d96ea51d4c73",
@@ -31,7 +61,7 @@
           "published": "2026-12-15T11:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8ce1e28a8104be50667473704fa3ab22",
@@ -41,7 +71,7 @@
           "published": "2026-12-15T08:52:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1435c87e502d1307047277859ac5b228",
@@ -51,7 +81,7 @@
           "published": "2026-12-15T07:56:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "412b701037261e9401094d35410f889a",
@@ -61,7 +91,7 @@
           "published": "2026-12-15T05:36:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ef5f64b37f5c02e9a1f137ed56079c8f",
@@ -431,6 +461,46 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "42b9d83120414996d08098a5fd4705b3",
+          "title": "[단독][2027정시] '올해는 기회' 지난해 경쟁률 급등 학과.. 경쟁률 급등...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643156",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-16T09:10:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "874f9b09da1fa5674fdd1f24cfb1c8c3",
+          "title": "2027의대 정시 지원선 최저 399점.. 서울대 의대 415점",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643129",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-16T09:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "a11f790952cacfca0029c5cfbf1adf13",
+          "title": "고1·고2 겨울방학, 새 학년 대입 경쟁력 높이는 5가지 학습 전략",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114323",
+          "source": "edu.donga.com",
+          "published": "2026-12-16T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "e938f000ec7b5c7e7b976ee5f3cc0a8d",
+          "title": "국민 10명 중 6명 &quot;수능 서논술형 전환 찬성&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014386422?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-16T01:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "99d70aecff6f1fc72642fe560afa9155",
           "title": "[대입 내비게이션] 2027 정시, 총점 아닌 ‘대학별 환산점수’가 당락 가...",
           "link": "https://n.news.naver.com/mnews/article/025/0003572881?sid=102",
@@ -438,7 +508,7 @@
           "published": "2026-12-15T20:31:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "49445786eeecdbb77d891362863611a5",
@@ -448,7 +518,7 @@
           "published": "2026-12-15T08:51:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "cb6c09522551841aabebac435cc4c29b",
@@ -458,7 +528,7 @@
           "published": "2026-12-15T06:32:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "01105e396928ecf90204d632f7db4196",
@@ -468,7 +538,7 @@
           "published": "2026-12-15T05:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "bea1f901567cffc411cfb51be61b5829",
@@ -478,7 +548,7 @@
           "published": "2026-12-15T02:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "474ed9b7e6c1817de15845c125675b99",
@@ -488,7 +558,7 @@
           "published": "2026-12-15T01:10:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3b513b2fa8036b239de8074a94ccb15c",
@@ -1228,11 +1298,51 @@
       "emoji": "📊",
       "items": [
         {
-          "id": "60a0d5eb9ac7fed4049672390859424d",
-          "title": "2027학년도 서울여대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54895",
+          "id": "2242b16b7732a76ae13e565736816418",
+          "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-15T21:06:52.837770+00:00",
+          "published": "2026-12-16T09:45:11.511594+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "b25ce0a24e107f322726fada85d4d34a",
+          "title": "2027 정시, 무엇이 달라졌나①…마지막 선택형 수능과 사탐런",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54908",
+          "source": "에듀진",
+          "published": "2026-12-16T09:45:10.477315+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "20243cac4b93340282553716253d40bc",
+          "title": "2027학년도 성신여대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54918",
+          "source": "에듀진",
+          "published": "2026-12-16T09:45:08.773205+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f0d0c0c2cf9172e01c6b61c0ef7793d5",
+          "title": "[2027 정시] 같은 내신 3등급인데 연세대 '수능 1점'·고려대 '3점'·동국대 '0점'... 정시 19개 대학 학생부 실질 영향력 해부 -",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hOUNwcGJ6T3NzVjN3UEY5cEo5QXJJOGZKX1ZtOXJ4TGt2U0t5MjB6OGNSazJzQjd6UF9QM1VmRGZEXzZTSTJEYUhzbl9nTmdFaUVCOExSZkVUVUNaVXlkT1ZzakphQQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-16T09:11:32+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "9ddf1fa8ebcd50ad6eaac795a47bc0e1",
+          "title": "[단독] 가톨릭대 2027정시 의약계열 통합변표 공개.. 백분위100% 69.24점, ...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643576",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-16T07:02:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -1245,17 +1355,7 @@
           "published": "2026-12-15T21:06:50.497764+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
-        },
-        {
-          "id": "42b9d83120414996d08098a5fd4705b3",
-          "title": "[단독][2027정시] '올해는 기회' 지난해 경쟁률 급등 학과.. 경쟁률 급등 10곳 중 9곳 '이듬해 하락'",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643156",
-          "source": "베리타스알파",
-          "published": "2026-12-15T21:06:50.497756+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "73701985db3bebf4290eb0c9fd5af94a",
@@ -1265,7 +1365,7 @@
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "574bec2236c5d60c43c82a53832e46aa",
@@ -1275,7 +1375,7 @@
           "published": "2026-12-15T12:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "806ca6e583375f933ee3b68f29b46f28",
@@ -1285,7 +1385,7 @@
           "published": "2026-12-15T08:32:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f732d4fb0924b00dd0937d59b2b4f205",
@@ -1295,7 +1395,7 @@
           "published": "2026-12-15T07:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5f5b8f5e4b33f6ef8239154c437aad5e",
@@ -1965,6 +2065,17 @@
       "emoji": "📋",
       "items": [
         {
+          "id": "7aac344c69e4fd576ade483abcc72d35",
+          "title": "국제전화 구독형 요금제 부당 가입시킨 SK텔링크㈜에 과징금 등 제재",
+          "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794106",
+          "source": "정책브리핑(교육부)",
+          "published": "2026-12-16T00:00:00+00:00",
+          "type": "official",
+          "no_expire": true,
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "04f8cb6e3159ef449a990bbbf29b7acc",
           "title": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다",
           "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793885",
@@ -1973,7 +2084,7 @@
           "type": "official",
           "no_expire": true,
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f85ba364eab3a9d493c707820ba8da6e",
@@ -2480,6 +2591,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "793b7cbe0bf87a66f40ab1b5af56e1fc",
+          "title": "상명대, 2027학년도 정시모집 1051명 선발…1월4일부터 원서 접수",
+          "link": "https://n.news.naver.com/mnews/article/002/0002470790?sid=102",
+          "source": "www.pressian.com",
+          "published": "2026-12-16T07:01:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "32f481c19cd1e8777ddc37ef298aafcf",
           "title": "[대입 내비게이션] 첨단 분야 첫 선발, 자유전공 모집은 확대",
           "link": "https://n.news.naver.com/mnews/article/025/0003572857?sid=102",
@@ -2487,7 +2608,7 @@
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "567f807ecfa1c5d6ef5eb0d1963cbdf3",
@@ -2497,7 +2618,7 @@
           "published": "2026-12-15T06:26:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2cf37bb6cca1deeda409904ec0965f7d",
@@ -2507,7 +2628,7 @@
           "published": "2026-12-15T03:10:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2c934a41c63df517d5540acfb0a9e8fb",
@@ -3057,6 +3178,16 @@
       "emoji": "🏫",
       "items": [
         {
+          "id": "2d6fcdb60dc54af2fabdb72a1b4c3c9b",
+          "title": "[학업 중단 현주소] 학교 떠나는 아이들, 자퇴 새로운 선택일까",
+          "link": "https://www.naeil.com/news/read/612552?ref=naver",
+          "source": "www.naeil.com",
+          "published": "2026-12-16T04:02:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "9eed0b7dc307c8e047f560347bfa7d39",
           "title": "[입시의 정석] 내신 5등급제·선택과목…예비 고2 겨울방학 전략은?",
           "link": "http://news.ebs.co.kr/ebsnews/allView/60800658/N",
@@ -3064,7 +3195,7 @@
           "published": "2026-12-15T10:10:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "fc8aef43bd6d975fa66ec5029cfb0589",
@@ -3074,7 +3205,7 @@
           "published": "2026-12-15T09:24:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ebd8108f46c97a7426c7b14134c265a8",
