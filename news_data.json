@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:59:48.331675+00:00",
+  "updated_at": "2026-12-17T01:27:13.803206+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-16T19:44:28.398028+00:00",
+          "published": "2026-12-17T01:14:09.417526+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1302,7 +1302,7 @@
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-16T19:49:46.366955+00:00",
+          "published": "2026-12-17T01:19:21.679919+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1312,7 +1312,7 @@
           "title": "2027 정시, 무엇이 달라졌나①…마지막 선택형 수능과 사탐런",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54908",
           "source": "에듀진",
-          "published": "2026-12-16T19:49:44.803447+00:00",
+          "published": "2026-12-17T01:19:20.159551+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1322,10 +1322,40 @@
           "title": "2027학년도 성신여대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54918",
           "source": "에듀진",
-          "published": "2026-12-16T19:49:41.651822+00:00",
+          "published": "2026-12-17T01:19:17.525855+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "8d5f8449d71cf6660e28d04273c32d09",
+          "title": "[단독][2027수능] 만점자 포함 최상위권 8명의 엇갈린 향배.. '정시 서울대 의대행' 4명",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643526",
+          "source": "베리타스알파",
+          "published": "2026-12-17T01:19:16.458472+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "e27cd9139bfde4985d94ca223d654d35",
+          "title": "예비고3 2월 윈터스쿨, 선택과목 없는 '첫 통합수능' 대비… 72시간공부...",
+          "link": "https://www.lecturernews.com/news/articleView.html?idxno=215486",
+          "source": "www.lecturernews.com",
+          "published": "2026-12-17T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "710dfa63ab68292b76338806713655a6",
+          "title": "[2027 정시/한성대학교] 정시 507명 선발… AI기계로봇공학과 신설·전공...",
+          "link": "https://news.unn.net/news/articleView.html?idxno=602640",
+          "source": "news.unn.net",
+          "published": "2026-12-16T23:26:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "84eec71d70e8fd316d8b5770c46f39f8",
@@ -1335,7 +1365,7 @@
           "published": "2026-12-16T15:04:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "9ddf1fa8ebcd50ad6eaac795a47bc0e1",
@@ -2608,7 +2638,7 @@
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "567f807ecfa1c5d6ef5eb0d1963cbdf3",
