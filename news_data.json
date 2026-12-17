@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:27:13.803206+00:00",
+  "updated_at": "2026-12-17T08:12:16.377286+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,20 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-17T01:14:09.417526+00:00",
+          "published": "2026-12-17T07:57:29.308249+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "f770256d348070e8be517038c378ebc0",
+          "title": "[유성룡의 입시포인트] 2027학년도 수능시험 채점 결과 분석",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/17/2026121780105.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-17T05:14:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "fde64206f85af1058890ed1eb4722905",
@@ -461,6 +471,46 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "0cf1f9b26bc981142d66fe6df5fbe419",
+          "title": "[2027수시] 지난해 차수별 예비번호 어디까지 돌았나.. SKY 1차 추합 2415...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643631",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-17T07:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "286ae96fc48c711e90b1a8289d891fce",
+          "title": "[정영주의 도란도란 입시톡] 예비 고3이 되기 전, 바뀐 대입보다 먼저 ...",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/17/2026121780109.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-17T05:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "c58c6f2e20a08344e27021445158fda6",
+          "title": "'AI 커닝'에 속도 붙은 대입 개편…&quot;서·논술형 도입·면접 강화해야&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014389965?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-17T04:59:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "c741d9f87b1f66752cd6b0bda937a196",
+          "title": "국교위원장 &quot;AI 커닝 감독 넘어 평가 바꿔야…대입 개편도 논의&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014389676?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-17T03:14:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "42b9d83120414996d08098a5fd4705b3",
           "title": "[단독][2027정시] '올해는 기회' 지난해 경쟁률 급등 학과.. 경쟁률 급등...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643156",
@@ -472,7 +522,7 @@
         },
         {
           "id": "874f9b09da1fa5674fdd1f24cfb1c8c3",
-          "title": "2027의대 정시 지원선 최저 399점.. 서울대 의대 415점",
+          "title": "김영일교육컨설팅 2027정시 메디컬 지원가능점수 분석.. '의대 하한선 3...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643129",
           "source": "www.veritas-a.com",
           "published": "2026-12-16T09:02:00+00:00",
@@ -1302,30 +1352,50 @@
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-17T01:19:21.679919+00:00",
+          "published": "2026-12-17T08:02:29.261911+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "b25ce0a24e107f322726fada85d4d34a",
-          "title": "2027 정시, 무엇이 달라졌나①…마지막 선택형 수능과 사탐런",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54908",
+          "id": "c6fe61bab8482ce2244d142050918703",
+          "title": "2027학년도 서울시립대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54926",
           "source": "에듀진",
-          "published": "2026-12-17T01:19:20.159551+00:00",
+          "published": "2026-12-17T08:02:20.564581+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
         },
         {
-          "id": "20243cac4b93340282553716253d40bc",
-          "title": "2027학년도 성신여대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54918",
-          "source": "에듀진",
-          "published": "2026-12-17T01:19:17.525855+00:00",
+          "id": "10f8bd906865e47dd16f05f8558e5c60",
+          "title": "[2027정시특집] '취업률 전국 1위 국책대학' 한국기술교육대 150명(16.7%).. 전원 자율전공 선발",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643178",
+          "source": "베리타스알파",
+          "published": "2026-12-17T08:02:19.493188+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
+        },
+        {
+          "id": "3c41d7fb939ffe81b7ea0550739d52f6",
+          "title": "천호성 &quot;정시 마지막 선택까지 책임진다&quot;…공교육 진학지원 강화",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895633",
+          "source": "www.hansbiz.co.kr",
+          "published": "2026-12-17T06:34:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ff627506b0f42636811eca7feb5d67e3",
+          "title": "2027 정시, 무엇이 달라졌나②…과탐 가산점과 환산점수의 함정 - 에듀진 인터넷 교육신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUzJ6Q3owa0gtZUQwNUM3UGxFbzFpWkd5R2pyNHhmWC1OR2lDRkNfaWxOa0Q1TmY0V0ZtVUM2azVaNWU1emdORXNwQUpCcGFPeEt4RmF5TWl0ZDlpRTEtQkJ4X1g1Y2dBMFE?oc=5",
+          "source": "에듀진 인터넷 교육신문",
+          "published": "2026-12-17T02:52:50+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "8d5f8449d71cf6660e28d04273c32d09",
@@ -1335,7 +1405,7 @@
           "published": "2026-12-17T01:19:16.458472+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e27cd9139bfde4985d94ca223d654d35",
@@ -1345,7 +1415,7 @@
           "published": "2026-12-17T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "710dfa63ab68292b76338806713655a6",
@@ -1355,7 +1425,7 @@
           "published": "2026-12-16T23:26:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "84eec71d70e8fd316d8b5770c46f39f8",
@@ -2621,6 +2691,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "bc60d82cc675d737e66463314a9cf073",
+          "title": "2027학년도 수능 확정 등급컷 발표… 영어 상위 등급 증가, 정시 지원 전...",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114487",
+          "source": "edu.donga.com",
+          "published": "2026-12-17T08:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "793b7cbe0bf87a66f40ab1b5af56e1fc",
           "title": "상명대, 2027학년도 정시모집 1051명 선발…1월4일부터 원서 접수",
           "link": "https://n.news.naver.com/mnews/article/002/0002470790?sid=102",
@@ -2631,9 +2711,9 @@
           "is_new": false
         },
         {
-          "id": "6cdac9d4c51e4758d5491df4175d4d75",
-          "title": "[대입 내비게이션] 면접·학생부 반영 없이 수능 100% 적용",
-          "link": "https://n.news.naver.com/mnews/article/025/0003572854?sid=102",
+          "id": "035f4a6f8d2fee9e77a2af40a651d6e2",
+          "title": "[대입 내비게이션] 다군 폐지, 가·나군 중심으로 모집군 개편",
+          "link": "https://n.news.naver.com/mnews/article/025/0003572859?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
