@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:12:16.377286+00:00",
+  "updated_at": "2026-12-17T15:07:34.916107+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-17T07:57:29.308249+00:00",
+          "published": "2026-12-17T14:52:30.483019+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -31,7 +31,7 @@
           "published": "2026-12-17T05:14:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "fde64206f85af1058890ed1eb4722905",
@@ -471,6 +471,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "174d3e373733a175938a6ad37fcb5a84",
+          "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 3명 '수시납치’ 확인.. 정시 ‘4명 압축’",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643882",
+          "source": "베리타스알파",
+          "published": "2026-12-17T14:54:55.645656+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6d107a29d210814dbc825dca151d4362",
+          "title": "[금요칼럼] AI 시대 대입, '패러다임 전환'이 필요하다",
+          "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568756",
+          "source": "www.idaegu.co.kr",
+          "published": "2026-12-17T12:34:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "0cf1f9b26bc981142d66fe6df5fbe419",
           "title": "[2027수시] 지난해 차수별 예비번호 어디까지 돌았나.. SKY 1차 추합 2415...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643631",
@@ -478,7 +498,7 @@
           "published": "2026-12-17T07:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "286ae96fc48c711e90b1a8289d891fce",
@@ -488,7 +508,7 @@
           "published": "2026-12-17T05:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c58c6f2e20a08344e27021445158fda6",
@@ -498,7 +518,7 @@
           "published": "2026-12-17T04:59:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c741d9f87b1f66752cd6b0bda937a196",
@@ -508,7 +528,7 @@
           "published": "2026-12-17T03:14:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "42b9d83120414996d08098a5fd4705b3",
@@ -1352,7 +1372,7 @@
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-17T08:02:29.261911+00:00",
+          "published": "2026-12-17T14:57:37.021371+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1362,7 +1382,17 @@
           "title": "2027학년도 서울시립대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54926",
           "source": "에듀진",
-          "published": "2026-12-17T08:02:20.564581+00:00",
+          "published": "2026-12-17T14:57:28.873585+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "04d0a358c03f5a8e7520b25f26b0f148",
+          "title": "최주영 대치IDA 입시연구소 소장 “예비 고2, 감 대신 성적 추이·생기부...",
+          "link": "https://www.betanews.net/article/view/beta202612170190",
+          "source": "www.betanews.net",
+          "published": "2026-12-17T13:50:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -1375,7 +1405,7 @@
           "published": "2026-12-17T08:02:19.493188+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3c41d7fb939ffe81b7ea0550739d52f6",
@@ -1385,7 +1415,7 @@
           "published": "2026-12-17T06:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ff627506b0f42636811eca7feb5d67e3",
@@ -1395,7 +1425,7 @@
           "published": "2026-12-17T02:52:50+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8d5f8449d71cf6660e28d04273c32d09",
@@ -2128,10 +2158,10 @@
           "is_new": false
         },
         {
-          "id": "9b9470052431dc9ab4cf807d546d98a3",
-          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전략 부상 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MXMtWjh3UTNXT1RKdDdPOTc0MGpmc0YwTkREOFowZENVYXBpRWpJRHJZOUR3RjBua0dyUTlDaTZCTUpfbVlpZjZwM2hKOXlRMzdjdFFPdUJiUTBzeGNvNC1wTkVNeXVSV0xERg?oc=5",
-          "source": "베리타스알파",
+          "id": "62d2153bbc96e2e6af5030dca167e7e1",
+          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640493",
+          "source": "www.veritas-a.com",
           "published": "2026-12-01T23:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -2691,6 +2721,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "68d5feaeb324a596d65a808bdd500657",
+          "title": "[2027수시] 고려대 붙고 서울대 충원 기다린다면?.. 11개교와 과기원 4개원 등록 가이드 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vaXMxODN4LU9zQ3FOYWVJUkVleXBSLTI2S2dxRnFlUG9WQ0lfaEloLXpYQXNVd2tMVzg2TVYwZW1qYllDSm1iWXRKTXlrcFB1dmMtMFpSZ053S2hNaktXR05LR1pBcUxaUnc?oc=5",
+          "source": "한입신문",
+          "published": "2026-12-17T10:37:47+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "bc60d82cc675d737e66463314a9cf073",
           "title": "2027학년도 수능 확정 등급컷 발표… 영어 상위 등급 증가, 정시 지원 전...",
           "link": "https://edu.donga.com/news/articleView.html?idxno=114487",
@@ -2698,7 +2738,7 @@
           "published": "2026-12-17T08:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "793b7cbe0bf87a66f40ab1b5af56e1fc",
@@ -2711,9 +2751,9 @@
           "is_new": false
         },
         {
-          "id": "035f4a6f8d2fee9e77a2af40a651d6e2",
-          "title": "[대입 내비게이션] 다군 폐지, 가·나군 중심으로 모집군 개편",
-          "link": "https://n.news.naver.com/mnews/article/025/0003572859?sid=102",
+          "id": "32f481c19cd1e8777ddc37ef298aafcf",
+          "title": "[대입 내비게이션] 첨단 분야 첫 선발, 자유전공 모집은 확대",
+          "link": "https://n.news.naver.com/mnews/article/025/0003572857?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
@@ -3418,11 +3458,11 @@
           "is_new": false
         },
         {
-          "id": "dd206dd74fd6d36b41fa07363c9d8aec",
-          "title": "아이스크림에듀, 12일 동탄 ‘2027 고교 입시 전략 설명회’서 맞춤형 고교 진학 전략 제시 - 뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94eDNxblMzOUFDc2FHQkV0WGcwSFlZdzRvZWd3aHVTbGE1YU1lTnJFUlNYSGdCWHRtNEtjVml5MVFkMEEzQnpxRHdGUjQ2d3p0MWdpalBybk83cl9wbjlkQkhKVldmMTJ5NDNR0gFvQVVfeXFMTi1oaklhOTFrMnRzVlJpTldncDk2LWNuZFpzYmxySVFQMUk3ZkxhMHBvMjlBOHpIei00aWR1d25XREY4MGs3Q0xIMHZacUtxeG5lSkRYUkhSbkg4dUg4UEUwUF9qbGgtVHp4TWFhLUhz?oc=5",
-          "source": "뉴스로드",
-          "published": "2026-12-08T06:02:24+00:00",
+          "id": "909a1ad8518866d206e4c563c1fb1c31",
+          "title": "아이스크림에듀, 12일 동탄서 '2027 고교 입시 전략 설명회' 개최",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404624",
+          "source": "www.fntoday.co.kr",
+          "published": "2026-12-08T06:28:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
