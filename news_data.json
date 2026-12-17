@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:07:34.916107+00:00",
+  "updated_at": "2026-12-17T20:27:05.203387+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-17T14:52:30.483019+00:00",
+          "published": "2026-12-17T20:12:10.833707+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -475,7 +475,17 @@
           "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 3명 '수시납치’ 확인.. 정시 ‘4명 압축’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643882",
           "source": "베리타스알파",
-          "published": "2026-12-17T14:54:55.645656+00:00",
+          "published": "2026-12-17T20:14:34.886322+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "27d69a810f9bc9f5875e476450040ce7",
+          "title": "오늘 수시 합격 발표…쉬운 영어·의대 증원에 정시 판도 출렁",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352044?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-17T20:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -488,7 +498,7 @@
           "published": "2026-12-17T12:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "0cf1f9b26bc981142d66fe6df5fbe419",
@@ -1372,7 +1382,7 @@
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-17T14:57:37.021371+00:00",
+          "published": "2026-12-17T20:17:13.742231+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1382,7 +1392,7 @@
           "title": "2027학년도 서울시립대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54926",
           "source": "에듀진",
-          "published": "2026-12-17T14:57:28.873585+00:00",
+          "published": "2026-12-17T20:17:06.158002+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1395,7 +1405,7 @@
           "published": "2026-12-17T13:50:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "10f8bd906865e47dd16f05f8558e5c60",
@@ -2158,10 +2168,10 @@
           "is_new": false
         },
         {
-          "id": "62d2153bbc96e2e6af5030dca167e7e1",
-          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640493",
-          "source": "www.veritas-a.com",
+          "id": "9b9470052431dc9ab4cf807d546d98a3",
+          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전략 부상 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MXMtWjh3UTNXT1RKdDdPOTc0MGpmc0YwTkREOFowZENVYXBpRWpJRHJZOUR3RjBua0dyUTlDaTZCTUpfbVlpZjZwM2hKOXlRMzdjdFFPdUJiUTBzeGNvNC1wTkVNeXVSV0xERg?oc=5",
+          "source": "베리타스알파",
           "published": "2026-12-01T23:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -2721,6 +2731,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "3758bf9d1c2640f6eafcad4cf6533e19",
+          "title": "서울시립대학교, 다군 폐지… 자유전공 진급시 인원 제한 없어",
+          "link": "https://n.news.naver.com/mnews/article/081/0003710103?sid=102",
+          "source": "www.seoul.co.kr",
+          "published": "2026-12-17T20:07:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "68d5feaeb324a596d65a808bdd500657",
           "title": "[2027수시] 고려대 붙고 서울대 충원 기다린다면?.. 11개교와 과기원 4개원 등록 가이드 - 한입신문",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vaXMxODN4LU9zQ3FOYWVJUkVleXBSLTI2S2dxRnFlUG9WQ0lfaEloLXpYQXNVd2tMVzg2TVYwZW1qYllDSm1iWXRKTXlrcFB1dmMtMFpSZ053S2hNaktXR05LR1pBcUxaUnc?oc=5",
@@ -2728,7 +2748,7 @@
           "published": "2026-12-17T10:37:47+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "bc60d82cc675d737e66463314a9cf073",
