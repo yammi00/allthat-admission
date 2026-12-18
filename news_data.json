@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:27:05.203387+00:00",
+  "updated_at": "2026-12-18T01:22:15.827696+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-17T20:12:10.833707+00:00",
+          "published": "2026-12-18T01:07:35.062163+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -475,10 +475,30 @@
           "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 3명 '수시납치’ 확인.. 정시 ‘4명 압축’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643882",
           "source": "베리타스알파",
-          "published": "2026-12-17T20:14:34.886322+00:00",
+          "published": "2026-12-18T01:09:56.593243+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "7f14513f7d2c56cfdd038afbe8eb967f",
+          "title": "‘쉬운 수능’ 덕? 올해 서울대 수시 최초합격자 중 ‘일반고’ 비율 6...",
+          "link": "https://n.news.naver.com/mnews/article/022/0004184043?sid=102",
+          "source": "www.segye.com",
+          "published": "2026-12-18T00:38:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d1457bef050f9067497d7e2bfb6fd8c9",
+          "title": "서울대 수시 합격자 51.8%가 일반고 출신…6년 만에 최고",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352293?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-17T23:33:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "27d69a810f9bc9f5875e476450040ce7",
@@ -488,7 +508,7 @@
           "published": "2026-12-17T20:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6d107a29d210814dbc825dca151d4362",
@@ -1382,20 +1402,40 @@
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
           "source": "에듀진",
-          "published": "2026-12-17T20:17:13.742231+00:00",
+          "published": "2026-12-18T01:12:32.185016+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "6ef3a2333ef27b58ac9ba900871f068b",
+          "title": "2027 정시, 무엇이 달라졌나②…과탐 가산점과 환산점수의 함정",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54919",
+          "source": "에듀진",
+          "published": "2026-12-18T01:12:26.223594+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "c6fe61bab8482ce2244d142050918703",
           "title": "2027학년도 서울시립대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54926",
           "source": "에듀진",
-          "published": "2026-12-17T20:17:06.158002+00:00",
+          "published": "2026-12-18T01:12:24.842914+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "b8879f63b1b11b3e043ee29b7ce6a83d",
+          "title": "인서울 35개 대학 절반 가까이 정시 규모의 30% 이상 편입 선발",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643734",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-18T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "04d0a358c03f5a8e7520b25f26b0f148",
@@ -2738,7 +2778,7 @@
           "published": "2026-12-17T20:07:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "68d5feaeb324a596d65a808bdd500657",
@@ -2771,9 +2811,9 @@
           "is_new": false
         },
         {
-          "id": "32f481c19cd1e8777ddc37ef298aafcf",
-          "title": "[대입 내비게이션] 첨단 분야 첫 선발, 자유전공 모집은 확대",
-          "link": "https://n.news.naver.com/mnews/article/025/0003572857?sid=102",
+          "id": "035f4a6f8d2fee9e77a2af40a651d6e2",
+          "title": "[대입 내비게이션] 다군 폐지, 가·나군 중심으로 모집군 개편",
+          "link": "https://n.news.naver.com/mnews/article/025/0003572859?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-15T20:30:00+00:00",
           "type": "news",
