@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:49:54.256309+00:00",
+  "updated_at": "2026-12-18T20:30:17.632787+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-18T14:34:52.983255+00:00",
+          "published": "2026-12-18T20:15:39.902186+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1462,7 +1462,7 @@
           "title": "2027학년도 숭실대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
           "source": "에듀진",
-          "published": "2026-12-18T14:39:53.494082+00:00",
+          "published": "2026-12-18T20:20:32.832431+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1472,10 +1472,10 @@
           "title": "[2027정시특집] '반도체/피지컬AI 인재 요람' 한국공학대 449명(31.9%) '비슷'.. 나군 226명 '최다'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
           "source": "베리타스알파",
-          "published": "2026-12-18T14:39:51.850423+00:00",
+          "published": "2026-12-18T20:20:32.157471+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f3e175f7cc65735d14f8beabc0fa8f19",
@@ -2278,6 +2278,16 @@
           "is_new": false
         },
         {
+          "id": "9b9470052431dc9ab4cf807d546d98a3",
+          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전략 부상 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MXMtWjh3UTNXT1RKdDdPOTc0MGpmc0YwTkREOFowZENVYXBpRWpJRHJZOUR3RjBua0dyUTlDaTZCTUpfbVlpZjZwM2hKOXlRMzdjdFFPdUJiUTBzeGNvNC1wTkVNeXVSV0xERg?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-02T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "58a5266ec29de0e9b9f7bbc749e447da",
           "title": "서울 주요 대학 정시, 평균백분위보다 중요한 숫자…합격선 제대로 읽는 법",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54799",
@@ -2298,10 +2308,10 @@
           "is_new": false
         },
         {
-          "id": "9b9470052431dc9ab4cf807d546d98a3",
-          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전략 부상 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MXMtWjh3UTNXT1RKdDdPOTc0MGpmc0YwTkREOFowZENVYXBpRWpJRHJZOUR3RjBua0dyUTlDaTZCTUpfbVlpZjZwM2hKOXlRMzdjdFFPdUJiUTBzeGNvNC1wTkVNeXVSV0xERg?oc=5",
-          "source": "베리타스알파",
+          "id": "62d2153bbc96e2e6af5030dca167e7e1",
+          "title": "2027수능 가채점 이후 정시 변수 확대.. 2028대입 개편 앞두고 편입학 전...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640493",
+          "source": "www.veritas-a.com",
           "published": "2026-12-01T23:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -2868,7 +2878,7 @@
           "published": "2026-12-18T14:24:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "47d9f977f70346c430b36573cf31aecf",
@@ -2878,7 +2888,7 @@
           "published": "2026-12-18T12:42:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "abbad0960a22de7f20cf232226ff8b77",
@@ -2889,6 +2899,16 @@
           "type": "news",
           "grade": "all",
           "is_new": false
+        },
+        {
+          "id": "e29ffb1c498e5fa99cd36f5908561735",
+          "title": "‘AI 커닝’ 잡는다…교육부, 내년 수능 모평서 탐지 기술 시범 적용",
+          "link": "https://n.news.naver.com/mnews/article/011/0004694322?sid=102",
+          "source": "www.sedaily.com",
+          "published": "2026-12-18T05:26:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
         },
         {
           "id": "e19e790bb4ce8b96a916ce8913045661",
@@ -2941,14 +2961,14 @@
           "is_new": false
         },
         {
-          "id": "35408e6315e65b6f5bd30aad377a799d",
-          "title": "최은옥 &quot;2028수능 AI 커닝대책 내년 9월 확정…6·8월 모평 시범 적용&quot;",
-          "link": "https://n.news.naver.com/mnews/article/421/0009352953?sid=102",
-          "source": "www.news1.kr",
+          "id": "4afd7e5b5e010e53a287e1f0f6116329",
+          "title": "내년 수능 ‘AI 커닝’ 대책 9월 확정…정시 경쟁률, 모든 대학 동시 공...",
+          "link": "https://n.news.naver.com/mnews/article/025/0003573583?sid=102",
+          "source": "www.joongang.co.kr",
           "published": "2026-12-18T03:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "3758bf9d1c2640f6eafcad4cf6533e19",
