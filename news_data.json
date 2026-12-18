@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:22:15.827696+00:00",
+  "updated_at": "2026-12-18T07:51:00.266962+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-18T01:07:35.062163+00:00",
+          "published": "2026-12-18T07:35:57.626761+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -471,6 +471,66 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "30353a6c795ecc8cead796f18c1871e4",
+          "title": "AI 안경에 당한 수능, 탐지기술로 반격",
+          "link": "http://www.00news.co.kr/news/articleView.html?idxno=108965",
+          "source": "www.00news.co.kr",
+          "published": "2026-12-18T07:32:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "dc99b738b262d3851bb89862d5a7aa41",
+          "title": "2028학년도 수능 EBS 연계교재 전면 개편…83책에서 37책으로 줄인다",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=327433",
+          "source": "www.ppss.kr",
+          "published": "2026-12-18T05:48:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "29cb52729347c3bc48de854d37bcfcf5",
+          "title": "최은옥 &quot;서·논술형만이 답 아냐…좋은 분 장관 되길 학수고대&quot;[일문일...",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352948?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "cab4da7d2fffa93af5cda50dcefbaa12",
+          "title": "수시 접수 혼선 재발 막는다… 다음주 정시 공정성 대책 발표",
+          "link": "https://n.news.naver.com/mnews/article/014/0005621365?sid=102",
+          "source": "www.fnnews.com",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "a92c01a3938d43872994a97f690bd8ad",
+          "title": "최은옥 교육부 차관 &quot;내년 수능 부정행위 방지책 9월 확정…모평서 시범...",
+          "link": "https://www.newspim.com/news/view/20261218000627",
+          "source": "www.newspim.com",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "95ab8409bcae999bf2cfec1c21970b1b",
+          "title": "수능 만점도 고교 선택도 일반고 강세…'내신 부담' 외고·자사고 지원...",
+          "link": "https://www.newspim.com/news/view/20261218000586",
+          "source": "www.newspim.com",
+          "published": "2026-12-18T02:25:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "174d3e373733a175938a6ad37fcb5a84",
           "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 3명 '수시납치’ 확인.. 정시 ‘4명 압축’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643882",
@@ -488,7 +548,7 @@
           "published": "2026-12-18T00:38:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d1457bef050f9067497d7e2bfb6fd8c9",
@@ -498,7 +558,7 @@
           "published": "2026-12-17T23:33:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "27d69a810f9bc9f5875e476450040ce7",
@@ -1398,6 +1458,36 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "c75e7530098aecc165fc1c8400322142",
+          "title": "2027학년도 숭실대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
+          "source": "에듀진",
+          "published": "2026-12-18T07:40:42.846076+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f3e175f7cc65735d14f8beabc0fa8f19",
+          "title": "최주영 소장 &quot;예비 고2, 감 대신 성적 추이·생기부·모의고사 봐야&quot; 강...",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=332257",
+          "source": "www.thepublic.kr",
+          "published": "2026-12-18T07:38:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d81b7cd40dfde71f649eba1afd76a900",
+          "title": "최은옥 &quot;내년 6·8월 모평서 수능 AI 커닝 탐지 테스트…9월 최종 확정&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014392410?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "2242b16b7732a76ae13e565736816418",
           "title": "정시 의대 지원 열기 커졌다… 모의지원 건수 25.1% 증가",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54905",
@@ -1415,16 +1505,6 @@
           "published": "2026-12-18T01:12:26.223594+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
-        },
-        {
-          "id": "c6fe61bab8482ce2244d142050918703",
-          "title": "2027학년도 서울시립대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54926",
-          "source": "에듀진",
-          "published": "2026-12-18T01:12:24.842914+00:00",
-          "type": "news",
-          "grade": "3",
           "is_new": false
         },
         {
@@ -1435,7 +1515,7 @@
           "published": "2026-12-18T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "04d0a358c03f5a8e7520b25f26b0f148",
@@ -2132,7 +2212,7 @@
           "title": "[2028정시] 한국외대 수능전형, 일반 1367명.. 국어와 수학 유리한 유형, 탐구 상위 1과목 - 한입신문",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UazU4OTBYM000bnRVczFHbE5ZTUtEQW9yYmx2cWhsS3JBdncxS1VMbWtlZl9ST2FDNjdMM0hGRE5Vc2Z5Q0ZzdWt2bnI4NTkzUnM0dTI2bHVjYkpCdTR5ak5kRGJndDRVc1E?oc=5",
           "source": "한입신문",
-          "published": "2026-12-04T06:29:40+00:00",
+          "published": "2026-12-04T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2771,6 +2851,66 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "e19e790bb4ce8b96a916ce8913045661",
+          "title": "정시 원서접수 '꼼수' 차단…수험번호 시스템 바꾼다",
+          "link": "https://n.news.naver.com/mnews/article/079/0004221792?sid=102",
+          "source": "www.nocutnews.co.kr",
+          "published": "2026-12-18T04:57:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "8d5f17feff9e58a8fd810d26142b84c3",
+          "title": "[교육정보] 수시 모집 최초합, 충원 합격 등록 주의사항",
+          "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927702",
+          "source": "www.chungnamilbo.co.kr",
+          "published": "2026-12-18T03:52:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "8a8af4b975ca5fbaad506fbde855cc50",
+          "title": "교육부, 수능 AI 부정행위 차단 나선다…내년 모의평가 첫 적용",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094969",
+          "source": "www.jnilbo.com",
+          "published": "2026-12-18T03:04:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "2cc273668d76ba99d011047ddf6ef8d1",
+          "title": "교육부 차관 “AI시대 수능 평가 전환, 서·논술형만이 답은 아냐”",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837498?sid=102",
+          "source": "www.hani.co.kr",
+          "published": "2026-12-18T03:02:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "32b8d8c7642fc7023c41d9099df5e8e7",
+          "title": "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야”",
+          "link": "https://n.news.naver.com/mnews/article/018/0006427590?sid=102",
+          "source": "www.edaily.co.kr",
+          "published": "2026-12-18T03:02:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "35408e6315e65b6f5bd30aad377a799d",
+          "title": "최은옥 &quot;2028수능 AI 커닝대책 내년 9월 확정…6·8월 모평 시범 적용&quot;",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352953?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "3758bf9d1c2640f6eafcad4cf6533e19",
           "title": "서울시립대학교, 다군 폐지… 자유전공 진급시 인원 제한 없어",
           "link": "https://n.news.naver.com/mnews/article/081/0003710103?sid=102",
@@ -2816,6 +2956,26 @@
           "link": "https://n.news.naver.com/mnews/article/025/0003572859?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-15T20:30:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "abbad0960a22de7f20cf232226ff8b77",
+          "title": "[단독][2027정시] ‘중상위권 주목’ 인서울 전문대 9개교 1608명.. 전형방법부터 입결까지 ‘주목’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54SmM3T1JKVEQ5VVFubTlnVlh5dlV1M1pidDZtaHBmVEVxbHNFd2ZlQnUwQlhtTnF3dnlLYTRRbWdObXVjcklnd1VhSGJQZGhtdUdHRlBXZzk4MXRodEdsN0lZdTg4QUVEVGVGYQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-15T08:17:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "fef92db52f94cf1b6613e63e5137087f",
+          "title": "&quot;수능 절대평가, 대학별 시험&quot;...입시 제도 대폭 바뀔 수도 있다",
+          "link": "https://www.wikitree.co.kr/articles/1183466",
+          "source": "www.wikitree.co.kr",
+          "published": "2026-12-15T06:42:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
