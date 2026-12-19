@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:32:14.059192+00:00",
+  "updated_at": "2026-12-19T13:59:45.340273+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-19T07:17:27.093385+00:00",
+          "published": "2026-12-19T13:45:10.348935+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -491,6 +491,16 @@
           "is_new": false
         },
         {
+          "id": "29cb52729347c3bc48de854d37bcfcf5",
+          "title": "최은옥 &quot;서·논술형만이 답 아냐…좋은 분 장관 되길 학수고대&quot;[일문일...",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352948?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "cab4da7d2fffa93af5cda50dcefbaa12",
           "title": "수시 접수 혼선 재발 막는다… 다음주 정시 공정성 대책 발표",
           "link": "https://n.news.naver.com/mnews/article/014/0005621365?sid=102",
@@ -505,16 +515,6 @@
           "title": "최은옥 교육부 차관 &quot;내년 수능 부정행위 방지책 9월 확정…모평서 시범...",
           "link": "https://www.newspim.com/news/view/20261218000627",
           "source": "www.newspim.com",
-          "published": "2026-12-18T03:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "29cb52729347c3bc48de854d37bcfcf5",
-          "title": "최은옥 &quot;서·논술형만이 답 아냐…좋은 분 장관 되길 학수고대&quot;[일문일...",
-          "link": "https://n.news.naver.com/mnews/article/421/0009352948?sid=102",
-          "source": "www.news1.kr",
           "published": "2026-12-18T03:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -1462,7 +1462,7 @@
           "title": "2027 정시, 무엇이 달라졌나③…영어·의대·거점국립대의 변수",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54928",
           "source": "에듀진",
-          "published": "2026-12-19T07:22:23.589539+00:00",
+          "published": "2026-12-19T13:50:05.260517+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1472,7 +1472,7 @@
           "title": "2027학년도 숭실대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
           "source": "에듀진",
-          "published": "2026-12-19T07:22:18.980098+00:00",
+          "published": "2026-12-19T13:50:01.871201+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1482,7 +1482,7 @@
           "title": "[2027정시특집] '반도체/피지컬AI 인재 요람' 한국공학대 449명(31.9%) '비슷'.. 나군 226명 '최다'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
           "source": "베리타스알파",
-          "published": "2026-12-19T07:22:17.927221+00:00",
+          "published": "2026-12-19T13:50:00.504701+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1848,21 +1848,21 @@
           "is_new": false
         },
         {
-          "id": "29ccba44550952bb9dc76783c61f7c22",
-          "title": "\"수능 만점 받고도 대학 떨어져\"…서울대 정시 개편에 분노한 강성태 - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbDN0MC02TnBtcEZDem91eFZvQ2wyR3dvRm55bWJuamhod05seEk4bUhmTTdLeHZmMTZIRWxrUU82dmw4VXJVdV80cnFWUmdfZU10MTBUV0FZelhRb2NyYTY4anY1QWY4TnJzWUhLNTg4QlNjUDRsOXRHRWhLN2ZUbA?oc=5",
-          "source": "이데일리",
-          "published": "2026-12-11T09:00:55+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "811dbdb3549ed8425528bc13792f0369",
           "title": "입시야, '스코어맵' 정시 합격 예측 및 합격 진단 서비스 가동",
           "link": "https://n.news.naver.com/mnews/article/008/0005454280?sid=101",
           "source": "www.mt.co.kr",
           "published": "2026-12-11T08:47:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "29ccba44550952bb9dc76783c61f7c22",
+          "title": "\"수능 만점 받고도 대학 떨어져\"…서울대 정시 개편에 분노한 강성태 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbDN0MC02TnBtcEZDem91eFZvQ2wyR3dvRm55bWJuamhod05seEk4bUhmTTdLeHZmMTZIRWxrUU82dmw4VXJVdV80cnFWUmdfZU10MTBUV0FZelhRb2NyYTY4anY1QWY4TnJzWUhLNTg4QlNjUDRsOXRHRWhLN2ZUbA?oc=5",
+          "source": "이데일리",
+          "published": "2026-12-11T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2888,7 +2888,7 @@
           "published": "2026-12-19T02:21:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "dba28182f50e6002c00136a0681014ec",
@@ -2898,7 +2898,7 @@
           "published": "2026-12-19T01:22:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "868c233f853bc2391507a6346629d947",
