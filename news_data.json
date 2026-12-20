@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:13:39.715238+00:00",
+  "updated_at": "2026-12-20T18:26:19.510822+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,17 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-20T13:58:49.992728+00:00",
+          "published": "2026-12-20T18:11:25.568087+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "3f474a24f257620335f0a61af1cebdd7",
+          "title": "[단독] [2027수능] ‘쉬워졌지만 변별력은 확보’ 입시기관 원점수 1등급컷.. 화95~96 언91 확89~91 미85~86 기87~91 -",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZ1V3dThmU2RNSVktVFJ3ZE9MbEhhSml0b2VUamZ5YjlCNzJDMTFRVThTd1FxYnVOZHVKN05yVTloQWlWaDZPWUUzRzAwdEZIc0V6WjF5b2FvRVJKeDF0bWVlRWFtX01jTFlMMA?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-18T08:28:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1468,6 +1478,16 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "d69d48645279ab433d0cb67b8882d2ed",
+          "title": "[2027정시특집] '반도체/피지컬AI 인재 요람' 한국공학대 449명(31.9%) '비슷'.. 나군 226명 '최다'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
+          "source": "베리타스알파",
+          "published": "2026-12-20T18:16:19.965964+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "582c106410a9176cf1167106ef930d1c",
           "title": "2027 정시, 무엇이 달라졌나③…영어·의대·거점국립대의 변수",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54928",
@@ -1483,16 +1503,6 @@
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
           "source": "에듀진",
           "published": "2026-12-20T14:03:39.901932+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "d69d48645279ab433d0cb67b8882d2ed",
-          "title": "[2027정시특집] '반도체/피지컬AI 인재 요람' 한국공학대 449명(31.9%) '비슷'.. 나군 226명 '최다'",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
-          "source": "베리타스알파",
-          "published": "2026-12-20T14:03:38.936315+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2938,7 +2948,7 @@
           "published": "2026-12-20T07:38:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f8f6639448bf21af7af17208c66d7220",
@@ -2981,10 +2991,10 @@
           "is_new": false
         },
         {
-          "id": "9af25ac17b84d78f74f62cfa07c787f8",
-          "title": "[AI입시 A to Z] 수시 합격자 21일부터 등록…다른 대학서 추합 연락 오면? - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKQ3dDb2tVck53Tk1EdVdoZmI1RC1VOWMzTjh6aHhMbmpiUWZZRElSTTBuNXF5eTRNZGxUQXdGU0FhQWkwMEV6WFV0MU1DZnVhYXNlNTFudDU5dWJP?oc=5",
-          "source": "뉴스핌",
+          "id": "6ffcce5c4ec7d0b20ea2dc29f349e458",
+          "title": "[AI입시 A to Z] 수시 합격자 21일부터 등록…다른 대학서 추합 연락 오...",
+          "link": "https://www.newspim.com/news/view/20261218000403",
+          "source": "www.newspim.com",
           "published": "2026-12-18T21:00:00+00:00",
           "type": "news",
           "grade": "all",
@@ -3705,7 +3715,7 @@
           "published": "2026-12-20T08:20:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2d6fcdb60dc54af2fabdb72a1b4c3c9b",
