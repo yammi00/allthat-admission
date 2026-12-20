@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:17:19.761614+00:00",
+  "updated_at": "2026-12-20T00:34:14.293421+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-19T21:02:30.863327+00:00",
+          "published": "2026-12-20T00:19:43.860378+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -491,16 +491,6 @@
           "is_new": false
         },
         {
-          "id": "29cb52729347c3bc48de854d37bcfcf5",
-          "title": "최은옥 &quot;서·논술형만이 답 아냐…좋은 분 장관 되길 학수고대&quot;[일문일...",
-          "link": "https://n.news.naver.com/mnews/article/421/0009352948?sid=102",
-          "source": "www.news1.kr",
-          "published": "2026-12-18T03:00:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "cab4da7d2fffa93af5cda50dcefbaa12",
           "title": "수시 접수 혼선 재발 막는다… 다음주 정시 공정성 대책 발표",
           "link": "https://n.news.naver.com/mnews/article/014/0005621365?sid=102",
@@ -515,6 +505,16 @@
           "title": "최은옥 교육부 차관 &quot;내년 수능 부정행위 방지책 9월 확정…모평서 시범...",
           "link": "https://www.newspim.com/news/view/20261218000627",
           "source": "www.newspim.com",
+          "published": "2026-12-18T03:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "29cb52729347c3bc48de854d37bcfcf5",
+          "title": "최은옥 &quot;서·논술형만이 답 아냐…좋은 분 장관 되길 학수고대&quot;[일문일...",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352948?sid=102",
+          "source": "www.news1.kr",
           "published": "2026-12-18T03:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -1462,7 +1462,7 @@
           "title": "2027 정시, 무엇이 달라졌나③…영어·의대·거점국립대의 변수",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54928",
           "source": "에듀진",
-          "published": "2026-12-19T21:07:29.223216+00:00",
+          "published": "2026-12-20T00:24:33.516488+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1472,7 +1472,7 @@
           "title": "2027학년도 숭실대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
           "source": "에듀진",
-          "published": "2026-12-19T21:07:24.706120+00:00",
+          "published": "2026-12-20T00:24:30.240817+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1482,7 +1482,7 @@
           "title": "[2027정시특집] '반도체/피지컬AI 인재 요람' 한국공학대 449명(31.9%) '비슷'.. 나군 226명 '최다'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644059",
           "source": "베리타스알파",
-          "published": "2026-12-19T21:07:23.764463+00:00",
+          "published": "2026-12-20T00:24:29.296258+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
