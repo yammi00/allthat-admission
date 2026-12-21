@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:40:50.811219+00:00",
+  "updated_at": "2026-12-21T20:54:53.547084+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-21T11:25:49.454775+00:00",
+          "published": "2026-12-21T20:39:55.431248+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -475,7 +475,7 @@
           "title": "2027 정시, 무엇이 달라졌나④…모집군 재편과 학생부 반영 전략",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54943",
           "source": "에듀진",
-          "published": "2026-12-21T11:28:20.914041+00:00",
+          "published": "2026-12-21T20:42:21.807000+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -485,10 +485,10 @@
           "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 4명 '수시 서울의대행' 확인.. 정시 서울의대행 '3명 압축’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644227",
           "source": "베리타스알파",
-          "published": "2026-12-21T11:28:15.885897+00:00",
+          "published": "2026-12-21T20:42:17.947022+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7bba9617f3290f7ccf7ff22fd0cc5ca1",
@@ -498,7 +498,7 @@
           "published": "2026-12-21T09:32:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "9dc98b1a011010c9078dfb5050457b0b",
@@ -1525,7 +1525,7 @@
           "published": "2026-12-21T08:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7a23a478c43e0fcee6a609ed44783733",
@@ -1535,7 +1535,7 @@
           "published": "2026-12-21T06:12:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ae60f52bc0a0bfbe8a1d4742f7763578",
@@ -1545,7 +1545,7 @@
           "published": "2026-12-21T04:12:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f3e907a71dfe2c4ea417a26255ae51a8",
@@ -3028,7 +3028,7 @@
           "published": "2026-12-21T04:28:19+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "fcd6b8f7a352158262abde79a7f155c8",
@@ -3038,7 +3038,7 @@
           "published": "2026-12-21T04:10:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2a5db9ed73ef5aeb2308833b19a0eefb",
@@ -3051,14 +3051,14 @@
           "is_new": false
         },
         {
-          "id": "aa4ad6abe9382c5d2013e8af860f0cde",
-          "title": "[2027정시] 건국대, 1472명 선발…AI학과 신설·모집군 변경",
-          "link": "https://n.news.naver.com/mnews/article/421/0009355474?sid=102",
-          "source": "www.news1.kr",
+          "id": "f21173dd9b00e8a50ee10b9b7a2e3bca",
+          "title": "[2027정시] 경희대, 가·나군서 2427명 모집…국제학과 가군 이동 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBodkU2emRZQ1BqVWkyc1dqaFl6VmtsVUY1VDB0US1UT3ItMzMtTWNkREFhcjMzUkRXZ29kYjVyMUwxdEZjaHpnbGhUQ3JmbTlQcXRmZnBmWFZmZw?oc=5",
+          "source": "뉴스1",
           "published": "2026-12-20T22:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "067ef223f52a35365e7d07fb4b41f89c",
