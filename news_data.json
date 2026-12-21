@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:43:47.753979+00:00",
+  "updated_at": "2026-12-21T11:40:50.811219+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,15 +18,15 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-21T03:29:12.099824+00:00",
+          "published": "2026-12-21T11:25:49.454775+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "3f474a24f257620335f0a61af1cebdd7",
-          "title": "[단독] [2027수능] ‘쉬워졌지만 변별력은 확보’ 입시기관 원점수 1등급컷.. 화95~96 언91 확89~91 미85~86 기87~91 -",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZ1V3dThmU2RNSVktVFJ3ZE9MbEhhSml0b2VUamZ5YjlCNzJDMTFRVThTd1FxYnVOZHVKN05yVTloQWlWaDZPWUUzRzAwdEZIc0V6WjF5b2FvRVJKeDF0bWVlRWFtX01jTFlMMA?oc=5",
+          "id": "d807949654112be20234ed6eca8b84ae",
+          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-18T08:28:00+00:00",
           "type": "news",
@@ -475,7 +475,27 @@
           "title": "2027 정시, 무엇이 달라졌나④…모집군 재편과 학생부 반영 전략",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54943",
           "source": "에듀진",
-          "published": "2026-12-21T03:31:38.152449+00:00",
+          "published": "2026-12-21T11:28:20.914041+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "9e055267b4560383b1a853dd02afa433",
+          "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 4명 '수시 서울의대행' 확인.. 정시 서울의대행 '3명 압축’",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644227",
+          "source": "베리타스알파",
+          "published": "2026-12-21T11:28:15.885897+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "7bba9617f3290f7ccf7ff22fd0cc5ca1",
+          "title": "현행 수능 마지막 대학 정시모집 내달 4일 접수",
+          "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879481",
+          "source": "www.dynews.co.kr",
+          "published": "2026-12-21T09:32:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -488,7 +508,7 @@
           "published": "2026-12-21T00:54:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ccf25a04f02f3f116e33f0a9a457df4f",
@@ -1498,6 +1518,36 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "0fbf5fbc7c4fb8f7b9d180c40e4b4c39",
+          "title": "&quot;치열한 자사고 대신 일반고&quot; 대입 개편에 상산고 지원 열기 식었다",
+          "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579519",
+          "source": "www.domin.co.kr",
+          "published": "2026-12-21T08:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "7a23a478c43e0fcee6a609ed44783733",
+          "title": "[김형일의 입시컨설팅] (259) 의학계열·자연계열 정시 포인트",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=163065",
+          "source": "www.smartbizn.com",
+          "published": "2026-12-21T06:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ae60f52bc0a0bfbe8a1d4742f7763578",
+          "title": "[단독] 연세대 2027정시 사/과탐 통합변표 공개.. 백분위100% 69.24점, 99% ...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644225",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-21T04:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "f3e907a71dfe2c4ea417a26255ae51a8",
           "title": "숭실대, 2027학년도 정시 1420명 선발…영어 2등급도 만점",
           "link": "https://n.news.naver.com/mnews/article/030/0003498994?sid=102",
@@ -1505,7 +1555,7 @@
           "published": "2026-12-21T00:44:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7af87bfc1991b333a8fa379d49f00986",
@@ -1515,7 +1565,7 @@
           "published": "2026-12-21T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d69d48645279ab433d0cb67b8882d2ed",
@@ -2971,6 +3021,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "5a7b7d12e8e50aecfab65c1e7aa43cf8",
+          "title": "[2027정시] 서원대, 원서접수 나흘간 오후 8시도 상담 희망 시각으로 선택.. 전화와 채팅 가능 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQUG1MeDhqUTJEYXg2Z0JjSVlITHp0TVhWLXJKMVRQb2Q3dmJTOFRoMFJyRzFNYzBnRFltQ1ZuNkpWVUdvNDZER3hJcEVJN0VxSTZPN2RhZGluQjdObTU1anhKOTlmdUdaanc?oc=5",
+          "source": "한입신문",
+          "published": "2026-12-21T04:28:19+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "fcd6b8f7a352158262abde79a7f155c8",
+          "title": "남양주시, 정시 수험생 119명 맞춤형 1대1 입시 전략 지원",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=99828",
+          "source": "www.eroun.net",
+          "published": "2026-12-21T04:10:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "2a5db9ed73ef5aeb2308833b19a0eefb",
           "title": "인하대, 2027학년도 정시모집 1천320명 선발",
           "link": "http://www.incheonin.com/news/articleView.html?idxno=123180",
@@ -2978,7 +3048,7 @@
           "published": "2026-12-21T00:02:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "aa4ad6abe9382c5d2013e8af860f0cde",
@@ -3753,6 +3823,16 @@
           "link": "https://n.news.naver.com/mnews/article/028/0002837703?sid=102",
           "source": "www.hani.co.kr",
           "published": "2026-12-20T08:20:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "0bcf1715bf9dece8861c4a4f5cc32d9f",
+          "title": "[단독] 2027 서울대 수시최초 톱100.. 대원외고 '톱' 하나 한영외/충남삼...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644022",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-18T08:32:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
