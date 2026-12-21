@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:14:12.201445+00:00",
+  "updated_at": "2026-12-21T03:43:47.753979+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,15 +18,15 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-20T22:59:21.383238+00:00",
+          "published": "2026-12-21T03:29:12.099824+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "d807949654112be20234ed6eca8b84ae",
-          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
+          "id": "3f474a24f257620335f0a61af1cebdd7",
+          "title": "[단독] [2027수능] ‘쉬워졌지만 변별력은 확보’ 입시기관 원점수 1등급컷.. 화95~96 언91 확89~91 미85~86 기87~91 -",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZ1V3dThmU2RNSVktVFJ3ZE9MbEhhSml0b2VUamZ5YjlCNzJDMTFRVThTd1FxYnVOZHVKN05yVTloQWlWaDZPWUUzRzAwdEZIc0V6WjF5b2FvRVJKeDF0bWVlRWFtX01jTFlMMA?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-18T08:28:00+00:00",
           "type": "news",
@@ -471,6 +471,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "a8660ca680ff0d49265f8fe9f5e15899",
+          "title": "2027 정시, 무엇이 달라졌나④…모집군 재편과 학생부 반영 전략",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54943",
+          "source": "에듀진",
+          "published": "2026-12-21T03:31:38.152449+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "9dc98b1a011010c9078dfb5050457b0b",
+          "title": "[대학家] 서울대학교 ⑦ㅣ 언어장애인 면접 차별 500만원 배상…수시 일...",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637964",
+          "source": "www.cbci.co.kr",
+          "published": "2026-12-21T00:54:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "ccf25a04f02f3f116e33f0a9a457df4f",
           "title": "현행 수능 마지막 정시 내달 4일 개막…수학·탐구가 당락 가른다",
           "link": "https://n.news.naver.com/mnews/article/421/0009355457?sid=102",
@@ -478,7 +498,7 @@
           "published": "2026-12-20T22:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c0065141b9fb764f52b9dcb4541f169f",
@@ -1478,24 +1498,24 @@
       "emoji": "📊",
       "items": [
         {
-          "id": "582c106410a9176cf1167106ef930d1c",
-          "title": "2027 정시, 무엇이 달라졌나③…영어·의대·거점국립대의 변수",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54928",
-          "source": "에듀진",
-          "published": "2026-12-20T23:04:18.827694+00:00",
+          "id": "f3e907a71dfe2c4ea417a26255ae51a8",
+          "title": "숭실대, 2027학년도 정시 1420명 선발…영어 2등급도 만점",
+          "link": "https://n.news.naver.com/mnews/article/030/0003498994?sid=102",
+          "source": "www.etnews.com",
+          "published": "2026-12-21T00:44:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
         },
         {
-          "id": "c75e7530098aecc165fc1c8400322142",
-          "title": "2027학년도 숭실대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54939",
-          "source": "에듀진",
-          "published": "2026-12-20T23:04:14.086533+00:00",
+          "id": "7af87bfc1991b333a8fa379d49f00986",
+          "title": "[재수 반수 대신 편입 110] 대학편입 정시 4분의 1.. 2028이후 비중 확대...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643749",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-21T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "d69d48645279ab433d0cb67b8882d2ed",
@@ -2951,6 +2971,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "2a5db9ed73ef5aeb2308833b19a0eefb",
+          "title": "인하대, 2027학년도 정시모집 1천320명 선발",
+          "link": "http://www.incheonin.com/news/articleView.html?idxno=123180",
+          "source": "www.incheonin.com",
+          "published": "2026-12-21T00:02:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "aa4ad6abe9382c5d2013e8af860f0cde",
           "title": "[2027정시] 건국대, 1472명 선발…AI학과 신설·모집군 변경",
           "link": "https://n.news.naver.com/mnews/article/421/0009355474?sid=102",
@@ -2958,7 +2988,7 @@
           "published": "2026-12-20T22:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "067ef223f52a35365e7d07fb4b41f89c",
