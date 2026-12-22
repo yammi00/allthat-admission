@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:12:57.327980+00:00",
+  "updated_at": "2026-12-22T11:11:45.212350+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-22T02:58:07.794020+00:00",
+          "published": "2026-12-22T10:56:37.939806+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -471,6 +471,36 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "653dbd0226dedbd61c49a6472a8b1400",
+          "title": "통합형 수능, 선택과목 사라지고 수시·정시 경계 옅어져",
+          "link": "https://n.news.naver.com/mnews/article/658/0000164661?sid=102",
+          "source": "www.kookje.co.kr",
+          "published": "2026-12-22T10:01:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6604adf4c63be79ad67e024d9a110544",
+          "title": "N수생 몰려 역대급 사회탐구 쏠림…수학·과탐 가산점 노려라",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368540?sid=102",
+          "source": "www.hankyung.com",
+          "published": "2026-12-22T07:18:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "afbad98da7b61b5a5b1c41e230b7fa7d",
+          "title": "현행 수능 마지막 해 국어·영어 쉽게 출제 … 상위 눈치싸움 '격화'",
+          "link": "https://n.news.naver.com/mnews/article/009/0005781310?sid=102",
+          "source": "www.mk.co.kr",
+          "published": "2026-12-22T07:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "a8660ca680ff0d49265f8fe9f5e15899",
           "title": "2027 정시, 무엇이 달라졌나④…모집군 재편과 학생부 반영 전략",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54943",
@@ -498,7 +528,7 @@
           "published": "2026-12-22T00:22:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7ccec5c5c1caad57d1515c6896cae0ab",
@@ -508,7 +538,7 @@
           "published": "2026-12-21T21:31:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7bba9617f3290f7ccf7ff22fd0cc5ca1",
@@ -1542,17 +1572,77 @@
           "title": "정시 3장, 지난해보다 신중해졌다… 상향 지원 비중 63.7%→59.3%",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54954",
           "source": "에듀진",
-          "published": "2026-12-22T03:03:07.571848+00:00",
+          "published": "2026-12-22T11:01:53.001621+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "cee7bc14d620560ba5901c9696d3a2e6",
+          "title": "2027학년도 경희대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54966",
+          "source": "에듀진",
+          "published": "2026-12-22T11:01:46.182283+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
         },
         {
-          "id": "9a7a99c759b19004fa10a73a316b548b",
-          "title": "2027학년도 성균관대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54957",
+          "id": "2558e843d910f8cd6e34012b6f483b7d",
+          "title": "[2027 정시] 대학 이름을 지킬까, 전공을 지킬까…“전과가 안 돼도 갈 것인가”",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54958",
           "source": "에듀진",
-          "published": "2026-12-22T03:03:02.385005+00:00",
+          "published": "2026-12-22T11:01:44.985988+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "134f71a361c7c60b7b262545f22b6293",
+          "title": "[2027 정시·공학] 광운대냐 인하대·아주대냐…‘서울에 남을까’보다 먼저 물어야 할 것",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54961",
+          "source": "에듀진",
+          "published": "2026-12-22T11:01:40.670273+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ce8b43aae79e801876d19687b9337b7a",
+          "title": "[2027 정시·인문] 국어가 강한 문과생, 수학이 강한 문과생…수도권 원서가 갈리는 지점",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54962",
+          "source": "에듀진",
+          "published": "2026-12-22T11:01:39.403598+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6e594db68539c4c14c2e1306a4d5a0de",
+          "title": "[2027 정시] 대학은 여덟 곳인데 원서는 세 장…가·나·다군에서 무엇을 뺄까",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54964",
+          "source": "에듀진",
+          "published": "2026-12-22T11:01:36.911146+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "8ce64ba6eaaf7cad184fb5fb69780a02",
+          "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644472",
+          "source": "베리타스알파",
+          "published": "2026-12-22T11:01:29.075316+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1fb970644d3ec678ed60049dfa5b5c5f",
+          "title": "[입시 톡톡] 정시 대학별 환산점수에 주목해야",
+          "link": "https://n.news.naver.com/mnews/article/082/0001413010?sid=102",
+          "source": "www.busan.com",
+          "published": "2026-12-22T08:33:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -1565,7 +1655,7 @@
           "published": "2026-12-22T01:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "0fbf5fbc7c4fb8f7b9d180c40e4b4c39",
@@ -3071,6 +3161,46 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "2ec7446159fdaa564248a122daa4e9db",
+          "title": "[입시의 정석] 수시 최초 합격 등록 내일까지…주의사항은",
+          "link": "http://news.ebs.co.kr/ebsnews/allView/60803018/N",
+          "source": "news.ebs.co.kr",
+          "published": "2026-12-22T10:20:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "f335f7b4165a0ebd0265694ba85685e6",
+          "title": "[2027수시] '아직 끝 아니다' 상위15개대/의대 차수별 추합 일정.. 고대 ...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644431",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-22T08:04:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "70806f1b729eef56da0a2d6ea931affd",
+          "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waUVHSy1jYTlSd09MaXB0YzdZcGpYM0tCazV0LVpDYVRGbFFCVVRhMUo5LTd2QUdkb2tlSGZwbU5NRm9yUWh0TlhUeGhCRW9WOXZkZndsenMwYWR0WktYdlZHYTZlWFo5d2NDVQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-22T07:37:41+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "8846c83b214ef6d184b2433f02b7f641",
+          "title": "[2027 정시특집] AI부터 반도체까지 첨단교육 강화…배재대, 미래산업 인...",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201097",
+          "source": "www.ggilbo.com",
+          "published": "2026-12-22T04:52:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "85e64adb5f9002ff56bebdb7fe29eb5c",
           "title": "'세계를 이끌 녹색 물결' 건국대 정시 1472명 신입생 선발",
           "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455010",
@@ -3078,7 +3208,7 @@
           "published": "2026-12-22T00:38:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "37d6dc05cfe80fe23d4f676d8dacad9b",
@@ -3088,7 +3218,7 @@
           "published": "2026-12-21T23:43:30+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5a7b7d12e8e50aecfab65c1e7aa43cf8",
