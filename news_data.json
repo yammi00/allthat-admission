@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:54:53.547084+00:00",
+  "updated_at": "2026-12-22T03:12:57.327980+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-21T20:39:55.431248+00:00",
+          "published": "2026-12-22T02:58:07.794020+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -475,7 +475,7 @@
           "title": "2027 정시, 무엇이 달라졌나④…모집군 재편과 학생부 반영 전략",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54943",
           "source": "에듀진",
-          "published": "2026-12-21T20:42:21.807000+00:00",
+          "published": "2026-12-22T03:00:33.501182+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -485,10 +485,30 @@
           "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 4명 '수시 서울의대행' 확인.. 정시 서울의대행 '3명 압축’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644227",
           "source": "베리타스알파",
-          "published": "2026-12-21T20:42:17.947022+00:00",
+          "published": "2026-12-22T03:00:29.629449+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "4c0a875c91828d89a494587e4e02b2d0",
+          "title": "대입 개편 앞두고 신중해진 정시 3장…'모두 상향' 지원 줄었다",
+          "link": "https://www.newspim.com/news/view/20261222000286",
+          "source": "www.newspim.com",
+          "published": "2026-12-22T00:22:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "7ccec5c5c1caad57d1515c6896cae0ab",
+          "title": "좁아진 정시 문…같은 수능 점수라도 대학 따라 희비 갈린다",
+          "link": "https://n.news.naver.com/mnews/article/088/0001047142?sid=102",
+          "source": "www.imaeil.com",
+          "published": "2026-12-21T21:31:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "7bba9617f3290f7ccf7ff22fd0cc5ca1",
@@ -1517,6 +1537,36 @@
       "name": "정시",
       "emoji": "📊",
       "items": [
+        {
+          "id": "651989128e4b01cfb18e28c32c3643f5",
+          "title": "정시 3장, 지난해보다 신중해졌다… 상향 지원 비중 63.7%→59.3%",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54954",
+          "source": "에듀진",
+          "published": "2026-12-22T03:03:07.571848+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "9a7a99c759b19004fa10a73a316b548b",
+          "title": "2027학년도 성균관대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54957",
+          "source": "에듀진",
+          "published": "2026-12-22T03:03:02.385005+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "e991e22cca2d6a64992b3f2cd7740b2f",
+          "title": "[단독] 서울시립대 2027정시 사/과탐 분리변표.. 백분위100% '사탐68.78점...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644371",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-22T01:34:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
         {
           "id": "0fbf5fbc7c4fb8f7b9d180c40e4b4c39",
           "title": "&quot;치열한 자사고 대신 일반고&quot; 대입 개편에 상산고 지원 열기 식었다",
@@ -3021,6 +3071,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "85e64adb5f9002ff56bebdb7fe29eb5c",
+          "title": "'세계를 이끌 녹색 물결' 건국대 정시 1472명 신입생 선발",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455010",
+          "source": "www.businesspost.co.kr",
+          "published": "2026-12-22T00:38:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "37d6dc05cfe80fe23d4f676d8dacad9b",
+          "title": "정시 모의지원서 상향지원 비중 지난해에 비해 줄어…2028년 대입개편 앞두고 부담? - E동아",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04cW9IdGVFTU5iTGp3eENyVV9IMzVONFRReG96M3pGOExCalFtUU5ReGF5V2VuRldTYWh3MkNKTW5Tb2VRanJ5bUp0UXpLcVIyT0dOMDZnTnRDbVpoZEx4NWNaTjA3eVE?oc=5",
+          "source": "E동아",
+          "published": "2026-12-21T23:43:30+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "5a7b7d12e8e50aecfab65c1e7aa43cf8",
           "title": "[2027정시] 서원대, 원서접수 나흘간 오후 8시도 상담 희망 시각으로 선택.. 전화와 채팅 가능 - 한입신문",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQUG1MeDhqUTJEYXg2Z0JjSVlITHp0TVhWLXJKMVRQb2Q3dmJTOFRoMFJyRzFNYzBnRFltQ1ZuNkpWVUdvNDZER3hJcEVJN0VxSTZPN2RhZGluQjdObTU1anhKOTlmdUdaanc?oc=5",
@@ -3058,7 +3128,7 @@
           "published": "2026-12-20T22:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "067ef223f52a35365e7d07fb4b41f89c",
