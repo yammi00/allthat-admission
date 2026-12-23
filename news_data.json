@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:50:42.757087+00:00",
+  "updated_at": "2026-12-23T00:20:17.387974+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,30 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-22T18:35:59.892772+00:00",
+          "published": "2026-12-23T00:05:14.193012+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "d095c85e6c6aaba7454cb591f9118ce3",
+          "title": "[거인의어깨 입시컨설팅] '교차지원'과 환산점수 분석...숫자 뒤 숨겨진...",
+          "link": "https://www.newspim.com/news/view/20261203000559",
+          "source": "www.newspim.com",
+          "published": "2026-12-22T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "eded8574dbde174341fc0be2cff35f7a",
+          "title": "[2027 정시특집] '수학·사탐런'이 가르는 2027 정시…N수 막차 속 '정밀...",
+          "link": "https://www.ajunews.com/view/20261222111046746",
+          "source": "www.ajunews.com",
+          "published": "2026-12-22T21:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "d807949654112be20234ed6eca8b84ae",
@@ -471,6 +491,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "1b9dca0277ef29c74157f8fcf40644f8",
+          "title": "[2027 대입 정시] 성신여대, 정원 내 101명 늘려 721명 선발⋯ 창의융합...",
+          "link": "https://www.asiatime.co.kr/article/20261222500008",
+          "source": "www.asiatime.co.kr",
+          "published": "2026-12-22T23:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d8d17bbe8032e45dda917da8b6cae261",
+          "title": "수시 최초 등록 오늘 마감…1차 추가 합격 발표서 봐야 할 것은",
+          "link": "https://n.news.naver.com/mnews/article/421/0009360299?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-22T21:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "1e8f7f04057b113315e48e19894b0f9d",
           "title": "정시 선발 비중 19.7%로 축소…지원전략 더 중요해졌다",
           "link": "https://n.news.naver.com/mnews/article/018/0006429599?sid=102",
@@ -478,7 +518,7 @@
           "published": "2026-12-22T17:01:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "653dbd0226dedbd61c49a6472a8b1400",
@@ -1582,7 +1622,7 @@
           "title": "정시 3장, 지난해보다 신중해졌다… 상향 지원 비중 63.7%→59.3%",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54954",
           "source": "에듀진",
-          "published": "2026-12-22T18:41:05.672373+00:00",
+          "published": "2026-12-23T00:10:24.815630+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1592,7 +1632,7 @@
           "title": "2027학년도 경희대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54966",
           "source": "에듀진",
-          "published": "2026-12-22T18:40:59.820910+00:00",
+          "published": "2026-12-23T00:10:18.123567+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1602,7 +1642,7 @@
           "title": "[2027 정시] 대학 이름을 지킬까, 전공을 지킬까…“전과가 안 돼도 갈 것인가”",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54958",
           "source": "에듀진",
-          "published": "2026-12-22T18:40:58.485898+00:00",
+          "published": "2026-12-23T00:10:17.183247+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1612,7 +1652,7 @@
           "title": "[2027 정시·공학] 광운대냐 인하대·아주대냐…‘서울에 남을까’보다 먼저 물어야 할 것",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54961",
           "source": "에듀진",
-          "published": "2026-12-22T18:40:54.736625+00:00",
+          "published": "2026-12-23T00:10:13.115458+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1622,7 +1662,7 @@
           "title": "[2027 정시·인문] 국어가 강한 문과생, 수학이 강한 문과생…수도권 원서가 갈리는 지점",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54962",
           "source": "에듀진",
-          "published": "2026-12-22T18:40:53.540752+00:00",
+          "published": "2026-12-23T00:10:11.826503+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1632,20 +1672,50 @@
           "title": "[2027 정시] 대학은 여덟 곳인데 원서는 세 장…가·나·다군에서 무엇을 뺄까",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54964",
           "source": "에듀진",
-          "published": "2026-12-22T18:40:51.105505+00:00",
+          "published": "2026-12-23T00:10:09.712383+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "4642a67fbf1b1ec6b78e965a7bc371fe",
+          "title": "[2027 정시] 가천대, 내 성적표에선 몇 번째 카드인가…단국대·서울과기대·명지대와 비교",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54973",
+          "source": "에듀진",
+          "published": "2026-12-23T00:10:04.608642+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "8ce64ba6eaaf7cad184fb5fb69780a02",
           "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644472",
           "source": "베리타스알파",
-          "published": "2026-12-22T18:40:45.222160+00:00",
+          "published": "2026-12-23T00:10:03.413817+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "8a690ceaa69dbdf838c3295c7980dc1c",
+          "title": "가톨릭대, 2027학년도 정시모집 수능 반영 비율 변경, 전공자율선택제 ...",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507601",
+          "source": "www.enewstoday.co.kr",
+          "published": "2026-12-22T23:05:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "40c05922d5d13f89c85cb8a08d4f9801",
+          "title": "[2027 정시특집] 숙명여대, 정시 1056명 선발…무전공 332명·가군 확대",
+          "link": "https://www.ajunews.com/view/20261222112039779",
+          "source": "www.ajunews.com",
+          "published": "2026-12-22T21:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "1fb970644d3ec678ed60049dfa5b5c5f",
@@ -3178,7 +3248,7 @@
           "published": "2026-12-22T18:22:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2ec7446159fdaa564248a122daa4e9db",
@@ -4192,7 +4262,7 @@
           "title": "서울 외고·자사고·국제고 지원율 동반 하락…달라지는 고교 선택 - 교육언론[창]",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sWmgxNk9xRHY4SDhWUUdBNWNLZmRhRFRzNWl6NlBsQUZtOGdhdjB3c1BUd0R3SHA2SkRFWVhLc0R1YnJLUUxEZk05b241TFBBeGlPWUVySG5wcHpUd2tVa2NtSVpUNnU1cHhuQdIBcEFVX3lxTE9FZUQyNEZjMlMxY004OFVmbkhaZmlqcDBoZlpzU1VWRDFkeDVHNFN3TXdBODBIa3BjRGZOZWlOOHlnYXRKMEhpUjhfSndPVGsycWJBVGtPSFNDOGJjelc5QUJRYVpwcy1YUHJzaWc1RC0?oc=5",
           "source": "교육언론[창]",
-          "published": "2026-12-08T07:43:25+00:00",
+          "published": "2026-12-08T08:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
