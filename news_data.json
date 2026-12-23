@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:23:51.720733+00:00",
+  "updated_at": "2026-12-23T17:13:21.390229+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-23T08:08:46.046224+00:00",
+          "published": "2026-12-23T16:58:08.701019+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -31,7 +31,7 @@
           "published": "2026-12-23T07:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d095c85e6c6aaba7454cb591f9118ce3",
@@ -501,6 +501,16 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "70c72e1528c19d2bd7186bca7a84b262",
+          "title": "[단독][2027수시] 가뜩이나 촉박한 추합에 제동 건 대교협.. 고대 연대 1차 추합 24일 0시로 연기",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644812",
+          "source": "베리타스알파",
+          "published": "2026-12-23T17:00:33.338036+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "61c8eb6161cf5a659a1fd6df3eba8a64",
           "title": "[2027정시] '역대급 불안 보험심리' 이공특 경쟁률 얼마나 오르나.. '마지...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644733",
@@ -508,7 +518,7 @@
           "published": "2026-12-23T07:56:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f3b2361ceb13d787be863dc8e5f3ace2",
@@ -518,7 +528,7 @@
           "published": "2026-12-23T07:33:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "788f5e2daf1ba98de578e3d8484b96de",
@@ -528,7 +538,7 @@
           "published": "2026-12-23T05:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "90c29474705b0d75ddc377d27d1ddc41",
@@ -538,7 +548,7 @@
           "published": "2026-12-23T04:36:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1ee55f51687d054caf87bae99d4fd954",
@@ -548,7 +558,7 @@
           "published": "2026-12-23T04:34:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "38169301943703379c0bdb5c1628d4e9",
@@ -558,7 +568,7 @@
           "published": "2026-12-23T04:06:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "baa7a6add4923e533c9a2cf4ed8d184b",
@@ -568,7 +578,7 @@
           "published": "2026-12-23T04:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e0af75f2052156974b2040244ff5e0ad",
@@ -578,7 +588,7 @@
           "published": "2026-12-23T02:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "50a204e6b9dc2e8664ef934a54591a20",
@@ -588,7 +598,7 @@
           "published": "2026-12-23T02:28:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6be84ab17aaf951a72ca1e48a4ee39c1",
@@ -598,7 +608,7 @@
           "published": "2026-12-22T23:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "bdaa73f0314d22b80d04ed4342afc8df",
@@ -608,7 +618,7 @@
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d8d17bbe8032e45dda917da8b6cae261",
@@ -1732,7 +1742,7 @@
           "title": "[2027 정시·인문] 국어가 강한 문과생, 수학이 강한 문과생…수도권 원서가 갈리는 지점",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54962",
           "source": "에듀진",
-          "published": "2026-12-23T08:14:02.546689+00:00",
+          "published": "2026-12-23T17:03:25.252274+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1742,7 +1752,7 @@
           "title": "[2027 정시] 대학은 여덟 곳인데 원서는 세 장…가·나·다군에서 무엇을 뺄까",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54964",
           "source": "에듀진",
-          "published": "2026-12-23T08:13:58.993705+00:00",
+          "published": "2026-12-23T17:03:22.093145+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1752,7 +1762,7 @@
           "title": "[2027 정시] 가천대, 내 성적표에선 몇 번째 카드인가…단국대·서울과기대·명지대와 비교",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54973",
           "source": "에듀진",
-          "published": "2026-12-23T08:13:53.094755+00:00",
+          "published": "2026-12-23T17:03:16.528460+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1762,20 +1772,20 @@
           "title": "[2027 정시] 원서접수 1월 4~7일…결제 전에 반드시 확인할 5가지",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54979",
           "source": "에듀진",
-          "published": "2026-12-23T08:13:46.365509+00:00",
+          "published": "2026-12-23T17:03:08.959304+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1b64cd2737e48040d237492b72d543c8",
           "title": "[고1·2 겨울방학] 선배들의 정시를 보되, 선배들의 합격선을 내 목표로 삼지 마라",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54980",
           "source": "에듀진",
-          "published": "2026-12-23T08:13:45.013015+00:00",
+          "published": "2026-12-23T17:03:07.272989+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b6e9ffbd357de26aa82d30d9c1bba3f3",
@@ -1785,7 +1795,7 @@
           "published": "2026-12-23T05:36:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8e38c492c1fbf0594e9142a94a996029",
@@ -1795,7 +1805,7 @@
           "published": "2026-12-23T05:04:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "9cdf94cfedfdf5d6a4c56458fa604187",
@@ -1805,7 +1815,7 @@
           "published": "2026-12-23T04:23:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "651989128e4b01cfb18e28c32c3643f5",
@@ -3408,7 +3418,7 @@
           "published": "2026-12-23T06:40:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e55f45d650483f29e97b452218aa1e69",
@@ -3418,7 +3428,7 @@
           "published": "2026-12-23T05:27:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "124ba5f2248c0b64cd712be0993d3878",
@@ -3428,7 +3438,7 @@
           "published": "2026-12-23T04:55:21+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b0b8550a6ac9a296db2a536ecf4d7507",
@@ -3438,12 +3448,22 @@
           "published": "2026-12-23T03:20:00+00:00",
           "type": "news",
           "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "82f49fed021cdc88efa206f58f09299a",
+          "title": "[2027 정시]현 수능 체제 마지막 정시…과목별 유불리 따져야 - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nelRTNXBQdkF3WklLQm1FeUp0TnpRUmNwa1l3d25MQ251bzIwSlFMczFGYTM2bUIxWW1JWmY3VExFU2todi1VdFgzYXVvSFNpZVhVZnBHOV96bGNqV2hRWg?oc=5",
+          "source": "아시아경제",
+          "published": "2026-12-23T02:30:00+00:00",
+          "type": "news",
+          "grade": "all",
           "is_new": true
         },
         {
-          "id": "df2a193b31eef7c5458c5ae2a0ee39c7",
-          "title": "[2027 정시]서울시립대, 전체 모집인원의 46.1% 선발…가군 224명·나군 6...",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860208?sid=102",
+          "id": "5a5015bfe2c3a901dceeef811435fc41",
+          "title": "[2027 정시]인하대, 1320명 선발…장학금 확대·학사 개편 주목",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860204?sid=102",
           "source": "view.asiae.co.kr",
           "published": "2026-12-23T02:30:00+00:00",
           "type": "news",
@@ -4333,6 +4353,16 @@
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644022",
           "source": "www.veritas-a.com",
           "published": "2026-12-18T08:32:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "da89b93200e09ae63d351b7dda4644ee",
+          "title": "[단독] 2027서울대 수시 일반고 51.8% '6년 만에 최고'..'영재학교 과고...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643879",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-17T09:06:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
