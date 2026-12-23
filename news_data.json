@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:13:21.390229+00:00",
+  "updated_at": "2026-12-23T22:43:18.604876+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-23T16:58:08.701019+00:00",
+          "published": "2026-12-23T22:28:13.995048+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -505,7 +505,17 @@
           "title": "[단독][2027수시] 가뜩이나 촉박한 추합에 제동 건 대교협.. 고대 연대 1차 추합 24일 0시로 연기",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644812",
           "source": "베리타스알파",
-          "published": "2026-12-23T17:00:33.338036+00:00",
+          "published": "2026-12-23T22:30:38.438596+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "925378260dd41bf5fc81fb3508145cee",
+          "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017297?sid=102",
+          "source": "www.chosun.com",
+          "published": "2026-12-23T20:01:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -601,24 +611,14 @@
           "is_new": false
         },
         {
-          "id": "6be84ab17aaf951a72ca1e48a4ee39c1",
-          "title": "[2027 정시특집] 창학 90주년 성신여대, '융합AI반도체공학과' 신설로 첨...",
-          "link": "http://www.popcornnews.net/news/articleView.html?idxno=144028",
-          "source": "www.popcornnews.net",
-          "published": "2026-12-22T23:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "bdaa73f0314d22b80d04ed4342afc8df",
-          "title": "[2027 대입 정시] 한국외대, 송도캠퍼스 첫 신입생 모집⋯ 바이오·비즈...",
-          "link": "https://www.asiatime.co.kr/article/20261218500257",
+          "id": "1b9dca0277ef29c74157f8fcf40644f8",
+          "title": "[2027 대입 정시] 성신여대, 정원 내 101명 늘려 721명 선발⋯ 창의융합...",
+          "link": "https://www.asiatime.co.kr/article/20261222500008",
           "source": "www.asiatime.co.kr",
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "d8d17bbe8032e45dda917da8b6cae261",
@@ -1742,7 +1742,7 @@
           "title": "[2027 정시·인문] 국어가 강한 문과생, 수학이 강한 문과생…수도권 원서가 갈리는 지점",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54962",
           "source": "에듀진",
-          "published": "2026-12-23T17:03:25.252274+00:00",
+          "published": "2026-12-23T22:33:28.513479+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1752,7 +1752,7 @@
           "title": "[2027 정시] 대학은 여덟 곳인데 원서는 세 장…가·나·다군에서 무엇을 뺄까",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54964",
           "source": "에듀진",
-          "published": "2026-12-23T17:03:22.093145+00:00",
+          "published": "2026-12-23T22:33:25.791683+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1762,7 +1762,7 @@
           "title": "[2027 정시] 가천대, 내 성적표에선 몇 번째 카드인가…단국대·서울과기대·명지대와 비교",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54973",
           "source": "에듀진",
-          "published": "2026-12-23T17:03:16.528460+00:00",
+          "published": "2026-12-23T22:33:19.942718+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1772,7 +1772,7 @@
           "title": "[2027 정시] 원서접수 1월 4~7일…결제 전에 반드시 확인할 5가지",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54979",
           "source": "에듀진",
-          "published": "2026-12-23T17:03:08.959304+00:00",
+          "published": "2026-12-23T22:33:12.398615+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1782,7 +1782,7 @@
           "title": "[고1·2 겨울방학] 선배들의 정시를 보되, 선배들의 합격선을 내 목표로 삼지 마라",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54980",
           "source": "에듀진",
-          "published": "2026-12-23T17:03:07.272989+00:00",
+          "published": "2026-12-23T22:33:11.137825+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3458,12 +3458,12 @@
           "published": "2026-12-23T02:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "5a5015bfe2c3a901dceeef811435fc41",
-          "title": "[2027 정시]인하대, 1320명 선발…장학금 확대·학사 개편 주목",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860204?sid=102",
+          "id": "df2a193b31eef7c5458c5ae2a0ee39c7",
+          "title": "[2027 정시]서울시립대, 전체 모집인원의 46.1% 선발…가군 224명·나군 6...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860208?sid=102",
           "source": "view.asiae.co.kr",
           "published": "2026-12-23T02:30:00+00:00",
           "type": "news",
