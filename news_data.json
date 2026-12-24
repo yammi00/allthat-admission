@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:11:56.729123+00:00",
+  "updated_at": "2026-12-24T19:59:00.811115+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-24T13:01:25.339767+00:00",
+          "published": "2026-12-24T19:44:16.254924+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -49,6 +49,16 @@
           "link": "https://www.ajunews.com/view/20261222111046746",
           "source": "www.ajunews.com",
           "published": "2026-12-22T21:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "6ebd43c22bf0649d7c0bd34dd1c41945",
+          "title": "EBS \"2027 수능 수학, 작년과 9월 모평 사이 난도\" - https://www.2news.co.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ialE1Znoyc1B1eUFKY09pUEo4THEzUUgycnZ2clo2QmNZRklic3MxQmtJZEp3dlZuUmtwMnhFNFRBTjRXa2lXWERhNXg1UHZxelduUmlQU3hvNlFxbVdJS1RVSlBNUHBH?oc=5",
+          "source": "https://www.2news.co.kr/",
+          "published": "2026-12-21T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -505,10 +515,10 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-24T13:03:52.772183+00:00",
+          "published": "2026-12-24T19:46:42.769665+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "812403c866194c090e98652972045d9c",
@@ -518,7 +528,7 @@
           "published": "2026-12-24T12:16:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f3e34e43bb2bc460131847c3db0540c5",
@@ -528,7 +538,7 @@
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3811b4d0c9edab51472b2794c1d662de",
@@ -538,7 +548,7 @@
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ea0d0d1f7dbd144100aaf88b619b48e5",
@@ -548,7 +558,7 @@
           "published": "2026-12-24T07:52:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "24c41cc4a605bf106a1400b031f2475a",
@@ -558,7 +568,7 @@
           "published": "2026-12-24T06:48:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b30273d987f13ab833dc697146a75d3d",
@@ -568,7 +578,7 @@
           "published": "2026-12-24T06:40:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "925378260dd41bf5fc81fb3508145cee",
@@ -681,9 +691,9 @@
           "is_new": false
         },
         {
-          "id": "6a5306c47604fe1a01d25e6f2eabf913",
-          "title": "[2027 대입 정시] 경희대, 국제학과 가군 이동·환경조경디자인학과 수...",
-          "link": "https://www.asiatime.co.kr/article/20261218500197",
+          "id": "1b9dca0277ef29c74157f8fcf40644f8",
+          "title": "[2027 대입 정시] 성신여대, 정원 내 101명 늘려 721명 선발⋯ 창의융합...",
+          "link": "https://www.asiatime.co.kr/article/20261222500008",
           "source": "www.asiatime.co.kr",
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
@@ -1511,6 +1521,16 @@
           "is_new": false
         },
         {
+          "id": "af4df0a28e33a34c4a12d6ade21ca80e",
+          "title": "[2027 정시] 성균관대 국·수 90% vs 중앙대 출결 10%... 2027 특성화고 정시, 대학별 '반영 셈법' 갈렸다 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VjBhZWFuNlhTUGdaZlFDaTdGem95b21iTmNWN2ZlT05JWE5tNTREdEJIa19OcWk0X29VcEp1R0FYWXFBYkx2Uy0xTnJyY0lTekMxb2tkWTNHbmRCSkpNRl94b0lLQQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-06T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "c4086904af66853e2196b25245746b42",
           "title": "[단독][2027정시] '약자배려' 상위15개대 기회균형 전년입결 공개 '겨우...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=641095",
@@ -1526,16 +1546,6 @@
           "link": "https://n.news.naver.com/mnews/article/009/0005773868?sid=102",
           "source": "www.mk.co.kr",
           "published": "2026-12-06T04:14:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "af4df0a28e33a34c4a12d6ade21ca80e",
-          "title": "[2027 정시] 성균관대 국·수 90% vs 중앙대 출결 10%... 2027 특성화고 정시, 대학별 '반영 셈법' 갈렸다 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VjBhZWFuNlhTUGdaZlFDaTdGem95b21iTmNWN2ZlT05JWE5tNTREdEJIa19OcWk0X29VcEp1R0FYWXFBYkx2Uy0xTnJyY0lTekMxb2tkWTNHbmRCSkpNRl94b0lLQQ?oc=5",
-          "source": "교육을 비추다",
-          "published": "2026-12-05T22:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1812,7 +1822,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-24T13:04:20.707042+00:00",
+          "published": "2026-12-24T19:49:20.851529+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1822,7 +1832,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-24T13:04:18.001079+00:00",
+          "published": "2026-12-24T19:49:18.311884+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1832,10 +1842,10 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-24T13:04:08.111206+00:00",
+          "published": "2026-12-24T19:49:08.789240+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a28f9df6699053b1af1131a2e754642a",
@@ -1845,7 +1855,7 @@
           "published": "2026-12-24T07:28:38+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "765a74fc1f778265522aae5d38cb49ad",
@@ -1855,7 +1865,7 @@
           "published": "2026-12-24T06:20:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "63e13cd763408ba0b66891603ec860bb",
@@ -1865,7 +1875,7 @@
           "published": "2026-12-24T06:04:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "03d0f826a2f0db1807b68cfbcdbc50f6",
@@ -1875,7 +1885,7 @@
           "published": "2026-12-24T05:25:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "40d1c51806145797a98fe8b4a932261b",
@@ -3548,7 +3558,7 @@
           "published": "2026-12-24T08:25:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "f42d7848882cf992e2e4877d33a1f291",
@@ -3558,7 +3568,7 @@
           "published": "2026-12-24T06:20:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "82b46d21e47002482605f9324e5f551a",
@@ -3701,31 +3711,21 @@
           "is_new": false
         },
         {
-          "id": "37d6dc05cfe80fe23d4f676d8dacad9b",
-          "title": "정시 모의지원서 상향지원 비중 지난해에 비해 줄어…2028년 대입개편 앞두고 부담? - E동아",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04cW9IdGVFTU5iTGp3eENyVV9IMzVONFRReG96M3pGOExCalFtUU5ReGF5V2VuRldTYWh3MkNKTW5Tb2VRanJ5bUp0UXpLcVIyT0dOMDZnTnRDbVpoZEx4NWNaTjA3eVE?oc=5",
-          "source": "E동아",
-          "published": "2026-12-21T23:43:30+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "5a7b7d12e8e50aecfab65c1e7aa43cf8",
-          "title": "[2027정시] 서원대, 원서접수 나흘간 오후 8시도 상담 희망 시각으로 선택.. 전화와 채팅 가능 - 한입신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQUG1MeDhqUTJEYXg2Z0JjSVlITHp0TVhWLXJKMVRQb2Q3dmJTOFRoMFJyRzFNYzBnRFltQ1ZuNkpWVUdvNDZER3hJcEVJN0VxSTZPN2RhZGluQjdObTU1anhKOTlmdUdaanc?oc=5",
-          "source": "한입신문",
-          "published": "2026-12-21T04:28:19+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
           "id": "fcd6b8f7a352158262abde79a7f155c8",
           "title": "남양주시, 정시 수험생 119명 맞춤형 1대1 입시 전략 지원",
           "link": "https://www.eroun.net/news/articleView.html?idxno=99828",
           "source": "www.eroun.net",
           "published": "2026-12-21T04:10:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "5d4eb6a2aaa4fb91b81697ec7ab0d608",
+          "title": "[2027정시] 원서접수 전 반드시 확인해야 할 7가지.. '수시 등록 포기해도 정시 지원 불가' - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9idmpKRVRBbVM5MjlVUFppbjd2SjBjNE13UnNUR0hrN0w4enlmSFRKdXZud3RKQlJ4XzhqSDJqcFZQNGNuZkt3Qnh6WHZGaTQ3Y0ZJVWFVUDdxTDFXQS1kNFF0MnVxaXRtVWI5UQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-21T01:46:04+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
