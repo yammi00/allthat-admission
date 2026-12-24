@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:43:18.604876+00:00",
+  "updated_at": "2026-12-24T04:41:52.297326+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-23T22:28:13.995048+00:00",
+          "published": "2026-12-24T04:27:01.597137+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -501,16 +501,6 @@
       "emoji": "🎓",
       "items": [
         {
-          "id": "70c72e1528c19d2bd7186bca7a84b262",
-          "title": "[단독][2027수시] 가뜩이나 촉박한 추합에 제동 건 대교협.. 고대 연대 1차 추합 24일 0시로 연기",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644812",
-          "source": "베리타스알파",
-          "published": "2026-12-23T22:30:38.438596+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "925378260dd41bf5fc81fb3508145cee",
           "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
           "link": "https://n.news.naver.com/mnews/article/023/0004017297?sid=102",
@@ -518,7 +508,17 @@
           "published": "2026-12-23T20:01:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
+        },
+        {
+          "id": "70c72e1528c19d2bd7186bca7a84b262",
+          "title": "[단독][2027수시] 가뜩이나 촉박한 추합에 제동 건 대교협.. 고대 연대 1...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644812",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-23T13:20:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
         },
         {
           "id": "61c8eb6161cf5a659a1fd6df3eba8a64",
@@ -611,14 +611,24 @@
           "is_new": false
         },
         {
-          "id": "1b9dca0277ef29c74157f8fcf40644f8",
-          "title": "[2027 대입 정시] 성신여대, 정원 내 101명 늘려 721명 선발⋯ 창의융합...",
-          "link": "https://www.asiatime.co.kr/article/20261222500008",
+          "id": "6be84ab17aaf951a72ca1e48a4ee39c1",
+          "title": "[2027 정시특집] 창학 90주년 성신여대, '융합AI반도체공학과' 신설로 첨...",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=144028",
+          "source": "www.popcornnews.net",
+          "published": "2026-12-22T23:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "bdaa73f0314d22b80d04ed4342afc8df",
+          "title": "[2027 대입 정시] 한국외대, 송도캠퍼스 첫 신입생 모집⋯ 바이오·비즈...",
+          "link": "https://www.asiatime.co.kr/article/20261218500257",
           "source": "www.asiatime.co.kr",
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d8d17bbe8032e45dda917da8b6cae261",
@@ -1738,6 +1748,56 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "40d1c51806145797a98fe8b4a932261b",
+          "title": "[2027 정시] 원서접수 1월 4~7일…결제 전에 반드시 확인할 5가지",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54979",
+          "source": "에듀진",
+          "published": "2026-12-24T04:32:02.373147+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "1b64cd2737e48040d237492b72d543c8",
+          "title": "[고1·2 겨울방학] 선배들의 정시를 보되, 선배들의 합격선을 내 목표로 삼지 마라",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54980",
+          "source": "에듀진",
+          "published": "2026-12-24T04:32:00.891421+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "7733cde6a6d8de36e5f90aeb38a4d721",
+          "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
+          "source": "에듀진",
+          "published": "2026-12-24T04:31:55.295710+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "e26542541d57d26042409533d75873f3",
+          "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
+          "source": "에듀진",
+          "published": "2026-12-24T04:31:52.541613+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f668773e4b12e204499042384a37c66d",
+          "title": "2027학년도 단국대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54999",
+          "source": "에듀진",
+          "published": "2026-12-24T04:31:51.470218+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "ce8b43aae79e801876d19687b9337b7a",
           "title": "[2027 정시·인문] 국어가 강한 문과생, 수학이 강한 문과생…수도권 원서가 갈리는 지점",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54962",
@@ -1753,36 +1813,6 @@
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54964",
           "source": "에듀진",
           "published": "2026-12-23T22:33:25.791683+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "4642a67fbf1b1ec6b78e965a7bc371fe",
-          "title": "[2027 정시] 가천대, 내 성적표에선 몇 번째 카드인가…단국대·서울과기대·명지대와 비교",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54973",
-          "source": "에듀진",
-          "published": "2026-12-23T22:33:19.942718+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "40d1c51806145797a98fe8b4a932261b",
-          "title": "[2027 정시] 원서접수 1월 4~7일…결제 전에 반드시 확인할 5가지",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54979",
-          "source": "에듀진",
-          "published": "2026-12-23T22:33:12.398615+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "1b64cd2737e48040d237492b72d543c8",
-          "title": "[고1·2 겨울방학] 선배들의 정시를 보되, 선배들의 합격선을 내 목표로 삼지 마라",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54980",
-          "source": "에듀진",
-          "published": "2026-12-23T22:33:11.137825+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3411,6 +3441,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "82b46d21e47002482605f9324e5f551a",
+          "title": "[2027 정시] 한국외대, 1462명 모집… 수능 선택과목 제한 없애",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480091.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-24T03:44:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "aec2bd4baa7dff7cbb164884a5e5313f",
+          "title": "[2027 정시] 경희대, 인문계열 국어·자연계열 수학 비중 40%… 2427명 선...",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480058.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-24T01:48:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "c70e2ecdbfbd546d4a6bc71c5f6c823b",
           "title": "자유전공학부, 인문·자연계열 나눠 모집…일반전형 인문·자연계열은 ...",
           "link": "https://n.news.naver.com/mnews/article/469/0000973230?sid=102",
@@ -3468,7 +3518,7 @@
           "published": "2026-12-23T02:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b77ef570f878c67a4057bdebf2be0d06",
@@ -4359,7 +4409,7 @@
         },
         {
           "id": "da89b93200e09ae63d351b7dda4644ee",
-          "title": "[단독] 2027서울대 수시 일반고 51.8% '6년 만에 최고'..'영재학교 과고...",
+          "title": "[단독] 2027서울대 수시 일반고 51.8% '6년 만에 최고'.. 영재학교 과고...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643879",
           "source": "www.veritas-a.com",
           "published": "2026-12-17T09:06:00+00:00",
