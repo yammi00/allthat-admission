@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:41:52.297326+00:00",
+  "updated_at": "2026-12-24T13:11:56.729123+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-24T04:27:01.597137+00:00",
+          "published": "2026-12-24T13:01:25.339767+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -501,6 +501,76 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "5a34fd62d1beb29e0e147e79a3785d93",
+          "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
+          "source": "에듀진",
+          "published": "2026-12-24T13:03:52.772183+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "812403c866194c090e98652972045d9c",
+          "title": "[단독] 2027정시지원 '가늠자' 전국 39개 의대 지난해 정시 충원율 131.26...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=643700",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T12:16:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "f3e34e43bb2bc460131847c3db0540c5",
+          "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-24T08:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "3811b4d0c9edab51472b2794c1d662de",
+          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=328589",
+          "source": "www.ppss.kr",
+          "published": "2026-12-24T08:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ea0d0d1f7dbd144100aaf88b619b48e5",
+          "title": "서울대 2028반도체 계약학과 40명 신설 추진.. 융합AI 이어 '자연계 최상...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644953",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T07:52:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "24c41cc4a605bf106a1400b031f2475a",
+          "title": "[2027정시특집] 한국에너지공대 10명(10%) '동일'.. AI 열풍 '수혜' 에너...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=639140",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T06:48:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "b30273d987f13ab833dc697146a75d3d",
+          "title": "서연고 수시 최초합격자 2540명 등록포기…최근 6년 새 최대 규모",
+          "link": "https://www.ajunews.com/view/20261224153519472",
+          "source": "www.ajunews.com",
+          "published": "2026-12-24T06:40:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "925378260dd41bf5fc81fb3508145cee",
           "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
           "link": "https://n.news.naver.com/mnews/article/023/0004017297?sid=102",
@@ -611,19 +681,9 @@
           "is_new": false
         },
         {
-          "id": "6be84ab17aaf951a72ca1e48a4ee39c1",
-          "title": "[2027 정시특집] 창학 90주년 성신여대, '융합AI반도체공학과' 신설로 첨...",
-          "link": "http://www.popcornnews.net/news/articleView.html?idxno=144028",
-          "source": "www.popcornnews.net",
-          "published": "2026-12-22T23:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "bdaa73f0314d22b80d04ed4342afc8df",
-          "title": "[2027 대입 정시] 한국외대, 송도캠퍼스 첫 신입생 모집⋯ 바이오·비즈...",
-          "link": "https://www.asiatime.co.kr/article/20261218500257",
+          "id": "6a5306c47604fe1a01d25e6f2eabf913",
+          "title": "[2027 대입 정시] 경희대, 국제학과 가군 이동·환경조경디자인학과 수...",
+          "link": "https://www.asiatime.co.kr/article/20261218500197",
           "source": "www.asiatime.co.kr",
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
@@ -1748,6 +1808,76 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "7733cde6a6d8de36e5f90aeb38a4d721",
+          "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
+          "source": "에듀진",
+          "published": "2026-12-24T13:04:20.707042+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "e26542541d57d26042409533d75873f3",
+          "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
+          "source": "에듀진",
+          "published": "2026-12-24T13:04:18.001079+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "3dd4049ad87d33ec151b178fd489cb0f",
+          "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
+          "source": "에듀진",
+          "published": "2026-12-24T13:04:08.111206+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "a28f9df6699053b1af1131a2e754642a",
+          "title": "[2027정시] 막판 지원전략② 나군 컴공, 국수 합 같아도 순위 바뀐다.. 서강대는 표준점수 성균관대는 백분위 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5NnpZWjZQTjREYnY3dElybEtWRHp0UUNkdERuVHREZGljMk1VOTFQMXNmZVBIT2dva2M2VzdkVEVZTk9VYXFkdFZfakVGYzl4WWZyYXhrRTZGXzJweVc5Ml8ydG9kUk9JTFE?oc=5",
+          "source": "한입신문",
+          "published": "2026-12-24T07:28:38+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "765a74fc1f778265522aae5d38cb49ad",
+          "title": "[2027정시특집] 한국뉴욕주립대 연간 365명 모집.. 스토니브룩대 '수능우...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=638246",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T06:20:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "63e13cd763408ba0b66891603ec860bb",
+          "title": "의대 일반전형 '재학생' 약진…지역의사전형은 '졸업생' 집중",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860838?sid=102",
+          "source": "view.asiae.co.kr",
+          "published": "2026-12-24T06:04:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "03d0f826a2f0db1807b68cfbcdbc50f6",
+          "title": "사탐 만점자 12점 차이, 정시에선 1.8점…대학별 가산점이 변수",
+          "link": "https://www.newspim.com/news/view/20261224000704",
+          "source": "www.newspim.com",
+          "published": "2026-12-24T05:25:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "40d1c51806145797a98fe8b4a932261b",
           "title": "[2027 정시] 원서접수 1월 4~7일…결제 전에 반드시 확인할 5가지",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54979",
@@ -1766,36 +1896,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "7733cde6a6d8de36e5f90aeb38a4d721",
-          "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
-          "source": "에듀진",
-          "published": "2026-12-24T04:31:55.295710+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
-        },
-        {
-          "id": "e26542541d57d26042409533d75873f3",
-          "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
-          "source": "에듀진",
-          "published": "2026-12-24T04:31:52.541613+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
-        },
-        {
-          "id": "f668773e4b12e204499042384a37c66d",
-          "title": "2027학년도 단국대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54999",
-          "source": "에듀진",
-          "published": "2026-12-24T04:31:51.470218+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
         },
         {
           "id": "ce8b43aae79e801876d19687b9337b7a",
@@ -3441,6 +3541,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "a69c037139c2f272e18c8bc3d1f217c7",
+          "title": "[2027수시] ‘아직 끝 아니다’ 상위15개대/의대 차수별 추합 일정.. 고대 연대 서강대 숙대 23일 1차 발표 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRmNtR1ZBSEMzWV9iblM3VnNNb0RHM2xCRzUzc21mLU00c3FtLTUxUk5LUVIzaEVYbHFibzdtb3RYOVl3cDdzNXhZTnNXT1JvSnFiV3dwM0pFWFlFMUpBdXNQNnpmeUtGcDlPbQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-24T08:25:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "f42d7848882cf992e2e4877d33a1f291",
+          "title": "[2027정시특집] 태재대 3월모집 80명.. '수능 대신 토론/면접 중심 선발...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=640349",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T06:20:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "82b46d21e47002482605f9324e5f551a",
           "title": "[2027 정시] 한국외대, 1462명 모집… 수능 선택과목 제한 없애",
           "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480091.html",
@@ -3448,7 +3568,7 @@
           "published": "2026-12-24T03:44:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "aec2bd4baa7dff7cbb164884a5e5313f",
@@ -3458,7 +3578,7 @@
           "published": "2026-12-24T01:48:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c70e2ecdbfbd546d4a6bc71c5f6c823b",
