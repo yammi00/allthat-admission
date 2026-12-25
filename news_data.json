@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:59:00.811115+00:00",
+  "updated_at": "2026-12-25T00:06:37.870590+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-24T19:44:16.254924+00:00",
+          "published": "2026-12-24T23:51:34.897975+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -515,10 +515,20 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-24T19:46:42.769665+00:00",
+          "published": "2026-12-24T23:53:59.665154+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "de276a70c955da62e50df388460cc8fd",
+          "title": "대입 개편 앞두고 안정 지원 '쏠림'…정시 합격선 변수 되나",
+          "link": "https://www.newspim.com/news/view/20261224000643",
+          "source": "www.newspim.com",
+          "published": "2026-12-24T21:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "812403c866194c090e98652972045d9c",
@@ -691,9 +701,19 @@
           "is_new": false
         },
         {
-          "id": "1b9dca0277ef29c74157f8fcf40644f8",
-          "title": "[2027 대입 정시] 성신여대, 정원 내 101명 늘려 721명 선발⋯ 창의융합...",
-          "link": "https://www.asiatime.co.kr/article/20261222500008",
+          "id": "6be84ab17aaf951a72ca1e48a4ee39c1",
+          "title": "[2027 정시특집] 창학 90주년 성신여대, '융합AI반도체공학과' 신설로 첨...",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=144028",
+          "source": "www.popcornnews.net",
+          "published": "2026-12-22T23:30:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "bdaa73f0314d22b80d04ed4342afc8df",
+          "title": "[2027 대입 정시] 한국외대, 송도캠퍼스 첫 신입생 모집⋯ 바이오·비즈...",
+          "link": "https://www.asiatime.co.kr/article/20261218500257",
           "source": "www.asiatime.co.kr",
           "published": "2026-12-22T23:02:00+00:00",
           "type": "news",
@@ -1822,7 +1842,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-24T19:49:20.851529+00:00",
+          "published": "2026-12-24T23:56:43.816698+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1832,7 +1852,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-24T19:49:18.311884+00:00",
+          "published": "2026-12-24T23:56:41.009441+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1842,7 +1862,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-24T19:49:08.789240+00:00",
+          "published": "2026-12-24T23:56:30.308247+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3550,6 +3570,16 @@
       "name": "입시 일정",
       "emoji": "📅",
       "items": [
+        {
+          "id": "d57d89bd2d6b0d8434982f58f6e2dbdd",
+          "title": "[추민규의 입시돋보기] 예비고 3, 겨울방학 3대 원칙 학습법",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480027.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-25T00:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "a69c037139c2f272e18c8bc3d1f217c7",
           "title": "[2027수시] ‘아직 끝 아니다’ 상위15개대/의대 차수별 추합 일정.. 고대 연대 서강대 숙대 23일 1차 발표 - 베리타스알파",
