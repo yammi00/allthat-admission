@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:09:27.799281+00:00",
+  "updated_at": "2026-12-25T19:45:53.763383+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-25T12:54:27.643198+00:00",
+          "published": "2026-12-25T19:30:46.450328+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -31,7 +31,7 @@
           "published": "2026-12-25T07:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "86fe69ba28713e3a464e900c57d6562e",
@@ -525,7 +525,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-25T12:56:51.612778+00:00",
+          "published": "2026-12-25T19:33:10.864931+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,7 +535,7 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-25T12:56:50.412315+00:00",
+          "published": "2026-12-25T19:33:09.777874+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -548,7 +548,7 @@
           "published": "2026-12-25T10:08:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "da29c78d301efe88dfe474b09480ab32",
@@ -1892,7 +1892,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-25T12:59:32.590430+00:00",
+          "published": "2026-12-25T19:35:57.482378+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1902,7 +1902,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-25T12:59:30.692665+00:00",
+          "published": "2026-12-25T19:35:54.507209+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1912,7 +1912,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-25T12:59:22.582939+00:00",
+          "published": "2026-12-25T19:35:41.933278+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1922,7 +1922,7 @@
           "title": "2027 중하위권 정시컨설팅 | 수능 3·4·5등급, 대학을 높이려면 원서 3장을 어떻게 써야 할까? - 네이버 프리미엄콘텐츠",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnN5SlVmTDdxUFktQ3REeDdLcjF3U0xST0k0MFJPdUlVV0FiM2N6U3dVZklPcHdQWDVxNVhfZEl5R2xpTlhPQmI5bXpEVlBHaDM4bzRlY3dxbXR4bG1BdzZZcjZDNTNjU01xbzZmSFBwbm5XN29iREF0VXlDSnZHZ2psNjFuN3NPdTRJ?oc=5",
           "source": "네이버 프리미엄콘텐츠",
-          "published": "2026-12-25T03:24:01+00:00",
+          "published": "2026-12-25T03:15:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2278,6 +2278,16 @@
           "is_new": false
         },
         {
+          "id": "ff627506b0f42636811eca7feb5d67e3",
+          "title": "2027 정시, 무엇이 달라졌나②…과탐 가산점과 환산점수의 함정 - 에듀진 인터넷 교육신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUzJ6Q3owa0gtZUQwNUM3UGxFbzFpWkd5R2pyNHhmWC1OR2lDRkNfaWxOa0Q1TmY0V0ZtVUM2azVaNWU1emdORXNwQUpCcGFPeEt4RmF5TWl0ZDlpRTEtQkJ4X1g1Y2dBMFE?oc=5",
+          "source": "에듀진 인터넷 교육신문",
+          "published": "2026-12-17T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "efef9a65044e37549efd7f4ee8624757",
           "title": "[2027 정시] '수포자'들의 희망 … 수학 0%로 공대 가고, 수학과인데 수학 15% 반영도 - 교육을 비추다",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tVkFmUFhkRm1wejl4UXVxNDQ3NkczWDNzVVRzcjZNd1pOampsQ1NETmFtUDhhVnB6bHAtUEVOOC12aW8wZkRRM3lYMzk0U1h0OVlrbElveFdYcWthcUlCaGJZMTlJQQ?oc=5",
@@ -2293,16 +2303,6 @@
           "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895633",
           "source": "www.hansbiz.co.kr",
           "published": "2026-12-17T06:34:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "ff627506b0f42636811eca7feb5d67e3",
-          "title": "2027 정시, 무엇이 달라졌나②…과탐 가산점과 환산점수의 함정 - 에듀진 인터넷 교육신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUzJ6Q3owa0gtZUQwNUM3UGxFbzFpWkd5R2pyNHhmWC1OR2lDRkNfaWxOa0Q1TmY0V0ZtVUM2azVaNWU1emdORXNwQUpCcGFPeEt4RmF5TWl0ZDlpRTEtQkJ4X1g1Y2dBMFE?oc=5",
-          "source": "에듀진 인터넷 교육신문",
-          "published": "2026-12-17T02:52:50+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -4615,7 +4615,7 @@
           "published": "2026-12-25T11:14:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2c6fb389894e32717962c2fbab78c6ab",
