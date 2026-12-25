@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:20:44.084894+00:00",
+  "updated_at": "2026-12-25T13:09:27.799281+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,20 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-25T04:05:51.187411+00:00",
+          "published": "2026-12-25T12:54:27.643198+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "b6484fb20a0ae98e78f561ef28de0156",
+          "title": "수능 영어 열에 한 명은 1등급에 “수시 납치” 아우성…입시업계 “정...",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575240?sid=102",
+          "source": "www.joongang.co.kr",
+          "published": "2026-12-25T07:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "86fe69ba28713e3a464e900c57d6562e",
@@ -515,7 +525,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-25T04:08:17.029945+00:00",
+          "published": "2026-12-25T12:56:51.612778+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -525,7 +535,17 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-25T04:08:15.739851+00:00",
+          "published": "2026-12-25T12:56:50.412315+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "ed621e701462f522f195676e983cc52a",
+          "title": "2027 정시, 성적대별 맞춤 지원 전략은?",
+          "link": "http://news.ebs.co.kr/ebsnews/allView/60803943/N",
+          "source": "news.ebs.co.kr",
+          "published": "2026-12-25T10:08:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -538,7 +558,7 @@
           "published": "2026-12-25T01:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d57d89bd2d6b0d8434982f58f6e2dbdd",
@@ -548,7 +568,7 @@
           "published": "2026-12-25T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "de276a70c955da62e50df388460cc8fd",
@@ -1872,7 +1892,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-25T04:10:55.785973+00:00",
+          "published": "2026-12-25T12:59:32.590430+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1882,7 +1902,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-25T04:10:53.592440+00:00",
+          "published": "2026-12-25T12:59:30.692665+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1892,7 +1912,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-25T04:10:43.761690+00:00",
+          "published": "2026-12-25T12:59:22.582939+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1902,10 +1922,10 @@
           "title": "2027 중하위권 정시컨설팅 | 수능 3·4·5등급, 대학을 높이려면 원서 3장을 어떻게 써야 할까? - 네이버 프리미엄콘텐츠",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnN5SlVmTDdxUFktQ3REeDdLcjF3U0xST0k0MFJPdUlVV0FiM2N6U3dVZklPcHdQWDVxNVhfZEl5R2xpTlhPQmI5bXpEVlBHaDM4bzRlY3dxbXR4bG1BdzZZcjZDNTNjU01xbzZmSFBwbm5XN29iREF0VXlDSnZHZ2psNjFuN3NPdTRJ?oc=5",
           "source": "네이버 프리미엄콘텐츠",
-          "published": "2026-12-25T03:15:00+00:00",
+          "published": "2026-12-25T03:24:01+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a28f9df6699053b1af1131a2e754642a",
@@ -3628,7 +3648,7 @@
           "published": "2026-12-25T03:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a69c037139c2f272e18c8bc3d1f217c7",
@@ -4587,6 +4607,16 @@
       "name": "고교입시",
       "emoji": "🏫",
       "items": [
+        {
+          "id": "29c5fdf895d398a384aa5216875be319",
+          "title": "전문가 75.6% &quot;고교 내신 절대평가 전환&quot;…자사고 미달·AI 변수까지 겹...",
+          "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89790",
+          "source": "www.pointe.co.kr",
+          "published": "2026-12-25T11:14:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "2c6fb389894e32717962c2fbab78c6ab",
           "title": "자사고 지원자 10년 새 최저…전국 32곳 중 13곳은 ‘정원 미달’",
