@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:49:25.874196+00:00",
+  "updated_at": "2026-12-26T23:31:42.348241+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-26T18:34:09.139278+00:00",
+          "published": "2026-12-26T23:16:32.734325+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -34,9 +34,9 @@
           "is_new": false
         },
         {
-          "id": "53d89b15d65f782e44b3685d84bbae39",
-          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
+          "id": "e05a156296eaf9dddef588accd60fbd7",
+          "title": "[단독][2027 6월모평] 평이했던 시험.. 작년 수능 대비 ‘국어 쉬워지고 수학 비슷, 영어 변별력 유지’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UWg2ZUFwT2dHTGk2UTVQUzAyc3RyeHB2SW5aTnFQM2NjMzhfSjNqWFo5Q0Y3c0hvTFVXSklUUUhCSkJJTEd6Ykw5Tng0bUh2OElHYmg2NlhfdVV1UzRjQl9wODlCazIxbTk5Sw?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -229,16 +229,6 @@
           "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456315",
           "source": "www.ccdailynews.com",
           "published": "2026-12-13T10:46:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "e05a156296eaf9dddef588accd60fbd7",
-          "title": "[단독][2027 6월모평] 평이했던 시험.. 작년 수능 대비 ‘국어 쉬워지고 수학 비슷, 영어 변별력 유지’ - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UWg2ZUFwT2dHTGk2UTVQUzAyc3RyeHB2SW5aTnFQM2NjMzhfSjNqWFo5Q0Y3c0hvTFVXSklUUUhCSkJJTEd6Ykw5Tng0bUh2OElHYmg2NlhfdVV1UzRjQl9wODlCazIxbTk5Sw?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-11T10:39:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,7 +525,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-26T18:36:35.550105+00:00",
+          "published": "2026-12-26T23:19:00.311974+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -545,7 +535,7 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-26T18:36:33.539467+00:00",
+          "published": "2026-12-26T23:18:59.182136+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1932,7 +1922,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-26T18:39:24.173077+00:00",
+          "published": "2026-12-26T23:21:47.251538+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1942,7 +1932,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-26T18:39:20.676808+00:00",
+          "published": "2026-12-26T23:21:43.953519+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1952,7 +1942,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-26T18:39:06.403578+00:00",
+          "published": "2026-12-26T23:21:31.434286+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -4246,6 +4236,16 @@
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=642559",
           "source": "www.veritas-a.com",
           "published": "2026-12-11T10:32:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "74b406924936e7165c299bce608ebc50",
+          "title": "[2027 정시] 첫 정시 모의지원 결과, 왜 시간이 지나면 바뀔까… 예측 흔드는 3대 공식 변수와 점검법 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkRFAyTHZPOVJ4SU9VdTdKa1pmbDRfQ3Ftci1qZXF1SXRib0N3WXc4czZjcGFGUmRjMmZpQ0ZOdUo4YTJzc1hBWTVRaUhPUFJCSVplTU44d2VRaFkzUUQ4dm9lcng0Zw?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-11T08:00:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
