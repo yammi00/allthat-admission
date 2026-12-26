@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:53:56.202045+00:00",
+  "updated_at": "2026-12-26T04:18:16.687298+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-25T23:38:51.147775+00:00",
+          "published": "2026-12-26T04:03:12.786075+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -525,7 +525,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-25T23:41:17.274943+00:00",
+          "published": "2026-12-26T04:05:41.926388+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,10 +535,20 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-25T23:41:16.462476+00:00",
+          "published": "2026-12-26T04:05:40.846800+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "ae63529fb70cd8d0703b0ebf97762cb7",
+          "title": "“서울대 붙어도 안 간다”… SKY 등록 포기 6년 만에 최다, 이유는 ‘의...",
+          "link": "https://n.news.naver.com/mnews/article/022/0004185983?sid=102",
+          "source": "www.segye.com",
+          "published": "2026-12-26T01:42:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "fba8c0daaa28d5a87f8f824eb4ce0182",
@@ -548,7 +558,7 @@
           "published": "2026-12-25T22:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7e5b0dced05b1b48238837bac6680c73",
@@ -558,7 +568,7 @@
           "published": "2026-12-25T21:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ed621e701462f522f195676e983cc52a",
@@ -1912,7 +1922,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-25T23:44:00.764319+00:00",
+          "published": "2026-12-26T04:08:19.919813+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1922,7 +1932,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-25T23:43:57.882000+00:00",
+          "published": "2026-12-26T04:08:17.731060+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1932,7 +1942,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-25T23:43:45.089250+00:00",
+          "published": "2026-12-26T04:08:08.206228+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
