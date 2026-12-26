@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:26:14.940494+00:00",
+  "updated_at": "2026-12-26T18:49:25.874196+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-26T12:13:44.683469+00:00",
+          "published": "2026-12-26T18:34:09.139278+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -29,6 +29,16 @@
           "link": "https://n.news.naver.com/mnews/article/025/0003575240?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-25T07:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "53d89b15d65f782e44b3685d84bbae39",
+          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -525,7 +535,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-26T12:13:55.415755+00:00",
+          "published": "2026-12-26T18:36:35.550105+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,7 +545,7 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-26T12:13:54.736639+00:00",
+          "published": "2026-12-26T18:36:33.539467+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1922,7 +1932,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-26T12:16:34.325031+00:00",
+          "published": "2026-12-26T18:39:24.173077+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1932,7 +1942,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-26T12:16:32.303225+00:00",
+          "published": "2026-12-26T18:39:20.676808+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1942,7 +1952,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-26T12:16:22.890231+00:00",
+          "published": "2026-12-26T18:39:06.403578+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3603,6 +3613,16 @@
       "name": "수리·약술 논술",
       "emoji": "✏️",
       "items": [
+        {
+          "id": "093f3a62df7aad61c4a54b979e4b494c",
+          "title": "[2027수시특집] 경기대 2026입결 정시 수능 백분위 70%컷 공공안전 84.05 ‘최고’.. 전자공 미디어영상 신소재화학공 자유전공(수원)",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NmJ0Q3RuQ2w2T0VTcGltaV94M3RtTVhyVW4wcU5xVGlUX2JERXB6VVQ0UGRBOEZscERDYUQ5ekRMN3VvZkFoYWc5NmNFbmsxMUN6MnpHWGtid0VYLW5OTWVSMzBfY0t6dWUwdw?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-24T12:14:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
         {
           "id": "0c68612349c69851dbe8ce191612d4cd",
           "title": "[단독] 경기대 2027논술가이드북 ‘출제/채점위원이 전하는 합격 답안’.. “사고한 흔적 보여야” - 베리타스알파",
