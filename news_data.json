@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:08:10.700477+00:00",
+  "updated_at": "2026-12-27T17:53:53.261276+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,20 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-27T10:53:06.343393+00:00",
+          "published": "2026-12-27T17:40:36.778014+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "ddbbfeef2feb28f2a849e8c1f376778b",
+          "title": "최상위권 수학 변별력 커져… “올해가 마지막 기회” 안정 지원 늘 듯",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017780?sid=102",
+          "source": "www.chosun.com",
+          "published": "2026-12-27T15:32:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "b6484fb20a0ae98e78f561ef28de0156",
@@ -34,19 +44,9 @@
           "is_new": false
         },
         {
-          "id": "53d89b15d65f782e44b3685d84bbae39",
-          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-24T12:14:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "3f474a24f257620335f0a61af1cebdd7",
-          "title": "[단독] [2027수능] ‘쉬워졌지만 변별력은 확보’ 입시기관 원점수 1등급컷.. 화95~96 언91 확89~91 미85~86 기87~91 -",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZ1V3dThmU2RNSVktVFJ3ZE9MbEhhSml0b2VUamZ5YjlCNzJDMTFRVThTd1FxYnVOZHVKN05yVTloQWlWaDZPWUUzRzAwdEZIc0V6WjF5b2FvRVJKeDF0bWVlRWFtX01jTFlMMA?oc=5",
+          "id": "e05a156296eaf9dddef588accd60fbd7",
+          "title": "[단독][2027 6월모평] 평이했던 시험.. 작년 수능 대비 ‘국어 쉬워지고 수학 비슷, 영어 변별력 유지’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UWg2ZUFwT2dHTGk2UTVQUzAyc3RyeHB2SW5aTnFQM2NjMzhfSjNqWFo5Q0Y3c0hvTFVXSklUUUhCSkJJTEd6Ykw5Tng0bUh2OElHYmg2NlhfdVV1UzRjQl9wODlCazIxbTk5Sw?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -535,7 +535,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-27T10:55:32.730404+00:00",
+          "published": "2026-12-27T17:43:09.365735+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -545,7 +545,7 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-27T10:55:31.017308+00:00",
+          "published": "2026-12-27T17:43:07.498458+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -641,9 +641,9 @@
           "is_new": false
         },
         {
-          "id": "c4413c4eff71fc115e72594c74bc8789",
-          "title": "[2027대입] 상위 15개대 ‘4%부터 15%까지 널뛰기 절대평가' 영어 반영방법 '촉각' .. ‘수능최저부터 정시 반영비율까지’ - 베리타스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZLTlvalhxTjRHSjZMVFZXQTA0QkhhUUdVaDdkcVFRWVdFbTVoSHUtbWw0Sml2OEtCVjROc2hFSFFGNVRqZnpCODc3LTEtZnBoQ1M0TW1MVnpOYVJ1M0o0NFEzYXRfcFVpRndheQ?oc=5",
+          "id": "a18c397302439ced8323eaf28b462b22",
+          "title": "[단독][2027대입] '사탐런 유리할까?' 주요22개대 가운데 수시 '사탐런 불가' 서울대 등 6개교 '수능최저 과탐지정' - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KRGVrd3FLQ1dHXzVBTk1lYVVMT3BXMFRWamhRT2FiYV82ZkdFOWVhTXlHQWJCVW42bWtjMUpnWURWSHZiRG1udVg2bG9YN0ZEcngxVmgwaGdTNW9pbEFJTFFCS181UjFFdlRCWQ?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -1942,7 +1942,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-27T10:58:18.085665+00:00",
+          "published": "2026-12-27T17:46:05.714221+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1952,7 +1952,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-27T10:58:15.607210+00:00",
+          "published": "2026-12-27T17:46:02.949045+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1962,7 +1962,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-27T10:58:03.784682+00:00",
+          "published": "2026-12-27T17:45:49.240165+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3711,6 +3711,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "b7f3da940e6eedf972ec84c15fa1ef09",
+          "title": "상명대, 2027학년도 정시 1051명 선발…1월 4일부터 원서접수 - 현대경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FTG5GdDB4UXpXWnA5ZDA5em42Y1VrMFd4bW5yS2pudEZYcjNfS3dQSUNKdG0tTDlpdzc4SWFqeHBobkxGbHMtaXFPT1NULVBkRm9zUi0wV3U5QW1qWWk2U0cyUGNRZHdJajJN?oc=5",
+          "source": "현대경제",
+          "published": "2026-12-27T16:47:44+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "c8fb408475fdba3cbc08daa8951995e0",
           "title": "[2027정시]국립한밭대 104명 모집…수능 성적 반영 방식 확인해야 - 중도일보",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNEktbWZJRGJRZkdZRk9LRDRFZUNORjRjZzREZlluQUdkTEhCaW8zYTdVdUoycXZrdTVzTVRNX1VyenRSWU5lMmR2SXZQNVV3OG9fWWl2Y0RzVWJTOW9WOW5yN0N2QS1TbU5KSw?oc=5",
@@ -3718,7 +3728,7 @@
           "published": "2026-12-27T07:00:31+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "a16e343e6cf5763bb6b90694395c146e",
@@ -3728,7 +3738,7 @@
           "published": "2026-12-27T05:44:24+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "565a1f9f5f309fd6dd5b9c37c56c96b8",
