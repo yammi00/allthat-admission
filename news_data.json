@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:31:42.348241+00:00",
+  "updated_at": "2026-12-27T03:59:21.549078+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-26T23:16:32.734325+00:00",
+          "published": "2026-12-27T03:46:20.268947+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -525,7 +525,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-26T23:19:00.311974+00:00",
+          "published": "2026-12-27T03:48:50.889090+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,10 +535,20 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-26T23:18:59.182136+00:00",
+          "published": "2026-12-27T03:48:49.857569+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "65da779c41f0cf59d515a04cf255bc46",
+          "title": "성과급 수억에도…연·고대 반도체 계약학과 수시 60% 포기, 왜?",
+          "link": "https://n.news.naver.com/mnews/article/008/0005460450?sid=102",
+          "source": "www.mt.co.kr",
+          "published": "2026-12-27T00:45:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "ae63529fb70cd8d0703b0ebf97762cb7",
@@ -616,6 +626,16 @@
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=643700",
           "source": "www.veritas-a.com",
           "published": "2026-12-24T12:16:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "c4413c4eff71fc115e72594c74bc8789",
+          "title": "[2027대입] 상위 15개대 ‘4%부터 15%까지 널뛰기 절대평가' 영어 반영방법 '촉각' .. ‘수능최저부터 정시 반영비율까지’ - 베리타스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZLTlvalhxTjRHSjZMVFZXQTA0QkhhUUdVaDdkcVFRWVdFbTVoSHUtbWw0Sml2OEtCVjROc2hFSFFGNVRqZnpCODc3LTEtZnBoQ1M0TW1MVnpOYVJ1M0o0NFEzYXRfcFVpRndheQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1291,16 +1311,6 @@
           "is_new": false
         },
         {
-          "id": "c4413c4eff71fc115e72594c74bc8789",
-          "title": "[2027대입] 상위 15개대 ‘4%부터 15%까지 널뛰기 절대평가' 영어 반영방법 '촉각' .. ‘수능최저부터 정시 반영비율까지’ - 베리타스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZLTlvalhxTjRHSjZMVFZXQTA0QkhhUUdVaDdkcVFRWVdFbTVoSHUtbWw0Sml2OEtCVjROc2hFSFFGNVRqZnpCODc3LTEtZnBoQ1M0TW1MVnpOYVJ1M0o0NFEzYXRfcFVpRndheQ?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-11T10:39:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
           "id": "8aa1948c655d96c367de413e5352088a",
           "title": "족보닷컴, 2027학년도 수시·특목고 합격 장학생 모집",
           "link": "https://www.lecturernews.com/news/articleView.html?idxno=215237",
@@ -1922,7 +1932,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-26T23:21:47.251538+00:00",
+          "published": "2026-12-27T03:51:40.161861+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1932,7 +1942,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-26T23:21:43.953519+00:00",
+          "published": "2026-12-27T03:51:36.748351+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1942,7 +1952,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-26T23:21:31.434286+00:00",
+          "published": "2026-12-27T03:51:23.378094+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3604,6 +3614,16 @@
       "emoji": "✏️",
       "items": [
         {
+          "id": "53bd12522dbf2f30ad72154659d4d489",
+          "title": "인하대 '약술형 유력'·한양대 ERICA '부활 확정'… 652명 쏟아지는 2028 논술, 약술형 판도 흔드나 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSllVdGVBRmR0RWl0bkhNd25QVTVZbHc2WUM3NFU1WTlwY0RJWmhRbXJleldTQUxqVWtCeU85ZWVNLURwRG1kNWJPSXZZZ2lVcjltR1pXcWpnb01jYUMzd3pjOWhMdw?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-27T03:03:24+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "093f3a62df7aad61c4a54b979e4b494c",
           "title": "[2027수시특집] 경기대 2026입결 정시 수능 백분위 70%컷 공공안전 84.05 ‘최고’.. 전자공 미디어영상 신소재화학공 자유전공(수원)",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NmJ0Q3RuQ2w2T0VTcGltaV94M3RtTVhyVW4wcU5xVGlUX2JERXB6VVQ0UGRBOEZscERDYUQ5ekRMN3VvZkFoYWc5NmNFbmsxMUN6MnpHWGtid0VYLW5OTWVSMzBfY0t6dWUwdw?oc=5",
@@ -3686,6 +3706,16 @@
           "link": "https://edu.donga.com/news/articleView.html?idxno=114616",
           "source": "edu.donga.com",
           "published": "2026-12-25T03:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "a9fba27fa8d6615ae942aeb7681094bc",
+          "title": "[단독] 2027정시 대학별 접수마감일/마감시각 '필수 체크'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644239",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-24T12:20:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
