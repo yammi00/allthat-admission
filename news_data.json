@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:53:53.261276+00:00",
+  "updated_at": "2026-12-27T22:00:23.410020+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-27T17:40:36.778014+00:00",
+          "published": "2026-12-27T21:45:41.032413+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -31,7 +31,7 @@
           "published": "2026-12-27T15:32:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b6484fb20a0ae98e78f561ef28de0156",
@@ -535,7 +535,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-27T17:43:09.365735+00:00",
+          "published": "2026-12-27T21:48:04.274812+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -545,10 +545,30 @@
           "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645086",
           "source": "베리타스알파",
-          "published": "2026-12-27T17:43:07.498458+00:00",
+          "published": "2026-12-27T21:48:02.631904+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "9c2899691b9598df76b8ec7663e48b51",
+          "title": "[2026 송년기획/고등교육 10대 키워드②] '수능 혼선' 교육부 장관 사퇴...",
+          "link": "https://news.unn.net/news/articleView.html?idxno=603203",
+          "source": "news.unn.net",
+          "published": "2026-12-27T21:36:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "6b4b4a7c1a2cf80945015eafe270ca50",
+          "title": "국교위, 오늘 10년 교육계획 시안 발표 …대입 개편 빠진 '맹탕' 우려",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366902?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-27T21:05:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "65da779c41f0cf59d515a04cf255bc46",
@@ -1942,7 +1962,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-27T17:46:05.714221+00:00",
+          "published": "2026-12-27T21:50:43.590322+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1952,20 +1972,20 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-27T17:46:02.949045+00:00",
+          "published": "2026-12-27T21:50:40.567056+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "3dd4049ad87d33ec151b178fd489cb0f",
-          "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
-          "source": "에듀진",
-          "published": "2026-12-27T17:45:49.240165+00:00",
+          "id": "e8c8705b5da6fe2a39fe329f416d3cb4",
+          "title": "[기획] AI 시대 미래 인재 양성…한림대학교 2027학년도 정시 390명 모집",
+          "link": "https://www.kukinews.com/article/view/kuk202612270038?mtm_campaign=naver",
+          "source": "www.kukinews.com",
+          "published": "2026-12-27T20:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": false
+          "is_new": true
         },
         {
           "id": "2d237520ecd47c10440e143de72be6c0",
@@ -3718,7 +3738,7 @@
           "published": "2026-12-27T16:47:44+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "c8fb408475fdba3cbc08daa8951995e0",
