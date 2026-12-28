@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:23:44.983994+00:00",
+  "updated_at": "2026-12-28T20:44:59.984383+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-28T09:09:02.879341+00:00",
+          "published": "2026-12-28T20:30:21.701582+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,7 +535,7 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-28T09:11:27.448286+00:00",
+          "published": "2026-12-28T20:32:46.072777+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -545,17 +545,27 @@
           "title": "[알고보자] ‘수시 1차 추합 60%’ 반도체 계약학과 외면?.. '6장 지원 체제 함의 간과한 의대 쏠림 끼워맞추기'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645158",
           "source": "베리타스알파",
-          "published": "2026-12-28T09:11:24.714194+00:00",
+          "published": "2026-12-28T20:32:43.588884+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1c2ad7f34a7477cd7d66993bac571672",
           "title": "[단독][2027수시] 상위대 인문계열도 추합 확대.. 고대/연대/서강대 ‘경영 경제’ 170명(20.7%) 증가",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645245",
           "source": "베리타스알파",
-          "published": "2026-12-28T09:11:24.714144+00:00",
+          "published": "2026-12-28T20:32:43.588823+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "d6bf19b8f582d6d8d4b3e6883f1042d8",
+          "title": "[칼럼] 서울대 입시 키포인트 '실생활 적용'",
+          "link": "http://www.cctimes.kr/news/articleView.html?idxno=944522",
+          "source": "www.cctimes.kr",
+          "published": "2026-12-28T12:12:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -568,7 +578,7 @@
           "published": "2026-12-28T06:54:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5a02e5d6318dce0ed2ab0ba06cdc47dd",
@@ -578,7 +588,7 @@
           "published": "2026-12-28T05:09:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2d2d15601add61a1f9165de615ee20af",
@@ -2022,7 +2032,7 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-28T09:14:05.120174+00:00",
+          "published": "2026-12-28T20:35:24.172593+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2032,7 +2042,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-28T09:13:54.309031+00:00",
+          "published": "2026-12-28T20:35:14.887022+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2042,10 +2052,10 @@
           "title": "결석 5일의 값은 0.5점…정시인데 출결을 본다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55010",
           "source": "에듀진",
-          "published": "2026-12-28T09:13:53.129592+00:00",
+          "published": "2026-12-28T20:35:12.011608+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5256453c0e81e9f953c9e23ba41ad1bd",
@@ -2055,7 +2065,7 @@
           "published": "2026-12-28T07:46:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "d9bf102fbd37a56189c0ec995e86f95d",
@@ -2065,7 +2075,7 @@
           "published": "2026-12-28T06:44:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "cc160c7f19eabf7266b6390ae6f4e6c3",
@@ -2075,7 +2085,7 @@
           "published": "2026-12-28T05:12:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7733cde6a6d8de36e5f90aeb38a4d721",
@@ -3158,20 +3168,20 @@
           "is_new": false
         },
         {
-          "id": "5f2655f91eb1a7e0768fc29b3477edc9",
-          "title": "[2028 정시] ‘정시파이터’도 내신 2등급 지켜야…고려대·연세대 정시 따져보니 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CdUxza25tMVdGWUMwTmo0YWZsU3dyNHpCWWoyZ29wb2Z2WlhYRGpMaUxLZVJVYzRRQ2VsSnFMc0l2V29ZcUlXNVlLVl9yQ0N1aVgtdjZTMjd1NXNMRS1qbjBrdUF2Zw?oc=5",
-          "source": "교육을 비추다",
+          "id": "4bdbd5247b5fe0442d298c45efac11be",
+          "title": "[2028정시] 한국외대 수능전형, 일반 1367명.. 국어와 수학 유리한 유형, 탐구 상위 1과목 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UazU4OTBYM000bnRVczFHbE5ZTUtEQW9yYmx2cWhsS3JBdncxS1VMbWtlZl9ST2FDNjdMM0hGRE5Vc2Z5Q0ZzdWt2bnI4NTkzUnM0dTI2bHVjYkpCdTR5ak5kRGJndDRVc1E?oc=5",
+          "source": "한입신문",
           "published": "2026-12-04T08:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "4bdbd5247b5fe0442d298c45efac11be",
-          "title": "[2028정시] 한국외대 수능전형, 일반 1367명.. 국어와 수학 유리한 유형, 탐구 상위 1과목 - 한입신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UazU4OTBYM000bnRVczFHbE5ZTUtEQW9yYmx2cWhsS3JBdncxS1VMbWtlZl9ST2FDNjdMM0hGRE5Vc2Z5Q0ZzdWt2bnI4NTkzUnM0dTI2bHVjYkpCdTR5ak5kRGJndDRVc1E?oc=5",
-          "source": "한입신문",
+          "id": "5f2655f91eb1a7e0768fc29b3477edc9",
+          "title": "[2028 정시] ‘정시파이터’도 내신 2등급 지켜야…고려대·연세대 정시 따져보니 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CdUxza25tMVdGWUMwTmo0YWZsU3dyNHpCWWoyZ29wb2Z2WlhYRGpMaUxLZVJVYzRRQ2VsSnFMc0l2V29ZcUlXNVlLVl9yQ0N1aVgtdjZTMjd1NXNMRS1qbjBrdUF2Zw?oc=5",
+          "source": "교육을 비추다",
           "published": "2026-12-04T08:00:00+00:00",
           "type": "news",
           "grade": "3",
@@ -3858,7 +3868,7 @@
           "published": "2026-12-28T06:50:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ccdaa668f658ab5fc0a5589071255b18",
@@ -3868,7 +3878,7 @@
           "published": "2026-12-28T04:38:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1f24f0a2170040d54747a5d6423a2501",
@@ -3878,7 +3888,7 @@
           "published": "2026-12-28T02:46:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7af8147fefe894b378de80cd64480086",
@@ -3888,7 +3898,7 @@
           "published": "2026-12-28T02:00:24+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b7f3da940e6eedf972ec84c15fa1ef09",
