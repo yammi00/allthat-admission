@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:00:23.410020+00:00",
+  "updated_at": "2026-12-28T02:05:27.808041+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-27T21:45:41.032413+00:00",
+          "published": "2026-12-28T01:52:33.039628+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,10 +535,30 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-27T21:48:04.274812+00:00",
+          "published": "2026-12-28T01:55:03.716255+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "2d2d15601add61a1f9165de615ee20af",
+          "title": "[수학 논구술] 2028 수시 논술전형 수리논술 대비방안 - ‘삼각함수’",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644969",
+          "source": "베리타스알파",
+          "published": "2026-12-28T01:55:02.661998+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1d40e58cd5b3fc5b0e4a0a0a22dd04e2",
+          "title": "[온라인폴] 마지막 선택과목형 통합수능, 2027정시 어떻게 지원하시겠습...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644957",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-28T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "4309dfbf7ad17818fcc174fbe988f98d",
@@ -558,7 +578,7 @@
           "published": "2026-12-27T21:36:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6b4b4a7c1a2cf80945015eafe270ca50",
@@ -568,7 +588,7 @@
           "published": "2026-12-27T21:05:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "65da779c41f0cf59d515a04cf255bc46",
@@ -1962,7 +1982,7 @@
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
           "source": "에듀진",
-          "published": "2026-12-27T21:50:43.590322+00:00",
+          "published": "2026-12-28T01:57:42.103405+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1972,10 +1992,30 @@
           "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
           "source": "에듀진",
-          "published": "2026-12-27T21:50:40.567056+00:00",
+          "published": "2026-12-28T01:57:39.512418+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "3dd4049ad87d33ec151b178fd489cb0f",
+          "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
+          "source": "에듀진",
+          "published": "2026-12-28T01:57:29.971290+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "db51aa0982f042df7ab3345e49ffd857",
+          "title": "[입시용어 따라잡기] 사실상 마지막인 탐구 변환표준점수",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644959",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-28T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "e8c8705b5da6fe2a39fe329f416d3cb4",
@@ -1985,7 +2025,7 @@
           "published": "2026-12-27T20:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2d237520ecd47c10440e143de72be6c0",
@@ -3781,16 +3821,6 @@
           "is_new": false
         },
         {
-          "id": "a69c037139c2f272e18c8bc3d1f217c7",
-          "title": "[2027수시] ‘아직 끝 아니다’ 상위15개대/의대 차수별 추합 일정.. 고대 연대 서강대 숙대 23일 1차 발표 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRmNtR1ZBSEMzWV9iblM3VnNNb0RHM2xCRzUzc21mLU00c3FtLTUxUk5LUVIzaEVYbHFibzdtb3RYOVl3cDdzNXhZTnNXT1JvSnFiV3dwM0pFWFlFMUpBdXNQNnpmeUtGcDlPbQ?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-24T12:14:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
           "id": "f42d7848882cf992e2e4877d33a1f291",
           "title": "[2027정시특집] 태재대 3월모집 80명.. '수능 대신 토론/면접 중심 선발...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=640349",
@@ -3806,6 +3836,16 @@
           "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480091.html",
           "source": "edu.chosun.com",
           "published": "2026-12-24T03:44:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "edd2dea2fe9c6be930303ed4673bd6d6",
+          "title": "[2027 대입] 자정 발표·14시 마감에 서울대까지 겹쳤다… 2027 수시 충원, 17개 대학 '분초 전쟁' - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DR0ZlZWZTRHhyTmd3NU5tQVRLZ0F2SHNrWF9hWVVhRDN6d2RHUEpvMGxnakkyRFl0WGsxR182ZVdSS3JHWEF3NXlFeExaVEFRWDlpaHRJbW5mbU9IdGw5ckNlX1BHUQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-24T03:17:16+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
@@ -3901,31 +3941,21 @@
           "is_new": false
         },
         {
-          "id": "f335f7b4165a0ebd0265694ba85685e6",
-          "title": "[2027수시] '아직 끝 아니다' 상위15개대/의대 차수별 추합 일정.. 고대 ...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644431",
-          "source": "www.veritas-a.com",
-          "published": "2026-12-22T08:04:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "70806f1b729eef56da0a2d6ea931affd",
-          "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waUVHSy1jYTlSd09MaXB0YzdZcGpYM0tCazV0LVpDYVRGbFFCVVRhMUo5LTd2QUdkb2tlSGZwbU5NRm9yUWh0TlhUeGhCRW9WOXZkZndsenMwYWR0WktYdlZHYTZlWFo5d2NDVQ?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-22T07:37:41+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
           "id": "8846c83b214ef6d184b2433f02b7f641",
           "title": "[2027 정시특집] AI부터 반도체까지 첨단교육 강화…배재대, 미래산업 인...",
           "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201097",
           "source": "www.ggilbo.com",
           "published": "2026-12-22T04:52:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "a69c037139c2f272e18c8bc3d1f217c7",
+          "title": "[2027수시] ‘아직 끝 아니다’ 상위15개대/의대 차수별 추합 일정.. 고대 연대 서강대 숙대 23일 1차 발표 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRmNtR1ZBSEMzWV9iblM3VnNNb0RHM2xCRzUzc21mLU00c3FtLTUxUk5LUVIzaEVYbHFibzdtb3RYOVl3cDdzNXhZTnNXT1JvSnFiV3dwM0pFWFlFMUpBdXNQNnpmeUtGcDlPbQ?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-22T04:33:54+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
