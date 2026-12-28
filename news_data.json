@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:05:27.808041+00:00",
+  "updated_at": "2026-12-28T09:23:44.983994+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-28T01:52:33.039628+00:00",
+          "published": "2026-12-28T09:09:02.879341+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -535,10 +535,50 @@
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
           "source": "에듀진",
-          "published": "2026-12-28T01:55:03.716255+00:00",
+          "published": "2026-12-28T09:11:27.448286+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "6de70cd25638fab41c0d837bc4994845",
+          "title": "[알고보자] ‘수시 1차 추합 60%’ 반도체 계약학과 외면?.. '6장 지원 체제 함의 간과한 의대 쏠림 끼워맞추기'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645158",
+          "source": "베리타스알파",
+          "published": "2026-12-28T09:11:24.714194+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1c2ad7f34a7477cd7d66993bac571672",
+          "title": "[단독][2027수시] 상위대 인문계열도 추합 확대.. 고대/연대/서강대 ‘경영 경제’ 170명(20.7%) 증가",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645245",
+          "source": "베리타스알파",
+          "published": "2026-12-28T09:11:24.714144+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "89448b704fb3c2d4d0c7339fa0dd6871",
+          "title": "초3부터 성취수준 구체화…서·논술형 단계적 확대(종합)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014410439?sid=102",
+          "source": "www.newsis.com",
+          "published": "2026-12-28T06:54:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5a02e5d6318dce0ed2ab0ba06cdc47dd",
+          "title": "AI 커닝·원서접수 먹통에 진통…대입·교육재정 개편도 본격화",
+          "link": "https://www.newspim.com/news/view/20261228000388",
+          "source": "www.newspim.com",
+          "published": "2026-12-28T05:09:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "2d2d15601add61a1f9165de615ee20af",
@@ -548,7 +588,7 @@
           "published": "2026-12-28T01:55:02.661998+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1d40e58cd5b3fc5b0e4a0a0a22dd04e2",
@@ -558,7 +598,7 @@
           "published": "2026-12-28T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4309dfbf7ad17818fcc174fbe988f98d",
@@ -1978,6 +2018,66 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "e26542541d57d26042409533d75873f3",
+          "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
+          "source": "에듀진",
+          "published": "2026-12-28T09:14:05.120174+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "3dd4049ad87d33ec151b178fd489cb0f",
+          "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
+          "source": "에듀진",
+          "published": "2026-12-28T09:13:54.309031+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "43c8f4bd1f1e2d63dca39941c1dd9fdb",
+          "title": "결석 5일의 값은 0.5점…정시인데 출결을 본다",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55010",
+          "source": "에듀진",
+          "published": "2026-12-28T09:13:53.129592+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5256453c0e81e9f953c9e23ba41ad1bd",
+          "title": "'4년예고제 2028대입 아예 포기한 교육당국'...'수장공백' 교육부 '허수...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645243",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-28T07:46:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "d9bf102fbd37a56189c0ec995e86f95d",
+          "title": "[2027정시특집] 'K-MEGA 글로컬' 경성대 192명(6.9%).. MEGA학부 '신설'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=642601",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-28T06:44:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "cc160c7f19eabf7266b6390ae6f4e6c3",
+          "title": "2027 정시 탐구 점수 격차 줄었다…대학별 가산점이 변수",
+          "link": "https://edu.chosun.com/site/data/html_dir/2026/12/28/2026122880092.html",
+          "source": "edu.chosun.com",
+          "published": "2026-12-28T05:12:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "7733cde6a6d8de36e5f90aeb38a4d721",
           "title": "모집요강의 정시 인원은 아직 ‘최종’이 아니다…18명이 58명 된 학과도",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54991",
@@ -1988,26 +2088,6 @@
           "is_new": false
         },
         {
-          "id": "e26542541d57d26042409533d75873f3",
-          "title": "평균백분위 91이 95를 이겼다…정시 합격선이 뒤집히는 순간",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54990",
-          "source": "에듀진",
-          "published": "2026-12-28T01:57:39.512418+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "3dd4049ad87d33ec151b178fd489cb0f",
-          "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
-          "source": "에듀진",
-          "published": "2026-12-28T01:57:29.971290+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
-        },
-        {
           "id": "db51aa0982f042df7ab3345e49ffd857",
           "title": "[입시용어 따라잡기] 사실상 마지막인 탐구 변환표준점수",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=644959",
@@ -2015,7 +2095,7 @@
           "published": "2026-12-28T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e8c8705b5da6fe2a39fe329f416d3cb4",
@@ -3771,6 +3851,46 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "57f0a42dc1eb318f7acc99ea0fa5c707",
+          "title": "[2027정시특집] '학생 중심 교육혁신' 서경대 256명(20.2%).. '무전공 136...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644519",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-28T06:50:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "ccdaa668f658ab5fc0a5589071255b18",
+          "title": "[2026 교육계 결산]수능 재난문자·면접 앞치마 촌극…'AI 커닝' 파장",
+          "link": "https://www.namdonews.com/news/articleView.html?idxno=933299",
+          "source": "www.namdonews.com",
+          "published": "2026-12-28T04:38:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "1f24f0a2170040d54747a5d6423a2501",
+          "title": "동국대 WISE캠퍼스, 2027학년도 가군, 다군 정시모집 원서접수",
+          "link": "https://www.dkilbo.com/news/articleView.html?idxno=566046",
+          "source": "www.dkilbo.com",
+          "published": "2026-12-28T02:46:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "7af8147fefe894b378de80cd64480086",
+          "title": "건국대 2027 정시 1472명 선발… 학사 개편·수능 군 이동 변수 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzWlBxdlhYcGx4Vll5MEh0N1YwcFJrb3JjWEJiUDlybnJOb3hJc1pvbDJWMWRvZWg5LXFDQkg3b1Zkb1kzTzh4N1BoQU5QUGp5MGRNYkk2REhuTnhhdjY2b0RWX25GdTV5a0kwdExTYw?oc=5",
+          "source": "서울신문",
+          "published": "2026-12-28T02:00:24+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "b7f3da940e6eedf972ec84c15fa1ef09",
           "title": "상명대, 2027학년도 정시 1051명 선발…1월 4일부터 원서접수 - 현대경제",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FTG5GdDB4UXpXWnA5ZDA5em42Y1VrMFd4bW5yS2pudEZYcjNfS3dQSUNKdG0tTDlpdzc4SWFqeHBobkxGbHMtaXFPT1NULVBkRm9zUi0wV3U5QW1qWWk2U0cyUGNRZHdJajJN?oc=5",
@@ -3781,9 +3901,9 @@
           "is_new": false
         },
         {
-          "id": "c8fb408475fdba3cbc08daa8951995e0",
+          "id": "02351125cbc9ba92479eedba0c58bf9d",
           "title": "[2027정시]국립한밭대 104명 모집…수능 성적 반영 방식 확인해야 - 중도일보",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNEktbWZJRGJRZkdZRk9LRDRFZUNORjRjZzREZlluQUdkTEhCaW8zYTdVdUoycXZrdTVzTVRNX1VyenRSWU5lMmR2SXZQNVV3OG9fWWl2Y0RzVWJTOW9WOW5yN0N2QS1TbU5KSw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTEFQakZYajdac2lad3NsOTU1UlhyZlNWaTVCQWlVbXVCcm1BRGo5VmxsVUpjVUwwTmpDMmV2eEF1YUJhc2lkRVNYc0kxSDhURGd2a2NldUZtZl9qVzg5NU9JTVY?oc=5",
           "source": "중도일보",
           "published": "2026-12-27T07:00:31+00:00",
           "type": "news",
