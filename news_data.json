@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:36:04.256325+00:00",
+  "updated_at": "2026-12-29T22:13:48.457914+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-29T14:21:17.828151+00:00",
+          "published": "2026-12-29T21:59:07.554703+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -64,9 +64,9 @@
           "is_new": false
         },
         {
-          "id": "e05a156296eaf9dddef588accd60fbd7",
-          "title": "[단독][2027 6월모평] 평이했던 시험.. 작년 수능 대비 ‘국어 쉬워지고 수학 비슷, 영어 변별력 유지’ - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UWg2ZUFwT2dHTGk2UTVQUzAyc3RyeHB2SW5aTnFQM2NjMzhfSjNqWFo5Q0Y3c0hvTFVXSklUUUhCSkJJTEd6Ykw5Tng0bUh2OElHYmg2NlhfdVV1UzRjQl9wODlCazIxbTk5Sw?oc=5",
+          "id": "53d89b15d65f782e44b3685d84bbae39",
+          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -551,6 +551,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "2def2a1637421c8a075939ca299c44d3",
+          "title": "[거인의어깨 입시컨설팅] 2028 대입 전형 변화의 핵심 가이드",
+          "link": "https://www.newspim.com/news/view/20261203000589",
+          "source": "www.newspim.com",
+          "published": "2026-12-29T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "ed3475768e2ed9183cd8e36f5b822be6",
+          "title": "수능 90%-학생부 10% 반영… 전자-미래차-데이터 첨단학과 증원",
+          "link": "https://n.news.naver.com/mnews/article/020/0003773351?sid=102",
+          "source": "www.donga.com",
+          "published": "2026-12-29T19:32:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "9ebcb3177221adbb74b5823d78c22edd",
           "title": "[단독] [2027수시] SKY 추합 5781명(80.8%) '확대'.. 지역의사/현행 마지...",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645413",
@@ -558,7 +578,7 @@
           "published": "2026-12-29T06:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "15f989c778da19733a2ea3c84bb2d914",
@@ -568,7 +588,7 @@
           "published": "2026-12-29T04:38:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5a34fd62d1beb29e0e147e79a3785d93",
@@ -791,20 +811,20 @@
           "is_new": false
         },
         {
-          "id": "f3e34e43bb2bc460131847c3db0540c5",
-          "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
-          "source": "교육을 비추다",
+          "id": "3811b4d0c9edab51472b2794c1d662de",
+          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=328589",
+          "source": "www.ppss.kr",
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "3811b4d0c9edab51472b2794c1d662de",
-          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=328589",
-          "source": "www.ppss.kr",
+          "id": "f3e34e43bb2bc460131847c3db0540c5",
+          "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
+          "source": "교육을 비추다",
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
@@ -2082,7 +2102,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-29T14:26:10.728907+00:00",
+          "published": "2026-12-29T22:03:59.317601+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2092,10 +2112,20 @@
           "title": "결석 5일의 값은 0.5점…정시인데 출결을 본다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55010",
           "source": "에듀진",
-          "published": "2026-12-29T14:26:09.834088+00:00",
+          "published": "2026-12-29T22:03:58.285055+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "fabbd9b0130a0dbaf48c11f2f255c849",
+          "title": "수학의 귀환, 사탐런의 확산… 정시 합격 공식이 바뀐다",
+          "link": "https://n.news.naver.com/mnews/article/020/0003773312?sid=102",
+          "source": "www.donga.com",
+          "published": "2026-12-29T19:31:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "2017dccbb0369ba163aac5c045cd86ee",
@@ -2105,7 +2135,7 @@
           "published": "2026-12-29T04:08:48+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1009ea548999f8dcfd9cf6d2ddf1e7b2",
@@ -3959,7 +3989,7 @@
           "published": "2026-12-29T09:58:31+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b891988e2d82b283d7f887759f542a2c",
@@ -3969,7 +3999,7 @@
           "published": "2026-12-29T06:58:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "060670792069073c7d25c3a04c4cff13",
@@ -3979,7 +4009,7 @@
           "published": "2026-12-29T05:36:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "883fd1110035e353aecf19e1d279ee36",
@@ -3989,7 +4019,7 @@
           "published": "2026-12-29T05:30:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "32f9ee122f5ad71a026f21cccaf07324",
