@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:20:35.681323+00:00",
+  "updated_at": "2026-12-29T14:36:04.256325+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-29T04:05:30.531515+00:00",
+          "published": "2026-12-29T14:21:17.828151+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -31,7 +31,7 @@
           "published": "2026-12-29T01:38:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ddbbfeef2feb28f2a849e8c1f376778b",
@@ -49,6 +49,16 @@
           "link": "https://n.news.naver.com/mnews/article/025/0003575240?sid=102",
           "source": "www.joongang.co.kr",
           "published": "2026-12-25T07:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "6dbcc39a0cf1f3f82a418c145e2bdd0e",
+          "title": "[단독] [2027 3월학평] ‘높았던 체감난도’ 입시기관 원점수 1등급컷.. 화77~79 언75~77 확82~85 미81~82 기83~84 -",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44a1p6ODJ1OW5fLTJSelprUGh0MDE2RXdKY2FOYjNVZ2lXcUJoMWY3YzlGOW95OE9LYnlBUkZCZHVja20zSGNVZUxWUERfb0xOajJWUWJiaGg5NDdNdUZwYzNVNVVBTUhXYWhIVA?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -541,6 +551,26 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "9ebcb3177221adbb74b5823d78c22edd",
+          "title": "[단독] [2027수시] SKY 추합 5781명(80.8%) '확대'.. 지역의사/현행 마지...",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645413",
+          "source": "www.veritas-a.com",
+          "published": "2026-12-29T06:24:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "15f989c778da19733a2ea3c84bb2d914",
+          "title": "'로또 수능' 마지막 현행 정시…&quot;안정.하향 지원 추세 강화될 것&quot;",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127634",
+          "source": "news.bbsi.co.kr",
+          "published": "2026-12-29T04:38:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "5a34fd62d1beb29e0e147e79a3785d93",
           "title": "[고2] 수시 원서까지 9개월, 선배들의 달력을 그대로 쓰면 안 된다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=54995",
@@ -558,7 +588,7 @@
           "published": "2026-12-28T21:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "6de70cd25638fab41c0d837bc4994845",
@@ -2052,7 +2082,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-29T04:10:33.418040+00:00",
+          "published": "2026-12-29T14:26:10.728907+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2062,10 +2092,20 @@
           "title": "결석 5일의 값은 0.5점…정시인데 출결을 본다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55010",
           "source": "에듀진",
-          "published": "2026-12-29T04:10:32.140719+00:00",
+          "published": "2026-12-29T14:26:09.834088+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "2017dccbb0369ba163aac5c045cd86ee",
+          "title": "[2027정시] 서울권 29개교 성적계산기와 입결 바로가기.. 고려대 엑셀부터 이화여대 학과별 비교까지 - 한입신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vcUdDTV9yMzF1dXBINFVQLVFaVXdJakxJcFJfczFZaHNjQWRWbkpqdC1LZjRsb2ItdWVDcVM4Q1NpUVNmQkhPaHAtd2dnQjNnUjB0clRUX0hyUHFTeGZvd0Itbkp6M0EydFE?oc=5",
+          "source": "한입신문",
+          "published": "2026-12-29T04:08:48+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "1009ea548999f8dcfd9cf6d2ddf1e7b2",
@@ -2075,7 +2115,7 @@
           "published": "2026-12-29T00:46:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5bf3932ae5bcc92431b1121e73dea940",
@@ -2085,7 +2125,7 @@
           "published": "2026-12-29T00:36:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "e26542541d57d26042409533d75873f3",
@@ -2688,6 +2728,16 @@
           "is_new": false
         },
         {
+          "id": "aaa54f6cb49e8710b70baac3b60b4748",
+          "title": "[2027 정시] 연·고대 경영보다 ‘최대 8점 위’… ‘문디컬’ 8곳 모두 서울대 경영 이상 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zSnVYLVhjNm1pYndqdEp4M3lXRmV1ai1mYm84bUtadEhrTld3SWN5UHEzcW0xSWxjaWRCS281Zkp3ZDhLMkY2Q1ZoUVJpMlFZMnFWMnFCNHdXWS03OFZ1ZUMxbXBidw?oc=5",
+          "source": "교육을 비추다",
+          "published": "2026-12-14T08:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
           "id": "70063b77a71dc7b5fa382e74261edd0c",
           "title": "[윤한울의 입시 큐레이팅] AI가 써 준 답은 실력이 아니다, 대학과 기업...",
           "link": "https://edu.donga.com/news/articleView.html?idxno=114413",
@@ -2703,16 +2753,6 @@
           "link": "https://n.news.naver.com/mnews/article/081/0003708629?sid=101",
           "source": "www.seoul.co.kr",
           "published": "2026-12-14T02:30:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "aaa54f6cb49e8710b70baac3b60b4748",
-          "title": "[2027 정시] 연·고대 경영보다 ‘최대 8점 위’… ‘문디컬’ 8곳 모두 서울대 경영 이상 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zSnVYLVhjNm1pYndqdEp4M3lXRmV1ai1mYm84bUtadEhrTld3SWN5UHEzcW0xSWxjaWRCS281Zkp3ZDhLMkY2Q1ZoUVJpMlFZMnFWMnFCNHdXWS03OFZ1ZUMxbXBidw?oc=5",
-          "source": "교육을 비추다",
-          "published": "2026-12-14T02:00:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -3353,7 +3393,7 @@
           "type": "official",
           "no_expire": true,
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7aac344c69e4fd576ade483abcc72d35",
@@ -3912,6 +3952,46 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "7e056a4fb39054c97b5fe7a850b53fee",
+          "title": "변별력 낮은 수능… 경쟁률·추가합격률 살펴야 정시 유리 - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03eGxXQzVVamVlY19mbG1mU2c5SFJQN0R0NDRpN3pnaVNpcnN0c3hPLXM4Y2sxdk1WMThtY3dGaXdWTG9maGVOVFMzMjBmQkx1czFSdGZvbnlRQQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-29T09:58:31+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "b891988e2d82b283d7f887759f542a2c",
+          "title": "정시 전략은?…\"대학·학과 우선순위 정하고 막판 접수 피해야\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3bndRWFdlMGdEMS1mV2xySHJuazRKa3V6V1EtNDJiVUViTzhhcXNPQUZwTVVCWGhqaXF5MDBqbk9WOVg5NTAycGh5akpmMTVTSlJCLWZqXzA5aknSAWBBVV95cUxORmptanJpLU1iSG05V3lnZ1gwU2NaaVl0cWV4WmwwUG1lX2oweG1uSFpPUVRtS2FpNW9VNklnTmMxaG0wVzZrcVVqNXd3TUxkRG93VXRYaVZZRVJHbE1LdkI?oc=5",
+          "source": "연합뉴스",
+          "published": "2026-12-29T06:58:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "060670792069073c7d25c3a04c4cff13",
+          "title": "한국IT직업전문학교, 2027학년도 정시 기간 신입생 선발… 피지컬AI로봇...",
+          "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51800",
+          "source": "www.smarttimes.co.kr",
+          "published": "2026-12-29T05:36:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "883fd1110035e353aecf19e1d279ee36",
+          "title": "[2027 정시/계원예술대학교] 자율전공 신설·AI 융합 교육 확대… 입학 ...",
+          "link": "https://news.unn.net/news/articleView.html?idxno=602966",
+          "source": "news.unn.net",
+          "published": "2026-12-29T05:30:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "32f9ee122f5ad71a026f21cccaf07324",
           "title": "[교육정보] 진학어플라이, 정시 원서접수 '필수 체크리스트' 공개",
           "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929408",
@@ -3919,7 +3999,7 @@
           "published": "2026-12-29T02:42:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8d2955e9debe0cfa923c980cce072de5",
@@ -3929,7 +4009,7 @@
           "published": "2026-12-29T00:19:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ba87ced3c32a3b4de1cbfa105fa360ed",
@@ -3939,7 +4019,7 @@
           "published": "2026-12-28T22:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "57f0a42dc1eb318f7acc99ea0fa5c707",
