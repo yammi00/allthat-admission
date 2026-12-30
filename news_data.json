@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:13:48.457914+00:00",
+  "updated_at": "2026-12-30T02:44:46.745937+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-29T21:59:07.554703+00:00",
+          "published": "2026-12-30T02:29:55.164952+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -54,9 +54,9 @@
           "is_new": false
         },
         {
-          "id": "6dbcc39a0cf1f3f82a418c145e2bdd0e",
-          "title": "[단독] [2027 3월학평] ‘높았던 체감난도’ 입시기관 원점수 1등급컷.. 화77~79 언75~77 확82~85 미81~82 기83~84 -",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44a1p6ODJ1OW5fLTJSelprUGh0MDE2RXdKY2FOYjNVZ2lXcUJoMWY3YzlGOW95OE9LYnlBUkZCZHVja20zSGNVZUxWUERfb0xOajJWUWJiaGg5NDdNdUZwYzNVNVVBTUhXYWhIVA?oc=5",
+          "id": "53d89b15d65f782e44b3685d84bbae39",
+          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -64,9 +64,9 @@
           "is_new": false
         },
         {
-          "id": "53d89b15d65f782e44b3685d84bbae39",
-          "title": "'빠른 채점'부터 '경향분석 라이브 방송'까지... EBSi, 고3/N수 대상 9월 모의평가 풀서비스 제공 - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SnZuSUpfT25nb3dISGdMZE80YVFLMnB4cjJuX3lOWHVaMWZMMWxya3hPU1haY3BFVFZjUjRQVC1CTnBmd1ExejRneUMtQUpMMHVKUlpPdEV6R3kzeUdTTlpjbVNRNkFqN3I4MQ?oc=5",
+          "id": "6dbcc39a0cf1f3f82a418c145e2bdd0e",
+          "title": "[단독] [2027 3월학평] ‘높았던 체감난도’ 입시기관 원점수 1등급컷.. 화77~79 언75~77 확82~85 미81~82 기83~84 -",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44a1p6ODJ1OW5fLTJSelprUGh0MDE2RXdKY2FOYjNVZ2lXcUJoMWY3YzlGOW95OE9LYnlBUkZCZHVja20zSGNVZUxWUERfb0xOajJWUWJiaGg5NDdNdUZwYzNVNVVBTUhXYWhIVA?oc=5",
           "source": "베리타스알파",
           "published": "2026-12-24T12:14:00+00:00",
           "type": "news",
@@ -551,6 +551,46 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "48e5faefc1efc6a0f63a0eb14d6b65a1",
+          "title": "[단독][2027수시] 빅5 의대 최종 추합 124명(44%) ‘8명 증가’.. 전국 10개 의대 284명(45.9%) ‘하락’",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645455",
+          "source": "베리타스알파",
+          "published": "2026-12-30T02:32:19.229262+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "91ffc6947e03fa451b6247d66afb4419",
+          "title": "자식 농사 초대박이네…딸, 서울대·연대·고대 줄줄이 합격했다는 '유...",
+          "link": "https://www.wikitree.co.kr/articles/1187565",
+          "source": "www.wikitree.co.kr",
+          "published": "2026-12-30T01:08:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5815f74a40e9942ca3e6edc91556659d",
+          "title": "김경화 딸 수시 6관왕…서울대·연세대·고려대·성균관대 합격",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639993",
+          "source": "www.cbci.co.kr",
+          "published": "2026-12-30T00:18:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "5fd4d5a0b2d1dad136097037fb962b8b",
+          "title": "서울대·연대·고대 합격…자식 농사 성공했다, 김경화 &quot;수시 6관왕 감사...",
+          "link": "https://m.entertain.naver.com/article/312/0000791023",
+          "source": "www.tenasia.co.kr",
+          "published": "2026-12-29T23:11:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "2def2a1637421c8a075939ca299c44d3",
           "title": "[거인의어깨 입시컨설팅] 2028 대입 전형 변화의 핵심 가이드",
           "link": "https://www.newspim.com/news/view/20261203000589",
@@ -558,7 +598,7 @@
           "published": "2026-12-29T22:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "ed3475768e2ed9183cd8e36f5b822be6",
@@ -568,7 +608,7 @@
           "published": "2026-12-29T19:32:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "9ebcb3177221adbb74b5823d78c22edd",
@@ -811,20 +851,20 @@
           "is_new": false
         },
         {
-          "id": "3811b4d0c9edab51472b2794c1d662de",
-          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=328589",
-          "source": "www.ppss.kr",
+          "id": "f3e34e43bb2bc460131847c3db0540c5",
+          "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족 - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
+          "source": "교육을 비추다",
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
         },
         {
-          "id": "f3e34e43bb2bc460131847c3db0540c5",
-          "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족 - 교육을 비추다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
-          "source": "교육을 비추다",
+          "id": "3811b4d0c9edab51472b2794c1d662de",
+          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=328589",
+          "source": "www.ppss.kr",
           "published": "2026-12-24T08:30:00+00:00",
           "type": "news",
           "grade": "3",
@@ -2102,7 +2142,7 @@
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
           "source": "에듀진",
-          "published": "2026-12-29T22:03:59.317601+00:00",
+          "published": "2026-12-30T02:34:50.938617+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2112,10 +2152,30 @@
           "title": "결석 5일의 값은 0.5점…정시인데 출결을 본다",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55010",
           "source": "에듀진",
-          "published": "2026-12-29T22:03:58.285055+00:00",
+          "published": "2026-12-30T02:34:49.475475+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "8d21eaaca95206cc186a52d40dfd1a1a",
+          "title": "“원서 저장만으로는 접수 완료 아니다”… 2027 정시 원서접수 ‘필수 체크리스트’",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55018",
+          "source": "에듀진",
+          "published": "2026-12-30T02:34:48.150037+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "2ba3136e5a5693d28b263d635b1cefcb",
+          "title": "해안연구소, 2028학년도 수능 선택과목 폐지… 개편 체제 반영한 진단용...",
+          "link": "https://edu.donga.com/news/articleView.html?idxno=114684",
+          "source": "edu.donga.com",
+          "published": "2026-12-30T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "fabbd9b0130a0dbaf48c11f2f255c849",
@@ -2125,7 +2185,7 @@
           "published": "2026-12-29T19:31:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2017dccbb0369ba163aac5c045cd86ee",
