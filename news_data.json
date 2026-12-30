@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:44:46.745937+00:00",
+  "updated_at": "2026-12-30T11:43:18.324246+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-30T02:29:55.164952+00:00",
+          "published": "2026-12-30T11:28:41.768481+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -551,6 +551,36 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "355d14e58fbfd3f57e9c0daf3dacf355",
+          "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
+          "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065595243687051",
+          "source": "thedrive.co.kr",
+          "published": "2026-12-30T06:42:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "1b31c85a85aa937d47c8090548cefc78",
+          "title": "정시 '농어촌 전형' 접수전 필수확인 4가지… 안성이투스247기숙학원의...",
+          "link": "https://n.news.naver.com/mnews/article/014/0005626676?sid=102",
+          "source": "www.fnnews.com",
+          "published": "2026-12-30T06:06:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "44db19537847aca68b937a0da4b1c3a8",
+          "title": "[2027 정시 특집] 성신여대, '융합AI반도체공학과' 신설…첨단·글로벌 ...",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026123012015666092e75d13a3_30",
+          "source": "www.beyondpost.co.kr",
+          "published": "2026-12-30T03:54:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "48e5faefc1efc6a0f63a0eb14d6b65a1",
           "title": "[단독][2027수시] 빅5 의대 최종 추합 124명(44%) ‘8명 증가’.. 전국 10개 의대 284명(45.9%) ‘하락’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645455",
@@ -558,7 +588,7 @@
           "published": "2026-12-30T02:32:19.229262+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "91ffc6947e03fa451b6247d66afb4419",
@@ -568,7 +598,7 @@
           "published": "2026-12-30T01:08:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5815f74a40e9942ca3e6edc91556659d",
@@ -578,7 +608,7 @@
           "published": "2026-12-30T00:18:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "5fd4d5a0b2d1dad136097037fb962b8b",
@@ -588,7 +618,7 @@
           "published": "2026-12-29T23:11:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "2def2a1637421c8a075939ca299c44d3",
@@ -2138,6 +2168,36 @@
       "emoji": "📊",
       "items": [
         {
+          "id": "8d21eaaca95206cc186a52d40dfd1a1a",
+          "title": "“원서 저장만으로는 접수 완료 아니다”… 2027 정시 원서접수 ‘필수 체크리스트’",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55018",
+          "source": "에듀진",
+          "published": "2026-12-30T11:33:32.493630+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "fc70dde9481951629801efaaa09fe5bf",
+          "title": "정시 모의지원자 10명 중 3명 지방국립대 선택… 이 중 과반은 ‘2장 이상’",
+          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55027",
+          "source": "에듀진",
+          "published": "2026-12-30T11:33:30.455012+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "b9eb4ac22d9c819a2f89f778efb590d8",
+          "title": "[단독] 올해 정시 눈치싸움하면 낭패.. 경쟁률/합격선 예측불가 '대혼돈의 3시간 예고'",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645329",
+          "source": "베리타스알파",
+          "published": "2026-12-30T11:33:29.345938+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "3dd4049ad87d33ec151b178fd489cb0f",
           "title": "2027학년도 홍익대 정시 주요사항과 변경사항",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55006",
@@ -2158,16 +2218,6 @@
           "is_new": false
         },
         {
-          "id": "8d21eaaca95206cc186a52d40dfd1a1a",
-          "title": "“원서 저장만으로는 접수 완료 아니다”… 2027 정시 원서접수 ‘필수 체크리스트’",
-          "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55018",
-          "source": "에듀진",
-          "published": "2026-12-30T02:34:48.150037+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": true
-        },
-        {
           "id": "2ba3136e5a5693d28b263d635b1cefcb",
           "title": "해안연구소, 2028학년도 수능 선택과목 폐지… 개편 체제 반영한 진단용...",
           "link": "https://edu.donga.com/news/articleView.html?idxno=114684",
@@ -2175,7 +2225,7 @@
           "published": "2026-12-30T00:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "fabbd9b0130a0dbaf48c11f2f255c849",
@@ -4041,6 +4091,26 @@
       "name": "입시 일정",
       "emoji": "📅",
       "items": [
+        {
+          "id": "4d10b6727d0153c6de585faa8a13a444",
+          "title": "내년부터 '등록금 0원'이라더니… 정시 모의지원자 10명 중 3명이 눈 돌...",
+          "link": "https://www.wikitree.co.kr/articles/1187662",
+          "source": "www.wikitree.co.kr",
+          "published": "2026-12-30T05:26:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "eebaa7d5ef2c5336a05c2de8ef9c788b",
+          "title": "이은철 가천대 입학처장 “2027 정시모집 1307명 선발” - 인천일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tMjNCdDNyd1JBUC1USW45R2xUMEZOZkdZZUdQaTZ3Q2ZnMHI5WmlVM05MZkw5NXpBUmZmVkdMYUxuWkVuMk9id0NoMjlmSGsyQ2VubDM3OEM3NG83QnBFNFVhbnE5YlhxT1E?oc=5",
+          "source": "인천일보",
+          "published": "2026-12-30T04:12:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
         {
           "id": "7e056a4fb39054c97b5fe7a850b53fee",
           "title": "변별력 낮은 수능… 경쟁률·추가합격률 살펴야 정시 유리 - 파이낸셜뉴스",
