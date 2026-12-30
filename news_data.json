@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:43:18.324246+00:00",
+  "updated_at": "2026-12-30T19:10:26.869218+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-30T11:28:41.768481+00:00",
+          "published": "2026-12-30T18:55:48.915733+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -558,7 +558,7 @@
           "published": "2026-12-30T06:42:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1b31c85a85aa937d47c8090548cefc78",
@@ -568,7 +568,7 @@
           "published": "2026-12-30T06:06:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "44db19537847aca68b937a0da4b1c3a8",
@@ -578,7 +578,7 @@
           "published": "2026-12-30T03:54:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "48e5faefc1efc6a0f63a0eb14d6b65a1",
@@ -2172,7 +2172,7 @@
           "title": "“원서 저장만으로는 접수 완료 아니다”… 2027 정시 원서접수 ‘필수 체크리스트’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55018",
           "source": "에듀진",
-          "published": "2026-12-30T11:33:32.493630+00:00",
+          "published": "2026-12-30T19:00:40.788818+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2182,20 +2182,20 @@
           "title": "정시 모의지원자 10명 중 3명 지방국립대 선택… 이 중 과반은 ‘2장 이상’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55027",
           "source": "에듀진",
-          "published": "2026-12-30T11:33:30.455012+00:00",
+          "published": "2026-12-30T19:00:38.880524+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "b9eb4ac22d9c819a2f89f778efb590d8",
           "title": "[단독] 올해 정시 눈치싸움하면 낭패.. 경쟁률/합격선 예측불가 '대혼돈의 3시간 예고'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645329",
           "source": "베리타스알파",
-          "published": "2026-12-30T11:33:29.345938+00:00",
+          "published": "2026-12-30T19:00:37.879668+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "3dd4049ad87d33ec151b178fd489cb0f",
@@ -4099,7 +4099,7 @@
           "published": "2026-12-30T05:26:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "eebaa7d5ef2c5336a05c2de8ef9c788b",
@@ -4109,7 +4109,7 @@
           "published": "2026-12-30T04:12:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "7e056a4fb39054c97b5fe7a850b53fee",
@@ -5453,6 +5453,16 @@
           "title": "서울 외고·국제고·자사고 경쟁률 일제히 하락, 왜? - 조선일보",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkpsa3c0ZUh4a3MxalV1eWt6QnJtQTgwQmJZcmlTUjR4cjJ6c3hjWlFVQzI0YlVRaVRlSE9wQVZ5cmJFQkhOZGI5TDhMcXk2MW5ndW4zQkJtSndUVHQ2UUFyMmNUa3FIWUZxZHVJVlpKczZraU9nUlJORkZxeUtZZVNubEFRdVE?oc=5",
           "source": "조선일보",
+          "published": "2026-12-07T08:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": false
+        },
+        {
+          "id": "7e342933f67abc2a3125ed91b1ad6214",
+          "title": "내신 부담에 서울 특목·자사고 인기 시들 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaakFGZldqaGdrUUVhYWc3LTNxcWtZdGE5c3hDMEtQTUlDdzlLQjhtMy1keE9QbHNCakNrWkFNWjRfQjNlX3JZRWw0UW1pZ3JYVnljVWxKTDlVRDM1NmZBRUkzbHRRNEN1V0EzMFRn?oc=5",
+          "source": "아시아투데이",
           "published": "2026-12-07T08:00:00+00:00",
           "type": "news",
           "grade": "all",
