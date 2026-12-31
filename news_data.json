@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:10:26.869218+00:00",
+  "updated_at": "2026-12-31T01:02:38.074792+00:00",
   "available_archives": [
     "2026-07",
     "2026-06",
@@ -18,10 +18,30 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2026-12-30T18:55:48.915733+00:00",
+          "published": "2026-12-31T00:47:33.802024+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
+        },
+        {
+          "id": "82ff409d1e308c06e216f849362d51b1",
+          "title": "2028 통합수능 ‘사탐런’ 사라진다…탐구 50문항·80분으로 확대",
+          "link": "https://www.etoday.co.kr/news/view/2667201",
+          "source": "www.etoday.co.kr",
+          "published": "2026-12-31T00:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "42e0133eab62e4c0e90f4ddf59074513",
+          "title": "“올해 정시, 중상위권 경쟁 치열… 내 성적 구조 파악하는 게 관건”",
+          "link": "https://woman.donga.com/3/all/12/6517765/1",
+          "source": "woman.donga.com",
+          "published": "2026-12-30T22:02:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
         },
         {
           "id": "04f33bc2edddf40f42b4a8c6301e780c",
@@ -550,6 +570,26 @@
       "name": "수시",
       "emoji": "🎓",
       "items": [
+        {
+          "id": "ade5cf99e2d9712c6d1d1cde520d8a11",
+          "title": "[단독] [2027정시] 서울대 수시이월 45명 '축소'.. 정시 1419명 선발",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645655",
+          "source": "베리타스알파",
+          "published": "2026-12-31T00:49:59.165008+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
+          "id": "25e33a20f524fd455fb878cd151619fe",
+          "title": "정시 얼마나 더 뽑나…주요 대학 오늘부터 최종 모집인원 공개",
+          "link": "https://n.news.naver.com/mnews/article/421/0009373857?sid=102",
+          "source": "www.news1.kr",
+          "published": "2026-12-30T22:00:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
         {
           "id": "355d14e58fbfd3f57e9c0daf3dacf355",
           "title": "스카이입시교육학원 대치동점, 2028학년도 통합수능 대비 고3·N수생 윈...",
@@ -2172,7 +2212,7 @@
           "title": "“원서 저장만으로는 접수 완료 아니다”… 2027 정시 원서접수 ‘필수 체크리스트’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55018",
           "source": "에듀진",
-          "published": "2026-12-30T19:00:40.788818+00:00",
+          "published": "2026-12-31T00:52:39.219939+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2182,7 +2222,7 @@
           "title": "정시 모의지원자 10명 중 3명 지방국립대 선택… 이 중 과반은 ‘2장 이상’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55027",
           "source": "에듀진",
-          "published": "2026-12-30T19:00:38.880524+00:00",
+          "published": "2026-12-31T00:52:36.591717+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -2192,7 +2232,7 @@
           "title": "[단독] 올해 정시 눈치싸움하면 낭패.. 경쟁률/합격선 예측불가 '대혼돈의 3시간 예고'",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645329",
           "source": "베리타스알파",
-          "published": "2026-12-30T19:00:37.879668+00:00",
+          "published": "2026-12-31T00:52:34.764594+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
