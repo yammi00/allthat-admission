@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:08:05.455359+00:00",
+  "updated_at": "2027-01-01T14:33:06.585251+00:00",
   "available_archives": [
     "2026-12",
     "2026-07",
@@ -19,7 +19,17 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2027-01-01T04:53:18.494550+00:00",
+          "published": "2027-01-01T14:18:07.888600+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "9e55657073ada1fba761f53c76a2548f",
+          "title": "[단독][2027 9월모평] \"6모보다 국수 어렵고 영어 쉬워\".. 작년 수능 대비 ‘국어 쉽고 수학 비슷’ - 베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYlBzcE9yZ2JFaC1pQkpOZmpaTGFxbUJNOExBeTVaTzJpWVpwZXpRRFRjTzgtb1FPUkNIbi1GMl9IdWlRZjdjWjZ3V1RmdzVZYWhNamZycHYxN1FNR00yeHM2azh4QlBhUVBpNg?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-31T06:58:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -133,16 +143,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "d807949654112be20234ed6eca8b84ae",
-          "title": "[단독][2027 10월학평] ‘적정 난이도 확보’ 입시기관 원점수 1등급컷.. 화93~94 언90~91 확89 미83~85 기85~87 - 베",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaEdwZGVhY0dKYTNmdmNJbF90djNtbGdnbzVDVVZqaGZqOVFiTjZYbVJoYWx6bWp4MUlObk5JeHNSMGJ4RVNOc05WYWt3TlZ2NTI0cFZGN2VwdUQwdWZVbXhmYUlBSmpVMldoXw?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-18T08:28:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -152,6 +152,16 @@
       "emoji": "🎓",
       "items": [
         {
+          "id": "111e7d86b0c8bec3da5c9b624cf06f6f",
+          "title": "최상위권 병목에 달라진 경쟁률 공개…2027학년도 정시모집 4일 개막",
+          "link": "https://n.news.naver.com/mnews/article/658/0000165514?sid=102",
+          "source": "www.kookje.co.kr",
+          "published": "2027-01-01T08:18:00+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": true
+        },
+        {
           "id": "8fc7c4fba845d0cfe280bcdf9b08066e",
           "title": "주요 8개 대학 정시 이월 397명…자연계 70% 쏠림, 의대 지역의사제도 1...",
           "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583000276217",
@@ -159,7 +169,7 @@
           "published": "2027-01-01T03:24:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "358f97f3fc370d70bd30bf7877e1148a",
@@ -169,7 +179,7 @@
           "published": "2027-01-01T01:02:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "80f6c877e91940705bcc574dffc09f96",
@@ -850,26 +860,6 @@
           "type": "news",
           "grade": "3",
           "is_new": false
-        },
-        {
-          "id": "30353a6c795ecc8cead796f18c1871e4",
-          "title": "AI 안경에 당한 수능, 탐지기술로 반격",
-          "link": "http://www.00news.co.kr/news/articleView.html?idxno=108965",
-          "source": "www.00news.co.kr",
-          "published": "2026-12-18T07:32:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "dc99b738b262d3851bb89862d5a7aa41",
-          "title": "2028학년도 수능 EBS 연계교재 전면 개편…83책에서 37책으로 줄인다",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=327433",
-          "source": "www.ppss.kr",
-          "published": "2026-12-18T05:48:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
         }
       ]
     },
@@ -883,7 +873,7 @@
           "title": "정시 모의지원자 10명 중 3명 지방국립대 선택… 이 중 과반은 ‘2장 이상’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55027",
           "source": "에듀진",
-          "published": "2027-01-01T04:58:15.151029+00:00",
+          "published": "2027-01-01T14:23:10.922296+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -893,10 +883,10 @@
           "title": "[2027 정시] 원서접수 D-4, 결제 버튼 누르기 전 확인할 7가지",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55029",
           "source": "에듀진",
-          "published": "2027-01-01T04:58:13.907908+00:00",
+          "published": "2027-01-01T14:23:09.363021+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8d21eaaca95206cc186a52d40dfd1a1a",
@@ -1344,16 +1334,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WQTUtejlkNXBPZUN5ZXEyeHJoLUpNeHpOWGhGcHU3d2lUM1hCazRtdTl4cWJTbE1jZmhfOVVuMlVmcUotVjFGWVNxTGRhd3pabWU5OEtlem1uZzRLam5HaTBvU21UUQ?oc=5",
           "source": "교육을 비추다",
           "published": "2026-12-20T01:07:00+00:00",
-          "type": "news",
-          "grade": "3",
-          "is_new": false
-        },
-        {
-          "id": "f3e175f7cc65735d14f8beabc0fa8f19",
-          "title": "최주영 소장 &quot;예비 고2, 감 대신 성적 추이·생기부·모의고사 봐야&quot; 강...",
-          "link": "https://www.thepublic.kr/news/articleView.html?idxno=332257",
-          "source": "www.thepublic.kr",
-          "published": "2026-12-18T07:38:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1864,16 +1844,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "0c68612349c69851dbe8ce191612d4cd",
-          "title": "[단독] 경기대 2027논술가이드북 ‘출제/채점위원이 전하는 합격 답안’.. “사고한 흔적 보여야” - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13YldUZXdxNDVjLTNGVTcxY2RYQ2M1Q0szQlA2ZDRPR1B1YTMzSDFvWjJmNFE2R3A2X3hKbmVJMVlmVzJkc2hoZDlDTVJIWUlTQWlJZlRBazZCWVlIU1RtM1RGVHU0cU9VZHF1cA?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-18T08:28:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -1883,6 +1853,16 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "4a97ce8f99dc2f0c77bb2d8f684cd70d",
+          "title": "[단독][2027정시] 한양대 수시이월 17명 '축소'.. 정시 1314명 선발",
+          "link": "https://www.veritas-a.com/news/articleView.html?idxno=645810",
+          "source": "www.veritas-a.com",
+          "published": "2027-01-01T05:54:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "889a53dbbe28aaea1b42bb152e0e4ceb",
           "title": "[2027 정시] 결제 못 하면 바로 끝 … 건국·경희·서울과기대 '유예 0분' - 교육을 비추다",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdmxZNE93cEhMZEwwVTlVaFk5VDgzQnZFcVFwb0RQTEpBUXZCcjZUR3hhdTY3TWNDOThOdW12S01fbWt2WE1jRTJOTjNkeXBTY2w5amFaLUNybThXMkRuai10bHR2dw?oc=5",
@@ -1890,7 +1870,7 @@
           "published": "2027-01-01T03:00:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "1f154b048460de77bb3d78fd173436bf",
@@ -2371,46 +2351,6 @@
           "type": "news",
           "grade": "all",
           "is_new": false
-        },
-        {
-          "id": "e0d3b0ae1af24bdd1d51d5e560aedc3c",
-          "title": "정화예술대, 수능 없이 정시 195명 선발",
-          "link": "https://www.naeil.com/news/read/612976?ref=naver",
-          "source": "www.naeil.com",
-          "published": "2026-12-18T14:24:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "47d9f977f70346c430b36573cf31aecf",
-          "title": "수시 최초 합격자 발표 마무리…정시 이월 규모에 관심",
-          "link": "https://n.news.naver.com/mnews/article/629/0000563368?sid=102",
-          "source": "news.tf.co.kr",
-          "published": "2026-12-18T12:42:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "451104b4905b6ceefd71bc0596095f2a",
-          "title": "2027수능 응시원서 접수 24일부터 내달 4일까지.. ‘사탐런 극대화에 과목선택 혼전까지’ - 베리타스알파",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MeDdzWW5xWWtMSEpSd1lCbkFEZDVHSTA3Q0s5MWFUVGRxSkdNcEJJT2c4bFVpVDJfeXVhNDhkY2ZNcndscE15YVVnNUtxYmxxRFVIMGR6MDJveV9NZl9NQVdGU0ZjTmZzWnc1UA?oc=5",
-          "source": "베리타스알파",
-          "published": "2026-12-18T08:28:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "e29ffb1c498e5fa99cd36f5908561735",
-          "title": "‘AI 커닝’ 잡는다…교육부, 내년 수능 모평서 탐지 기술 시범 적용",
-          "link": "https://n.news.naver.com/mnews/article/011/0004694322?sid=102",
-          "source": "www.sedaily.com",
-          "published": "2026-12-18T05:26:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
         }
       ]
     },
@@ -2435,16 +2375,6 @@
           "link": "https://n.news.naver.com/mnews/article/028/0002837703?sid=102",
           "source": "www.hani.co.kr",
           "published": "2026-12-20T08:20:00+00:00",
-          "type": "news",
-          "grade": "all",
-          "is_new": false
-        },
-        {
-          "id": "0bcf1715bf9dece8861c4a4f5cc32d9f",
-          "title": "[단독] 2027 서울대 수시최초 톱100.. 대원외고 '톱' 하나 한영외/충남삼...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644022",
-          "source": "www.veritas-a.com",
-          "published": "2026-12-18T08:32:00+00:00",
           "type": "news",
           "grade": "all",
           "is_new": false
