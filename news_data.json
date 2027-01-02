@@ -1,7 +1,6 @@
 {
-  "updated_at": "2027-01-02T02:34:47.427809+00:00",
+  "updated_at": "2027-01-02T11:15:04.642774+00:00",
   "available_archives": [
-    "2026-12",
     "2026-07",
     "2026-06",
     "2026-05",
@@ -19,7 +18,7 @@
           "title": "재학생 줄고, N수생 늘고… ‘킬러문항’ 배제된 9월 모의평가 접수 결과는",
           "link": "https://edu.chosun.com/site/data/html_dir/2023/07/25/2023072500941.html",
           "source": "조선에듀",
-          "published": "2027-01-02T02:21:24.982974+00:00",
+          "published": "2027-01-02T11:00:13.481734+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -156,7 +155,17 @@
           "title": "[단독] [2027정시] 채용형 계약학과 수시이월 14명 ‘축소’.. 연대 시스템반도체(삼성전자) 6명 ‘최다’",
           "link": "https://www.veritas-a.com/news/articleView.html?idxno=645809",
           "source": "베리타스알파",
-          "published": "2027-01-02T02:24:00.178961+00:00",
+          "published": "2027-01-02T11:02:36.826788+00:00",
+          "type": "news",
+          "grade": "3",
+          "is_new": false
+        },
+        {
+          "id": "2b8500548904fade67bc66d26fcffbce",
+          "title": "2027 대학 정시 원서접수 오는 4일 개시… 대학별 마감 시각·확정 등급...",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089763",
+          "source": "www.newsclaim.co.kr",
+          "published": "2027-01-02T09:26:00+00:00",
           "type": "news",
           "grade": "3",
           "is_new": true
@@ -169,7 +178,7 @@
           "published": "2027-01-02T01:00:00+00:00",
           "type": "news",
           "grade": "3",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "8f591db552d420de0933086620fb67d5",
@@ -913,7 +922,7 @@
           "title": "정시 모의지원자 10명 중 3명 지방국립대 선택… 이 중 과반은 ‘2장 이상’",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55027",
           "source": "에듀진",
-          "published": "2027-01-02T02:26:34.164256+00:00",
+          "published": "2027-01-02T11:05:10.576917+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -923,7 +932,7 @@
           "title": "[2027 정시] 원서접수 D-4, 결제 버튼 누르기 전 확인할 7가지",
           "link": "https://www.edujin.co.kr/news/articleView.html?idxno=55029",
           "source": "에듀진",
-          "published": "2027-01-02T02:26:32.881820+00:00",
+          "published": "2027-01-02T11:05:09.100142+00:00",
           "type": "news",
           "grade": "3",
           "is_new": false
@@ -1893,6 +1902,26 @@
       "emoji": "📅",
       "items": [
         {
+          "id": "19d69e0071771ceb3027f50b127a2419",
+          "title": "한국에서 이런일이, 야구소년 ‘의대 입학’…수시 한달전엔 봉황대기...",
+          "link": "https://m.sports.naver.com/kbaseball/article/468/0001291350",
+          "source": "www.sportsseoul.com",
+          "published": "2027-01-02T07:25:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
+          "id": "c4c9950d371375e32dea8935a7775a46",
+          "title": "[2027 정시] 수능 3점 밀려도 뒤집는 '서울대 정시 지역균형', 컷은 오히려 높았다? - 교육을 비추다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5NkNKY0Q1ODFkMTBGejJQbXk2ekdmTncyTmUycS02YTlidzdzdG5iaDNKLS1nRWIwTl9PQTBiWEFMbTUyVDZJT05wVjV6c0ZSQzVrWDNMVS00X2kwOGFTNFltUDdmUQ?oc=5",
+          "source": "교육을 비추다",
+          "published": "2027-01-02T02:00:00+00:00",
+          "type": "news",
+          "grade": "all",
+          "is_new": true
+        },
+        {
           "id": "269001d264cc3e33a7422bf0558626bb",
           "title": "최상위권 병목에 달라진 경쟁률 공개…2027학년도 정시모집 4일 개막 - 국제신문",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2dZOUxlcnhWcG1qVDU5UURQc0puaWY4MGh1MGlSSDhacUp0N2l4c3ozd2ttSTV4RE9hczVnX1lrMHZBeGJIRmdCUjdzLXA2OWI3ZmU4ZlZCb0lzS1gzQnpNeFBlYUtocEZzYmlHOUtvY3lzYlN3YldqcXgzYmIxc0hkMHlSQmE1ZUhsMURR?oc=5",
@@ -1900,7 +1929,7 @@
           "published": "2027-01-01T08:17:00+00:00",
           "type": "news",
           "grade": "all",
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "4a97ce8f99dc2f0c77bb2d8f684cd70d",
